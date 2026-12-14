@@ -1,6 +1,6 @@
 # AI Skills Workbench · 统一技能仓库与可视化寻址工作台
 
-集中收录并统一编目本系列沉淀的 **34 个核心 Skill**（含 **25 个套件内嵌子技能**、**195 份参考文档**、**37 个可执行脚本**、**426 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
+集中收录并统一编目本系列沉淀的 **35 个核心 Skill**（含 **25 个套件内嵌子技能**、**197 份参考文档**、**38 个可执行脚本**、**433 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
 
 ## 一键启动可视化工作台
 
@@ -30,7 +30,7 @@ ai-skills-workbench/
 
 ## 分类总览
 
-- **AI 视频与短剧**（`14` 个）：漫剧工业化管线、Seedance 制片、卡点配乐、分镜脚本与数字人直播
+- **AI 视频与短剧**（`15` 个）：漫剧工业化管线、Seedance 制片、卡点配乐、分镜脚本与数字人直播
 - **视觉风格与角色生成**（`7` 个）：3D 角色卡、90 年代文艺胶片提示词、国风建筑、微信贴图与 NotebookLM 视觉引擎
 - **爆款写作与内容增长**（`7` 个）：公众号日更体系、X 长文爆款、创作者叙事框架、跨平台选题蒸馏与带货钩子
 - **工程效率与界面设计**（`5` 个）：Vibecode 重构审计、工程纪律套装、交互式课件、AI UI 审美与抖音兴趣卡开发
@@ -74,6 +74,7 @@ ai-skills-workbench/
 | `SK-32` | [`skills/viral-topic-distill/SKILL.md`](skills/viral-topic-distill/SKILL.md) | 内容增长 | 爆款选题蒸馏（Viral Topic Distill） | 3 / 3 / 11 | [`viral-topic-distill.zip` (2.46 MB)](dist/viral-topic-distill.zip) |
 | `SK-33` | [`skills/wechat-sticker-autopilot/SKILL.md`](skills/wechat-sticker-autopilot/SKILL.md) | 视觉角色 | 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） | 3 / 0 / 9 | [`wechat-sticker-autopilot.zip` (574.7 KB)](dist/wechat-sticker-autopilot.zip) |
 | `SK-34` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
+| `SK-35` | [`skills/zero-cost-google-digital-human/SKILL.md`](skills/zero-cost-google-digital-human/SKILL.md) | 视频制片 | GPT-6.3 / Antigravity + Google Pro 零成本做数字人 | 2 / 1 / 7 | [`zero-cost-google-digital-human.zip` (448.2 KB)](dist/zero-cost-google-digital-human.zip) |
 
 ## 安装单个 Skill 到本地 Agent
 
