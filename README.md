@@ -1,6 +1,6 @@
 # AI Skills Workbench · 统一技能仓库与可视化寻址工作台
 
-集中收录并统一编目本系列沉淀的 **30 个核心 Skill**（含 **25 个套件内嵌子技能**、**183 份参考文档**、**33 个可执行脚本**、**369 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
+集中收录并统一编目本系列沉淀的 **31 个核心 Skill**（含 **25 个套件内嵌子技能**、**185 份参考文档**、**34 个可执行脚本**、**375 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
 
 ## 一键启动可视化工作台
 
@@ -32,7 +32,7 @@ ai-skills-workbench/
 
 - **AI 视频与短剧**（`12` 个）：漫剧工业化管线、Seedance 制片、卡点配乐、分镜脚本与数字人直播
 - **视觉风格与角色生成**（`6` 个）：3D 角色卡、90 年代文艺胶片提示词、国风建筑、微信贴图与 NotebookLM 视觉引擎
-- **爆款写作与内容增长**（`6` 个）：公众号日更体系、X 长文爆款、创作者叙事框架、跨平台选题蒸馏与带货钩子
+- **爆款写作与内容增长**（`7` 个）：公众号日更体系、X 长文爆款、创作者叙事框架、跨平台选题蒸馏与带货钩子
 - **工程效率与界面设计**（`5` 个）：Vibecode 重构审计、工程纪律套装、交互式课件、AI UI 审美与抖音兴趣卡开发
 - **认知方法与家庭教育**（`1` 个）：神经科学与自驱力育儿第一性原理、ABC 行为模型与顾问型沟通框架
 
@@ -47,29 +47,30 @@ ai-skills-workbench/
 | `SK-05` | [`skills/antigravity-flow-poetry-video/SKILL.md`](skills/antigravity-flow-poetry-video/SKILL.md) | 视频制片 | Antigravity + Google Flow 全自动古诗词短片工作流 | 2 / 1 / 9 | [`antigravity-flow-poetry-video.zip` (1.26 MB)](dist/antigravity-flow-poetry-video.zip) |
 | `SK-06` | [`skills/chinese-megastructure-atelier/SKILL.md`](skills/chinese-megastructure-atelier/SKILL.md) | 视觉角色 | 中式美学巨物营造工坊（Chinese Megastructure Atelier） | 3 / 1 / 7 | [`chinese-megastructure-atelier.zip` (1.08 MB)](dist/chinese-megastructure-atelier.zip) |
 | `SK-07` | [`skills/creator-storytelling-suite/SKILL.md`](skills/creator-storytelling-suite/SKILL.md) | 内容增长 | 爆款创作与叙事心理学技能套装（总路由）（含 6 子技能） | 12 / 0 / 28 | [`creator-storytelling-suite.zip` (6.25 MB)](dist/creator-storytelling-suite.zip) |
-| `SK-08` | [`skills/douyin-interest-card-dev/SKILL.md`](skills/douyin-interest-card-dev/SKILL.md) | 工程与 UI | 抖音兴趣卡从 0 到送审完整开发手册 | 3 / 0 / 16 | [`douyin-interest-card-dev.zip` (1.54 MB)](dist/douyin-interest-card-dev.zip) |
-| `SK-09` | [`skills/frame-accurate-poetry-video/SKILL.md`](skills/frame-accurate-poetry-video/SKILL.md) | 视频制片 | 帧级零错位 × 古诗词大片全自动生产流水线（Frame-Accurate Poetry Video） | 2 / 2 / 6 | [`frame-accurate-poetry-video.zip` (763.9 KB)](dist/frame-accurate-poetry-video.zip) |
-| `SK-10` | [`skills/gemini-neon-first-draft/SKILL.md`](skills/gemini-neon-first-draft/SKILL.md) | 视觉角色 | Gemini 4 Neon 高质量第一稿工作流（First-Draft UI Iteration Atelier） | 2 / 1 / 14 | [`gemini-neon-first-draft.zip` (1.17 MB)](dist/gemini-neon-first-draft.zip) |
-| `SK-11` | [`skills/gemini-notebook-visual-studio/SKILL.md`](skills/gemini-notebook-visual-studio/SKILL.md) | 视觉角色 | Gemini Notebook 高级视觉化工作流（1 份笔记 × 5 种视觉 × 8 套模板） | 3 / 1 / 13 | [`gemini-notebook-visual-studio.zip` (1.73 MB)](dist/gemini-notebook-visual-studio.zip) |
-| `SK-12` | [`skills/gpt-6-3-astra-playbook/SKILL.md`](skills/gpt-6-3-astra-playbook/SKILL.md) | 内容增长 | GPT-6.3 Astra 全场景实战指南（整合架构实测 + 20 条可复用喂法） | 3 / 1 / 15 | [`gpt-6-3-astra-playbook.zip` (1.63 MB)](dist/gpt-6-3-astra-playbook.zip) |
-| `SK-13` | [`skills/gzh-daily-viral-system/SKILL.md`](skills/gzh-daily-viral-system/SKILL.md) | 内容增长 | 日更爆文公众号写作系统（`gzh-daily-viral-system` 总控）（含 12 子技能） | 27 / 5 / 13 | [`gzh-daily-viral-system.zip` (1.20 MB)](dist/gzh-daily-viral-system.zip) |
-| `SK-14` | [`skills/idea-to-story-writers-room/SKILL.md`](skills/idea-to-story-writers-room/SKILL.md) | 内容增长 | 人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室 | 2 / 0 / 5 | [`idea-to-story-writers-room.zip` (705.5 KB)](dist/idea-to-story-writers-room.zip) |
-| `SK-15` | [`skills/low-cost-3d-cloud-render/SKILL.md`](skills/low-cost-3d-cloud-render/SKILL.md) | 视频制片 | 老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集） | 2 / 1 / 7 | [`low-cost-3d-cloud-render.zip` (546.0 KB)](dist/low-cost-3d-cloud-render.zip) |
-| `SK-16` | [`skills/openmaic-courseware/SKILL.md`](skills/openmaic-courseware/SKILL.md) | 工程与 UI | 纯离线互动课件制作技能（`openmaic-courseware`） | 3 / 1 / 6 | [`openmaic-courseware.zip` (642.2 KB)](dist/openmaic-courseware.zip) |
-| `SK-17` | [`skills/paper-theatre/SKILL.md`](skills/paper-theatre/SKILL.md) | 视频制片 | 纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊） | 12 / 0 / 14 | [`paper-theatre.zip` (2.27 MB)](dist/paper-theatre.zip) |
-| `SK-18` | [`skills/parenting-first-principles/SKILL.md`](skills/parenting-first-principles/SKILL.md) | 认知与育儿 | 育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正 | 5 / 0 / 57 | [`parenting-first-principles.zip` (3.43 MB)](dist/parenting-first-principles.zip) |
-| `SK-19` | [`skills/pstack-craft-suite/SKILL.md`](skills/pstack-craft-suite/SKILL.md) | 工程与 UI | 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）（含 7 子技能） | 17 / 0 / 0 | [`pstack-craft-suite.zip` (64.7 KB)](dist/pstack-craft-suite.zip) |
-| `SK-20` | [`skills/reelcue/SKILL.md`](skills/reelcue/SKILL.md) | 视频制片 | ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎 | 11 / 10 / 10 | [`reelcue.zip` (4.47 MB)](dist/reelcue.zip) |
-| `SK-21` | [`skills/seedance-2-5-director/SKILL.md`](skills/seedance-2-5-director/SKILL.md) | 视频制片 | Seedance 2.5 制片指南（先出草稿，只渲染一次） | 3 / 1 / 15 | [`seedance-2-5-director.zip` (2.20 MB)](dist/seedance-2-5-director.zip) |
-| `SK-22` | [`skills/seedance-production-pack/SKILL.md`](skills/seedance-production-pack/SKILL.md) | 视频制片 | Seedance 2.5 投产包（想法／剧本 → 投产包） | 11 / 3 / 4 | [`seedance-production-pack.zip` (490.4 KB)](dist/seedance-production-pack.zip) |
-| `SK-23` | [`skills/sliced-digital-human-live/SKILL.md`](skills/sliced-digital-human-live/SKILL.md) | 视频制片 | 切片式 AI 数字人直播架构与落地指南 | 3 / 0 / 6 | [`sliced-digital-human-live.zip` (488.9 KB)](dist/sliced-digital-human-live.zip) |
-| `SK-24` | [`skills/story-studio-video-commerce/SKILL.md`](skills/story-studio-video-commerce/SKILL.md) | 视频制片 | Story Studio 视频号故事短视频全自动带货工作流 | 3 / 0 / 19 | [`story-studio-video-commerce.zip` (2.08 MB)](dist/story-studio-video-commerce.zip) |
-| `SK-25` | [`skills/taiwanese-youth-cinema-prompts/SKILL.md`](skills/taiwanese-youth-cinema-prompts/SKILL.md) | 视觉角色 | 台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0） | 2 / 1 / 21 | [`taiwanese-youth-cinema-prompts.zip` (3.15 MB)](dist/taiwanese-youth-cinema-prompts.zip) |
-| `SK-26` | [`skills/urban-female-character-card/SKILL.md`](skills/urban-female-character-card/SKILL.md) | 视觉角色 | 都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0） | 6 / 0 / 14 | [`urban-female-character-card.zip` (3.43 MB)](dist/urban-female-character-card.zip) |
-| `SK-27` | [`skills/vibecode-v2-master-audit/SKILL.md`](skills/vibecode-v2-master-audit/SKILL.md) | 工程与 UI | Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow） | 2 / 1 / 0 | [`vibecode-v2-master-audit.zip` (19.5 KB)](dist/vibecode-v2-master-audit.zip) |
-| `SK-28` | [`skills/viral-topic-distill/SKILL.md`](skills/viral-topic-distill/SKILL.md) | 内容增长 | 爆款选题蒸馏（Viral Topic Distill） | 3 / 3 / 11 | [`viral-topic-distill.zip` (2.46 MB)](dist/viral-topic-distill.zip) |
-| `SK-29` | [`skills/wechat-sticker-autopilot/SKILL.md`](skills/wechat-sticker-autopilot/SKILL.md) | 视觉角色 | 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） | 3 / 0 / 9 | [`wechat-sticker-autopilot.zip` (574.7 KB)](dist/wechat-sticker-autopilot.zip) |
-| `SK-30` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
+| `SK-08` | [`skills/de-ai-writing-distribution/SKILL.md`](skills/de-ai-writing-distribution/SKILL.md) | 内容增长 | 去 AI 味写作与一稿六端裂变系统（De-AI Writing Factory） | 2 / 1 / 6 | [`de-ai-writing-distribution.zip` (1.07 MB)](dist/de-ai-writing-distribution.zip) |
+| `SK-09` | [`skills/douyin-interest-card-dev/SKILL.md`](skills/douyin-interest-card-dev/SKILL.md) | 工程与 UI | 抖音兴趣卡从 0 到送审完整开发手册 | 3 / 0 / 16 | [`douyin-interest-card-dev.zip` (1.54 MB)](dist/douyin-interest-card-dev.zip) |
+| `SK-10` | [`skills/frame-accurate-poetry-video/SKILL.md`](skills/frame-accurate-poetry-video/SKILL.md) | 视频制片 | 帧级零错位 × 古诗词大片全自动生产流水线（Frame-Accurate Poetry Video） | 2 / 2 / 6 | [`frame-accurate-poetry-video.zip` (763.9 KB)](dist/frame-accurate-poetry-video.zip) |
+| `SK-11` | [`skills/gemini-neon-first-draft/SKILL.md`](skills/gemini-neon-first-draft/SKILL.md) | 视觉角色 | Gemini 4 Neon 高质量第一稿工作流（First-Draft UI Iteration Atelier） | 2 / 1 / 14 | [`gemini-neon-first-draft.zip` (1.17 MB)](dist/gemini-neon-first-draft.zip) |
+| `SK-12` | [`skills/gemini-notebook-visual-studio/SKILL.md`](skills/gemini-notebook-visual-studio/SKILL.md) | 视觉角色 | Gemini Notebook 高级视觉化工作流（1 份笔记 × 5 种视觉 × 8 套模板） | 3 / 1 / 13 | [`gemini-notebook-visual-studio.zip` (1.73 MB)](dist/gemini-notebook-visual-studio.zip) |
+| `SK-13` | [`skills/gpt-6-3-astra-playbook/SKILL.md`](skills/gpt-6-3-astra-playbook/SKILL.md) | 内容增长 | GPT-6.3 Astra 全场景实战指南（整合架构实测 + 20 条可复用喂法） | 3 / 1 / 15 | [`gpt-6-3-astra-playbook.zip` (1.63 MB)](dist/gpt-6-3-astra-playbook.zip) |
+| `SK-14` | [`skills/gzh-daily-viral-system/SKILL.md`](skills/gzh-daily-viral-system/SKILL.md) | 内容增长 | 日更爆文公众号写作系统（`gzh-daily-viral-system` 总控）（含 12 子技能） | 27 / 5 / 13 | [`gzh-daily-viral-system.zip` (1.20 MB)](dist/gzh-daily-viral-system.zip) |
+| `SK-15` | [`skills/idea-to-story-writers-room/SKILL.md`](skills/idea-to-story-writers-room/SKILL.md) | 内容增长 | 人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室 | 2 / 0 / 5 | [`idea-to-story-writers-room.zip` (705.5 KB)](dist/idea-to-story-writers-room.zip) |
+| `SK-16` | [`skills/low-cost-3d-cloud-render/SKILL.md`](skills/low-cost-3d-cloud-render/SKILL.md) | 视频制片 | 老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集） | 2 / 1 / 7 | [`low-cost-3d-cloud-render.zip` (546.0 KB)](dist/low-cost-3d-cloud-render.zip) |
+| `SK-17` | [`skills/openmaic-courseware/SKILL.md`](skills/openmaic-courseware/SKILL.md) | 工程与 UI | 纯离线互动课件制作技能（`openmaic-courseware`） | 3 / 1 / 6 | [`openmaic-courseware.zip` (642.2 KB)](dist/openmaic-courseware.zip) |
+| `SK-18` | [`skills/paper-theatre/SKILL.md`](skills/paper-theatre/SKILL.md) | 视频制片 | 纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊） | 12 / 0 / 14 | [`paper-theatre.zip` (2.27 MB)](dist/paper-theatre.zip) |
+| `SK-19` | [`skills/parenting-first-principles/SKILL.md`](skills/parenting-first-principles/SKILL.md) | 认知与育儿 | 育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正 | 5 / 0 / 57 | [`parenting-first-principles.zip` (3.43 MB)](dist/parenting-first-principles.zip) |
+| `SK-20` | [`skills/pstack-craft-suite/SKILL.md`](skills/pstack-craft-suite/SKILL.md) | 工程与 UI | 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）（含 7 子技能） | 17 / 0 / 0 | [`pstack-craft-suite.zip` (64.7 KB)](dist/pstack-craft-suite.zip) |
+| `SK-21` | [`skills/reelcue/SKILL.md`](skills/reelcue/SKILL.md) | 视频制片 | ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎 | 11 / 10 / 10 | [`reelcue.zip` (4.47 MB)](dist/reelcue.zip) |
+| `SK-22` | [`skills/seedance-2-5-director/SKILL.md`](skills/seedance-2-5-director/SKILL.md) | 视频制片 | Seedance 2.5 制片指南（先出草稿，只渲染一次） | 3 / 1 / 15 | [`seedance-2-5-director.zip` (2.20 MB)](dist/seedance-2-5-director.zip) |
+| `SK-23` | [`skills/seedance-production-pack/SKILL.md`](skills/seedance-production-pack/SKILL.md) | 视频制片 | Seedance 2.5 投产包（想法／剧本 → 投产包） | 11 / 3 / 4 | [`seedance-production-pack.zip` (490.4 KB)](dist/seedance-production-pack.zip) |
+| `SK-24` | [`skills/sliced-digital-human-live/SKILL.md`](skills/sliced-digital-human-live/SKILL.md) | 视频制片 | 切片式 AI 数字人直播架构与落地指南 | 3 / 0 / 6 | [`sliced-digital-human-live.zip` (488.9 KB)](dist/sliced-digital-human-live.zip) |
+| `SK-25` | [`skills/story-studio-video-commerce/SKILL.md`](skills/story-studio-video-commerce/SKILL.md) | 视频制片 | Story Studio 视频号故事短视频全自动带货工作流 | 3 / 0 / 19 | [`story-studio-video-commerce.zip` (2.08 MB)](dist/story-studio-video-commerce.zip) |
+| `SK-26` | [`skills/taiwanese-youth-cinema-prompts/SKILL.md`](skills/taiwanese-youth-cinema-prompts/SKILL.md) | 视觉角色 | 台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0） | 2 / 1 / 21 | [`taiwanese-youth-cinema-prompts.zip` (3.15 MB)](dist/taiwanese-youth-cinema-prompts.zip) |
+| `SK-27` | [`skills/urban-female-character-card/SKILL.md`](skills/urban-female-character-card/SKILL.md) | 视觉角色 | 都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0） | 6 / 0 / 14 | [`urban-female-character-card.zip` (3.43 MB)](dist/urban-female-character-card.zip) |
+| `SK-28` | [`skills/vibecode-v2-master-audit/SKILL.md`](skills/vibecode-v2-master-audit/SKILL.md) | 工程与 UI | Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow） | 2 / 1 / 0 | [`vibecode-v2-master-audit.zip` (19.5 KB)](dist/vibecode-v2-master-audit.zip) |
+| `SK-29` | [`skills/viral-topic-distill/SKILL.md`](skills/viral-topic-distill/SKILL.md) | 内容增长 | 爆款选题蒸馏（Viral Topic Distill） | 3 / 3 / 11 | [`viral-topic-distill.zip` (2.46 MB)](dist/viral-topic-distill.zip) |
+| `SK-30` | [`skills/wechat-sticker-autopilot/SKILL.md`](skills/wechat-sticker-autopilot/SKILL.md) | 视觉角色 | 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） | 3 / 0 / 9 | [`wechat-sticker-autopilot.zip` (574.7 KB)](dist/wechat-sticker-autopilot.zip) |
+| `SK-31` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
 
 ## 安装单个 Skill 到本地 Agent
 

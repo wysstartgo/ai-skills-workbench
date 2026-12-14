@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T03:07:52Z",
+  "generated_at": "2026-12-14T06:40:30Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 30,
+    "total_skills": 31,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 183,
-    "total_scripts": 33,
-    "total_images": 369,
-    "total_zip_bytes": 51915335,
-    "total_zip_human": "49.51 MB"
+    "total_refs": 185,
+    "total_scripts": 34,
+    "total_images": 375,
+    "total_zip_bytes": 53038558,
+    "total_zip_human": "50.58 MB"
   },
   "categories": [
     {
@@ -1836,6 +1836,176 @@
     {
       "index": 8,
       "code": "SK-08",
+      "id": "de-ai-writing-distribution",
+      "name": "de-ai-writing-distribution",
+      "title": "去 AI 味写作与一稿六端裂变系统（De-AI Writing Factory）",
+      "description": "去 AI 味写作与一稿六端原生裂变系统（De-AI Writing & 6-Platform Distribution Factory，@Stanleysobest《AI Agent 内容工业化》第 2 篇）。包含「AI 塑料味处决黑名单（BANNED_WORDS.md 6大重灾区）」「≤120 行法医级个人声纹库（VOICE.md）」「5 分钟人类原始弹药 + 蓝图追问」「主笔 × 毒舌主编上下文隔离双进程改稿」以及「1 鱼 6 吃原生裂变协议（X ≤256 加权字符主推、X 串推、小红书卡片、抖音 60 秒带换气停顿口播、评论区钓鱼首评、公众号长阅读）」，并内置零依赖脚手架与 AI 味体检扫描 CLI。当用户说「去 AI 味」「别写得像机器人」「提取写作声纹」「VOICE.md」「毒舌主编改稿」「一稿多发 / 一稿六端裂变」「改写为 X/小红书/抖音/公众号」「搭个人内容中台」时触发。",
+      "category": "writing-growth",
+      "tags": [
+        "去AI味",
+        "VOICE.md",
+        "一鱼六吃",
+        "毒舌主编"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/de-ai-writing-distribution",
+        "skill_md": "skills/de-ai-writing-distribution/SKILL.md",
+        "zip": "dist/de-ai-writing-distribution.zip"
+      },
+      "stats": {
+        "total_files": 11,
+        "refs": 2,
+        "scripts": 1,
+        "images": 6,
+        "zip_bytes": 1123223,
+        "zip_human": "1.07 MB"
+      },
+      "cover_image": "assets/images/01_cover_tear_ai_slop.jpg",
+      "images": [
+        "assets/images/01_cover_tear_ai_slop.jpg",
+        "assets/images/02_writer_vs_toxic_editor.jpg",
+        "assets/images/03_voice_fingerprint.jpg",
+        "assets/images/04_delete_banned_words.jpg",
+        "assets/images/05_six_platform_distribution.jpg",
+        "assets/images/06_ai_slop_comparison_table.jpg"
+      ],
+      "refs": [
+        "references/01-banned-words-and-rewrite-table.md",
+        "references/02-prompts-and-six-platform-specs.md"
+      ],
+      "scripts": [
+        "scripts/studio_kit.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/de-ai-writing-distribution/SKILL.md",
+          "kind": "doc",
+          "size": 8673,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/MEDIA_NOTICE.md",
+          "repo_path": "skills/de-ai-writing-distribution/assets/MEDIA_NOTICE.md",
+          "kind": "doc",
+          "size": 1256,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_cover_tear_ai_slop.jpg",
+          "repo_path": "skills/de-ai-writing-distribution/assets/images/01_cover_tear_ai_slop.jpg",
+          "kind": "image",
+          "size": 139056,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_writer_vs_toxic_editor.jpg",
+          "repo_path": "skills/de-ai-writing-distribution/assets/images/02_writer_vs_toxic_editor.jpg",
+          "kind": "image",
+          "size": 209275,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_voice_fingerprint.jpg",
+          "repo_path": "skills/de-ai-writing-distribution/assets/images/03_voice_fingerprint.jpg",
+          "kind": "image",
+          "size": 194680,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_delete_banned_words.jpg",
+          "repo_path": "skills/de-ai-writing-distribution/assets/images/04_delete_banned_words.jpg",
+          "kind": "image",
+          "size": 247327,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_six_platform_distribution.jpg",
+          "repo_path": "skills/de-ai-writing-distribution/assets/images/05_six_platform_distribution.jpg",
+          "kind": "image",
+          "size": 196775,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_ai_slop_comparison_table.jpg",
+          "repo_path": "skills/de-ai-writing-distribution/assets/images/06_ai_slop_comparison_table.jpg",
+          "kind": "image",
+          "size": 130852,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/01-banned-words-and-rewrite-table.md",
+          "repo_path": "skills/de-ai-writing-distribution/references/01-banned-words-and-rewrite-table.md",
+          "kind": "doc",
+          "size": 5061,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/02-prompts-and-six-platform-specs.md",
+          "repo_path": "skills/de-ai-writing-distribution/references/02-prompts-and-six-platform-specs.md",
+          "kind": "doc",
+          "size": 5383,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/studio_kit.py",
+          "repo_path": "skills/de-ai-writing-distribution/scripts/studio_kit.py",
+          "kind": "script",
+          "size": 7838,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "核心铁律：AI 塑料味是怎么被“喂”出来的？"
+        },
+        {
+          "level": 2,
+          "text": "工作区中台结构（衔接上游爆款选题雷达）"
+        },
+        {
+          "level": 2,
+          "text": "四步工业化流水线（严格按序执行）"
+        },
+        {
+          "level": 3,
+          "text": "Step 1：法医级提取个人声纹（`VOICE.md`）"
+        },
+        {
+          "level": 3,
+          "text": "Step 2：人类 5 分钟「原始弹药投喂」与蓝图追问"
+        },
+        {
+          "level": 3,
+          "text": "Step 3：双进程对抗编辑（主笔 × 毒舌主编）"
+        },
+        {
+          "level": 3,
+          "text": "Step 4：「母稿 → 六大平台」原生语法裂变（1 鱼 6 吃）"
+        },
+        {
+          "level": 2,
+          "text": "按需加载参考文档与工具"
+        },
+        {
+          "level": 2,
+          "text": "清醒收尾"
+        }
+      ],
+      "markdown": "# 去 AI 味写作与一稿六端裂变系统（De-AI Writing Factory）\n\n> 源自 Stanley（`@Stanleysobest`）开源/实战方法论系列第 2 篇《[别再让 AI 替你写塑料废话了：用 AI Agent 搭一套「去 AI 味写作与一稿六端裂变系统」](https://x.com/Stanleysobest/status/2131980658792915049)》。  \n> 上游姊妹篇：[第 1 篇《跨六大平台爆款数据蒸馏系统》](https://x.com/Stanleysobest/status/2131794999499223421)（对应仓库内 `viral-topic-distill`）。\n\n![撕掉 AI 塑料味主视觉](assets/images/01_cover_tear_ai_slop.jpg)\n\n## 核心铁律：AI 塑料味是怎么被“喂”出来的？\n\n在贴指令前先堵死 3 个底层死穴——模型写得像机器人通常不是模型笨，而是**生产流水线本身就是错的**：\n\n| 死穴 | 失败机制 | 工程解法 |\n|---|---|---|\n| **1. 同窗大杂烩** | 找资料、构思、起草、审稿塞进同一对话，模型触发概率均值回归，滑向安全却平庸的「均值废话（Average Slop）」 | 拆分为 **蓝图确认 → 主笔起草 → 全新干净上下文毒舌主编手术** 三段隔离进程 |\n| **2. 零声纹约束** | 只喊“接地气、干货、不要 AI 味”，未建个人语言指纹，模型只能回退到低配公众号腔 + 英文翻译腔 | 从 5–8 篇标杆文章法医级提取 **≤ 120 行 `VOICE.md`**，并挂载硬红线 `BANNED_WORDS.md` |\n| **3. 生搬硬套多发** | 同一篇母稿复制粘贴发全网，违背 X（信息密度）、小红书（视觉清单）、抖音（每 8 秒换气与冲突）原生语法 | 定稿后再运行 **「1 鱼 6 吃」原生语法裂变协议** |\n\n---\n\n## 工作区中台结构（衔接上游爆款选题雷达）\n\n运行 `python3 scripts/studio_kit.py init --dir ./content-studio` 一键初始化本地内容中台：\n\n```text\ncontent-studio/\n├── VOICE.md                      # 你的永久声纹基因（≤ 120 行，随爆款微调迭代）\n├── BANNED_WORDS.md               # 6 大类 AI 塑料味处决黑名单（逢见必杀）\n├── samples/                      # 放 5–8 篇本人满意或对标的非 AI 时代标杆文章\n├── 01_topics/                    # 上游 topic-distill 产出的高胜率选题与痛点证据链\n├── 02_raw_notes/                 # 人类 5 分钟语音倒出的真实观点、案例与狠话\n├── 03_drafts/                    # v1_raw.md（主笔）→ v2_final.md（毒舌主编）\n└── 04_distribution/              # 一键裂变的 X / 小红书 / 抖音 / 公众号 / 首评成品\n```\n\n---\n\n## 四步工业化流水线（严格按序执行）\n\n### Step 1：法医级提取个人声纹（`VOICE.md`）\n\n![写作声纹 VOICE.md](assets/images/03_voice_fingerprint.jpg)\n\n向 `samples/` 放入 5–8 篇代表作后，提取不总结剧情、只解剖语言指纹的 `VOICE.md`（**≤ 120 行**）：\n1. **句式与呼吸感**：平均句长、长短句交替节奏、段落换行频率；\n2. **开篇与转折习惯**：前 3 句抓人模板与段间衔接方式；\n3. **词汇偏好与比喻**：具象动词、口语词与跨界类比习惯；\n4. **态度与情绪温度**：冷峻克制 / 犀利反讽 / 一线实操老炮；\n5. **10 条语言红线**：结合 `BANNED_WORDS.md` 明文禁令。\n\n### Step 2：人类 5 分钟「原始弹药投喂」与蓝图追问\n\n![AI 黑话处决](assets/images/04_delete_banned_words.jpg)\n\n**严禁拿到选题直接让 AI 写全文！** 必须先由人类用语音或随手记录向 `02_raw_notes/raw_notes.md` 倒进 3 样东西：\n1. **核心偏见 / 反常识立场**：市面上大家都在瞎扯什么？\n2. **1–2 个真实经历或实测数字**：机器编不出来的血肉与踩坑现场；\n3. **想留给读者的一句狠话**。\n\n随后要求 Agent **只出蓝图与标题（≤ 100 个 X 加权字符）**，标出 `raw_notes.md` 嵌入位置，并**主动向用户追问 2 个缺失细节**；人工拍板后再进入 Step 3。\n\n### Step 3：双进程对抗编辑（主笔 × 毒舌主编）\n\n![主笔与毒舌主编](assets/images/02_writer_vs_toxic_editor.jpg)\n\n利用独立会话或隔离 Subagent，彻底分离写作上下文与审稿上下文：\n- **进程 A（主笔 Agent）**：读取大纲、`VOICE.md`、`BANNED_WORDS.md` 与 `raw_notes.md`，一气呵成产出 `03_drafts/v1_raw.md`。\n- **进程 B（独立干净上下文 · 毒舌主编 Agent）**：不看进程 A 过程，以陌生人冷酷视角执行三轮手术输出 `03_drafts/v2_final.md`：\n  1. **【杀废话】**：处决黑名单词汇与骑墙过渡段，**至少砍掉 15%–20% 水字数**；\n  2. **【破排比】**：打碎工整三段式/四字排比，改写为长句配极短句；\n  3. **【逼具象】**：把空洞形容词全部替换为具体数字、动作或画面；\n  4. **附《手术日志》**：列出切掉的最重 AI 味病灶。\n\n> **本地量化体检 Gate**：在进程 B 前后可运行 `python3 scripts/studio_kit.py scan-slop --file 03_drafts/v1_raw.md` 快速扫描黑名单命中、对称排比与空洞形容词密度。\n\n### Step 4：「母稿 → 六大平台」原生语法裂变（1 鱼 6 吃）\n\n![一稿六端裂变](assets/images/05_six_platform_distribution.jpg)\n\n母稿 `03_drafts/v2_final.md` 定稿后，按各平台算法与阅读姿势一次性生成 6 份成品写入 `04_distribution/`（详尽字数、节奏与结构校验见 [六端提示词与参数规范](references/02-prompts-and-six-platform-specs.md)）：\n\n| 编号 | 分发产物 | 原生算法硬指标 |\n|---|---|---|\n| 1 | **X 引流主推短推** | **≤ 256 个 X 加权字符**（中文/全角=2，英文数字=1），首句强反差钩子 + 3 个短 bullet + 长文导流 |\n| 2 | **X 串推版（Thread）** | 5–7 条高密度短推，每条结尾带悬念断句，适合独立发布二次吃流量 |\n| 3 | **小红书图文脚本** | 1 个封面大字（≤ 15 字，含明确收益/痛点）+ 6–8 页滑动卡片（每页 ≤ 80 字，强清单收藏感）+ 标签 |\n| 4 | **抖音/短视频 60s 口播** | 彻底去掉书面语；前 3 秒零铺垫抛冲突结果；用 `/` 标出换气停顿与重音词 |\n| 5 | **评论区钓鱼首评** | 3 条适合置顶引发站队争论的开放式问题，拉高互动权重 |\n| 6 | **公众号 / Newsletter** | 小标题层级重构 + 导语悬念 + 核心金句加粗，适配长阅读呼吸感 |\n\n> 字符校验命令：`python3 scripts/studio_kit.py x-len --file 04_distribution/01_x_main.txt --limit 256`\n\n---\n\n## 按需加载参考文档与工具\n\n| 模块 | 文件路径 | 核心用途 |\n|---|---|---|\n| **黑名单与声纹模板** | [01-banned-words-and-rewrite-table.md](references/01-banned-words-and-rewrite-table.md) | 完整 6 大重灾区处决表（含图 6 逐行原文对照）+ `BANNED_WORDS.md` / `VOICE.md` / `raw_notes.md` 模板 |\n| **四步提示词与裂变细则** | [02-prompts-and-six-platform-specs.md](references/02-prompts-and-six-platform-specs.md) | Step 1–4 完整可复制指令、双进程调度约定、X 加权规则与全流程每周 2 小时排班表 |\n| **中台脚手架与体检 CLI** | [scripts/studio_kit.py](scripts/studio_kit.py) | `init` 初始化目录、`scan-slop` 扫描 AI 塑料味、`x-len` 校验 X 加权字符 |\n| **视觉素材溯源** | [assets/MEDIA_NOTICE.md](assets/MEDIA_NOTICE.md) | 本 Skill 6 张原图清单、关联第 1 篇说明与系列预告记录 |\n\n## 清醒收尾\n\n这套「声纹库 + 黑名单 + 毒舌主编双进程 + 六端裂变」架构能把一切平庸表达磨损削到零，但 AI 只是一台诚实的放大器：**机器负责消灭 80% 搬砖与改写体力活，人类必须死守那 20% 真金白银交学费换来的反常识洞察与一手体验。**\n",
+      "frontmatter": {
+        "name": "de-ai-writing-distribution",
+        "description": "去 AI 味写作与一稿六端原生裂变系统（De-AI Writing & 6-Platform Distribution Factory，@Stanleysobest《AI Agent 内容工业化》第 2 篇）。包含「AI 塑料味处决黑名单（BANNED_WORDS.md 6大重灾区）」「≤120 行法医级个人声纹库（VOICE.md）」「5 分钟人类原始弹药 + 蓝图追问」「主笔 × 毒舌主编上下文隔离双进程改稿」以及「1 鱼 6 吃原生裂变协议（X ≤256 加权字符主推、X 串推、小红书卡片、抖音 60 秒带换气停顿口播、评论区钓鱼首评、公众号长阅读）」，并内置零依赖脚手架与 AI 味体检扫描 CLI。当用户说「去 AI 味」「别写得像机器人」「提取写作声纹」「VOICE.md」「毒舌主编改稿」「一稿多发 / 一稿六端裂变」「改写为 X/小红书/抖音/公众号」「搭个人内容中台」时触发。"
+      },
+      "searchable": "de-ai-writing-distribution 去 ai 味写作与一稿六端裂变系统（de-ai writing factory） 去 ai 味写作与一稿六端原生裂变系统（de-ai writing & 6-platform distribution factory，@stanleysobest《ai agent 内容工业化》第 2 篇）。包含「ai 塑料味处决黑名单（banned_words.md 6大重灾区）」「≤120 行法医级个人声纹库（voice.md）」「5 分钟人类原始弹药 + 蓝图追问」「主笔 × 毒舌主编上下文隔离双进程改稿」以及「1 鱼 6 吃原生裂变协议（x ≤256 加权字符主推、x 串推、小红书卡片、抖音 60 秒带换气停顿口播、评论区钓鱼首评、公众号长阅读）」，并内置零依赖脚手架与 ai 味体检扫描 cli。当用户说「去 ai 味」「别写得像机器人」「提取写作声纹」「voice.md」「毒舌主编改稿」「一稿多发 / 一稿六端裂变」「改写为 x/小红书/抖音/公众号」「搭个人内容中台」时触发。 去ai味 voice.md 一鱼六吃 毒舌主编  references/01-banned-words-and-rewrite-table.md references/02-prompts-and-six-platform-specs.md scripts/studio_kit.py"
+    },
+    {
+      "index": 9,
+      "code": "SK-09",
       "id": "douyin-interest-card-dev",
       "name": "douyin-interest-card-dev",
       "title": "抖音兴趣卡从 0 到送审完整开发手册",
@@ -2063,8 +2233,8 @@
       "searchable": "douyin-interest-card-dev 抖音兴趣卡从 0 到送审完整开发手册 use when building, debugging, configuring, verifying, or submitting douyin interest cards (抖音兴趣卡) via interest-card-cli with local coding ai or via douyin creator center ai studio (ai 工坊) web chat—including card architecture, /api/dy_card/data contracts, @open-dy/threejs 3d integration, feed-card.json shell assets via reply, card-to-landing-page handoff, cloud browser screenshots, and publish pre-checks. 抖音兴趣卡 schema 端到端验证  references/architecture-data-and-3d.md references/quickstart-and-web-chat.md references/verification-publish-and-pitfalls.md "
     },
     {
-      "index": 9,
-      "code": "SK-09",
+      "index": 10,
+      "code": "SK-10",
       "id": "frame-accurate-poetry-video",
       "name": "frame-accurate-poetry-video",
       "title": "帧级零错位 × 古诗词大片全自动生产流水线（Frame-Accurate Poetry Video）",
@@ -2224,8 +2394,8 @@
       "searchable": "frame-accurate-poetry-video 帧级零错位 × 古诗词大片全自动生产流水线（frame-accurate poetry video） frame-accurate ai long-form video replication and original classical chinese poetry film production skill (by andy feng @andyfeng2016, battle-tested across 87 shots / 7,298 frames / 243.27s with zero frame drift). provides dual workflows—workflow a (url frame-accurate shot-by-shot replication) and workflow b (tts-first classical poetry cinema)—feeding a shared 6-stage industrial engine enforcing 9 non-negotiable engineering rules and 14 failure fixes (strict shot-vs-subtitle track separation, cumulative frame rounding with concat-filter re-encoding, 5-point full-clip visual qc, localized opencv telea watermark removal, 3-item secondary asr audio verification against classical chinese/japanese tts mispronunciation, and 4-variant +faststart delivery). trigger for ai long-video replication, classical chinese poetry video pipelines, fixing ai video frame/subtitle drift, tts mispronunciation qa, or batch ai video assembly (逐帧复刻/古诗词大片/长视频零错位/二次验音/五点抽检/分批替换). 帧级卡点 ffmpeg 诗意视频  references/01-dual-workflow-and-frame-specs.md references/02-nine-rules-and-14-fixes-playbook.md scripts/assemble_and_verify.py scripts/download_and_analyze.py"
     },
     {
-      "index": 10,
-      "code": "SK-10",
+      "index": 11,
+      "code": "SK-11",
       "id": "gemini-neon-first-draft",
       "name": "gemini-neon-first-draft",
       "title": "Gemini 4 Neon 高质量第一稿工作流（First-Draft UI Iteration Atelier）",
@@ -2461,8 +2631,8 @@
       "searchable": "gemini-neon-first-draft gemini 4 neon 高质量第一稿工作流（first-draft ui iteration atelier） 面向 ai ui 设计的从 0 到 1 高质量第一稿工作流（提炼自 @ianneo_ai《用 gemini 4 neon 从 0 到 1 磨出高质量第一稿》）。涵盖“拆透参考机制→三版同台探方向与整版打回→拆硬框与单主角生长→200%自查与红框定点精修→4:3画布同框收官”，以及单方案扩展多屏、克制微动效、webgl2 浅色 liquid glass 工程规范和反 ai 味自检 cli。当用户给参考图/设计系统让 ai 做 ui、觉得“第一稿很廉价/有 ai 味”、要做三版方向对比或修复材质/对齐/留白瑕疵时使用。 霓虹首稿 快速出图 gemini  references/01-five-step-prompts-and-defects.md references/02-aesthetic-judgment-and-resources.md scripts/first_draft_reviewer.py"
     },
     {
-      "index": 11,
-      "code": "SK-11",
+      "index": 12,
+      "code": "SK-12",
       "id": "gemini-notebook-visual-studio",
       "name": "gemini-notebook-visual-studio",
       "title": "Gemini Notebook 高级视觉化工作流（1 份笔记 × 5 种视觉 × 8 套模板）",
@@ -2678,8 +2848,8 @@
       "searchable": "gemini-notebook-visual-studio gemini notebook 高级视觉化工作流（1 份笔记 × 5 种视觉 × 8 套模板） gemini notebook（原 notebooklm，接入 nano banana 3）全模态视觉化创作工作流。把 1 份纯文字笔记、英文长文、x 文章、研报或带字幕 youtube 视频一键变成 5 种高级中文视觉成品（杂志级高密度信息图、交互式思维导图、防踩坑流程图、nano banana 3 多页原生漫画与按页 revise 修订、带配音的动态解说视频概览），内置完整 8 套提示词模板、200 字角色卡机制、单源锁定防串味工作台设法、google ai free/plus/pro 权益限额对照及自动化脚本。当用户说「用 gemini notebook / notebooklm 出图」「长文转信息图/漫画/解说视频」「把文章变成杂志图解或连载漫画」「notebooklm studio 怎么写提示词」时使用。 notebooklm 信息图 视觉工坊  references/01-workspace-and-studio-workflow.md references/02-eight-visual-prompt-templates.md references/03-notebooklm-quotas-and-automation.md scripts/notebook_visual_kit.py"
     },
     {
-      "index": 12,
-      "code": "SK-12",
+      "index": 13,
+      "code": "SK-13",
       "id": "gpt-6-3-astra-playbook",
       "name": "gpt-6-3-astra-playbook",
       "title": "GPT-6.3 Astra 全场景实战指南（整合架构实测 + 20 条可复用喂法）",
@@ -2943,8 +3113,8 @@
       "searchable": "gpt-6-3-astra-playbook gpt-6.3 astra 全场景实战指南（整合架构实测 + 20 条可复用喂法） gpt-6.3 astra (gpt-6.3-astra) 全场景实战喂法与生产力工作流合集（整合 @ayi_ainotes 17 大神级实测与 4 套高阶工作流 + @mileson07 15 个可复现案例、20 条零门槛直抄提示词与新手 8 问避坑）。覆盖三大能力跃迁（订阅 3× 额度、原生音视频理解、codex ∞ 24h 持久模式 + clock 工具）、三层能力模型（找出来→推出来→做出来）、blender/three.js 零外部素材交付、<100kb 离线网页、三轮“每次只改一件事”精修法、5 道无文件认知校验题、critical 网安风控与 >272k/fast 计费跳档防烧钱护栏及 cli 工具。当用户使用 gpt-6.3 astra、开启 codex ∞ 持久模式、分析录屏/音频/文档一致性、制作 3d/网页/解说成片、选档位或控制 api 成本时使用。 长文策略 结构推演 astra  references/01-17-verified-cases-catalog.md references/02-four-prompt-workflows-and-guardrails.md references/03-15-practical-cases-and-20-prompts.md scripts/astra_playbook.py"
     },
     {
-      "index": 13,
-      "code": "SK-13",
+      "index": 14,
+      "code": "SK-14",
       "id": "gzh-daily-viral-system",
       "name": "gzh-daily-viral-system",
       "title": "日更爆文公众号写作系统（`gzh-daily-viral-system` 总控）",
@@ -3674,8 +3844,8 @@
       "searchable": "gzh-daily-viral-system 日更爆文公众号写作系统（`gzh-daily-viral-system` 总控） use when building, operating, or automating a daily wechat official account (微信公众号) viral writing workflow—covering account positioning, viral topic discovery and trend analysis, cloze-style human-skeleton longform/short-post writing with voice profiles, 100k+ title generation, 2.35:1 safe-zone covers, charts and logic diagrams, wechat html layout, and multi-platform video/article repurposing via the 10 open-source gzh-skills. 12 子技能 公众号日更 矩阵运营 baokuan-article-analysis 爆款文章分析 baokuan-title-generator 爆款标题生成器（科技 / ai / 互联网向） global-content-search 全域内容搜索 gzh-explosive-content-detector 公众号爆款文章查询 gzh-longform-writer 公众号长文写作 gzh-positioning 公众号定位三件套 gzh-short-post 公众号短文写作 space-chart-image chart image：ai 图表绘制器 space-gzh-cover 公众号封面制作（2.35:1） space-text-logic-diagram 文本逻辑关系图 space-wechat-layout 微信公众号排版 xhs-hotnotes 小红书爆款笔记查询 references/article-workflow-and-methodology.md references/gzh-skills-index-and-safety.md skills/baokuan-article-analysis/skill.md skills/baokuan-article-analysis/references/default-sectors.json skills/baokuan-title-generator/skill.md skills/global-content-search/skill.md skills/global-content-search/references/changelog.md skills/global-content-search/references/options.md skills/gzh-explosive-content-detector/skill.md skills/gzh-explosive-content-detector/references/gzh_explosive_content_workflow.md skills/gzh-explosive-content-detector/references/gzh_trend_data_format.md skills/gzh-longform-writer/skill.md skills/gzh-longform-writer/references/method-templates.md skills/gzh-positioning/skill.md skills/gzh-positioning/references/menu-blueprints.md skills/gzh-short-post/skill.md skills/references/my-voice.md skills/space-chart-image/skill.md skills/space-chart-image/references/chart-prompts.md skills/space-gzh-cover/skill.md skills/baokuan-article-analysis/scripts/daily_sector_trends.py skills/gzh-explosive-content-detector/scripts/fetch_gzh_trends.py skills/space-chart-image/scripts/generate_chart.py skills/space-gzh-cover/scripts/check_cover.py skills/xhs-hotnotes/scripts/fetch_xhs_hot_articles.py"
     },
     {
-      "index": 14,
-      "code": "SK-14",
+      "index": 15,
+      "code": "SK-15",
       "id": "idea-to-story-writers-room",
       "name": "idea-to-story-writers-room",
       "title": "人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室",
@@ -3826,8 +3996,8 @@
       "searchable": "idea-to-story-writers-room 人人都是好编剧：从灵光点子到去 ai 味剧本的四步编剧室 interactive hollywood 6-element screenwriting and ai writers' room skill (by eian @eianlu) that transforms a raw spark, dream, or worldbuilding idea into a watertight, anti-ai-slop story or screenplay. enforces director-led creative control across 4 staged roles—brainstorm director (idea coordinate + causal why-probing + 3 genre directions), story architect (robert mckee's 6 elements with therefore/but pressure-cooker progression and genuine crisis dilemma), ruthless script doctor (6-point flaw audit), and scene-by-scene anti-ai-slop drafter (10–12 scene cards + zero emotion-telling / cliché blacklist). trigger when the user wants to turn a spark/brainstorm into a story, build a 6-element plot outline, cure middle-act sag, ruthlessly critique a story outline, or write screenplay/fiction scenes without ai clichés (把点子变成好故事/故事六要素/ai编剧室/毒舌剧本医生/分场大纲/去ai味写作). 编剧室 多agent碰撞 故事孵化  references/01-story-six-elements-and-cases.md references/02-ai-writers-room-prompts-and-anti-slop.md "
     },
     {
-      "index": 15,
-      "code": "SK-15",
+      "index": 16,
+      "code": "SK-16",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -3999,8 +4169,8 @@
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 16,
-      "code": "SK-16",
+      "index": 17,
+      "code": "SK-17",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -4149,8 +4319,8 @@
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 17,
-      "code": "SK-17",
+      "index": 18,
+      "code": "SK-18",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -4438,8 +4608,8 @@
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 18,
-      "code": "SK-18",
+      "index": 19,
+      "code": "SK-19",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -5038,8 +5208,8 @@
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 19,
-      "code": "SK-19",
+      "index": 20,
+      "code": "SK-20",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -5315,8 +5485,8 @@
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 20,
-      "code": "SK-20",
+      "index": 21,
+      "code": "SK-21",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -5750,8 +5920,8 @@
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 21,
-      "code": "SK-21",
+      "index": 22,
+      "code": "SK-22",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -6002,8 +6172,8 @@
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 22,
-      "code": "SK-22",
+      "index": 23,
+      "code": "SK-23",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -6266,8 +6436,8 @@
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 23,
-      "code": "SK-23",
+      "index": 24,
+      "code": "SK-24",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -6427,8 +6597,8 @@
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -6692,8 +6862,8 @@
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -6957,8 +7127,8 @@
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -7220,8 +7390,8 @@
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -7320,8 +7490,8 @@
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -7600,8 +7770,8 @@
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -7765,8 +7935,8 @@
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",

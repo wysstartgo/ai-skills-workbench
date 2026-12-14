@@ -28,6 +28,7 @@
     chipImages: document.getElementById("chip-images"),
     activeHeading: document.getElementById("active-heading"),
     activeSubtitle: document.getElementById("active-subtitle"),
+    jumpHeading: document.getElementById("jump-heading"),
     sortSelect: document.getElementById("sort-select"),
     tableView: document.getElementById("table-view"),
     galleryView: document.getElementById("gallery-view"),
@@ -377,10 +378,14 @@
 
   function renderCatalog() {
     const filtered = getFilteredSkills();
+    const totalCount = state.registry ? state.registry.skills.length : filtered.length;
+    if (els.jumpHeading) {
+      els.jumpHeading.textContent = `编号速查（SK-01 ~ ${totalCount}）`;
+    }
     if (state.category === "all") {
       els.activeHeading.textContent = `全部 Skills（${filtered.length}）`;
       els.activeSubtitle.textContent =
-        "统一收录全部 30 个最新沉淀包与可一键安装的独立 .zip 压缩包";
+        `统一收录全部 ${totalCount} 个最新沉淀包与可一键安装的独立 .zip 压缩包`;
     } else {
       const cat = getCategoryInfo(state.category);
       els.activeHeading.textContent = `${cat.label}（${filtered.length}）`;
