@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T09:19:40Z",
+  "generated_at": "2026-12-14T14:00:20Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 35,
+    "total_skills": 36,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 197,
-    "total_scripts": 38,
-    "total_images": 433,
-    "total_zip_bytes": 65100657,
-    "total_zip_human": "62.08 MB"
+    "total_refs": 200,
+    "total_scripts": 39,
+    "total_images": 447,
+    "total_zip_bytes": 80482685,
+    "total_zip_human": "76.75 MB"
   },
   "categories": [
     {
@@ -5976,6 +5976,243 @@
     {
       "index": 23,
       "code": "SK-23",
+      "id": "pixel-3d-explainer-workflow",
+      "name": "pixel-3d-explainer-workflow",
+      "title": "3D 像素科普动画 6 步复刻工作流",
+      "description": "零 3D 建模基础复刻高播放 3D 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 Antigravity + 4 套开源 Skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 AI 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3D 像素科普短视频、用 Three.js + Playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。",
+      "category": "video-cinema",
+      "tags": [
+        "3D像素动画",
+        "Three.js",
+        "Antigravity",
+        "科普短视频"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/pixel-3d-explainer-workflow",
+        "skill_md": "skills/pixel-3d-explainer-workflow/SKILL.md",
+        "zip": "dist/pixel-3d-explainer-workflow.zip"
+      },
+      "stats": {
+        "total_files": 21,
+        "refs": 3,
+        "scripts": 1,
+        "images": 14,
+        "zip_bytes": 15382028,
+        "zip_human": "14.67 MB"
+      },
+      "cover_image": "assets/images/00_cover_3d_pixel_window.jpg",
+      "images": [
+        "assets/images/00_cover_3d_pixel_window.jpg",
+        "assets/images/01_ref_account_engineeredwithin1.jpg",
+        "assets/images/02_step01_antigravity_models.jpg",
+        "assets/images/03_step02_installed_16_skills.jpg",
+        "assets/images/04_step03_style_spec_findings.jpg",
+        "assets/images/05_step03_9_style_ref_frames.jpg",
+        "assets/images/06_step04_free_quota_to_pro_neon.jpg",
+        "assets/images/07_step05_ai_critique_p1_p2_p3.jpg",
+        "assets/images/08_step06_v1_v2_v3_comparison.jpg",
+        "assets/images/09_video_ref_drill_thumb.jpg",
+        "assets/images/10_video_airplane_window_v3_thumb.jpg",
+        "assets/images/11_frame_ref_drill_magnet_512x.jpg",
+        "assets/images/12_frame_v3_window_hook.jpg",
+        "assets/images/13_frame_v3_round_edge_stress.jpg"
+      ],
+      "refs": [
+        "references/pixel-3d-style-spec.md",
+        "references/six-step-prompts.md",
+        "references/source-article-and-cases.md"
+      ],
+      "scripts": [
+        "scripts/pixel_3d_planner.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/pixel-3d-explainer-workflow/SKILL.md",
+          "kind": "doc",
+          "size": 7454,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover_3d_pixel_window.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/00_cover_3d_pixel_window.jpg",
+          "kind": "image",
+          "size": 109219,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_ref_account_engineeredwithin1.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/01_ref_account_engineeredwithin1.jpg",
+          "kind": "image",
+          "size": 116546,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_step01_antigravity_models.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/02_step01_antigravity_models.jpg",
+          "kind": "image",
+          "size": 56047,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_step02_installed_16_skills.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/03_step02_installed_16_skills.jpg",
+          "kind": "image",
+          "size": 205232,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_step03_style_spec_findings.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/04_step03_style_spec_findings.jpg",
+          "kind": "image",
+          "size": 156754,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_step03_9_style_ref_frames.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/05_step03_9_style_ref_frames.jpg",
+          "kind": "image",
+          "size": 192621,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_step04_free_quota_to_pro_neon.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/06_step04_free_quota_to_pro_neon.jpg",
+          "kind": "image",
+          "size": 68505,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_step05_ai_critique_p1_p2_p3.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/07_step05_ai_critique_p1_p2_p3.jpg",
+          "kind": "image",
+          "size": 121705,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_step06_v1_v2_v3_comparison.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/08_step06_v1_v2_v3_comparison.jpg",
+          "kind": "image",
+          "size": 374335,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_video_ref_drill_thumb.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/09_video_ref_drill_thumb.jpg",
+          "kind": "image",
+          "size": 130043,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/10_video_airplane_window_v3_thumb.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/10_video_airplane_window_v3_thumb.jpg",
+          "kind": "image",
+          "size": 145134,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/11_frame_ref_drill_magnet_512x.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/11_frame_ref_drill_magnet_512x.jpg",
+          "kind": "image",
+          "size": 151871,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/12_frame_v3_window_hook.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/12_frame_v3_window_hook.jpg",
+          "kind": "image",
+          "size": 359347,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/13_frame_v3_round_edge_stress.jpg",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/images/13_frame_v3_round_edge_stress.jpg",
+          "kind": "image",
+          "size": 290747,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/01_ref_drill_engineeredwithin1_15s.mp4",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/videos/01_ref_drill_engineeredwithin1_15s.mp4",
+          "kind": "doc",
+          "size": 4238313,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/02_output_airplane_window_v3_15s.mp4",
+          "repo_path": "skills/pixel-3d-explainer-workflow/assets/videos/02_output_airplane_window_v3_15s.mp4",
+          "kind": "doc",
+          "size": 8913534,
+          "previewable": false
+        },
+        {
+          "rel_path": "references/pixel-3d-style-spec.md",
+          "repo_path": "skills/pixel-3d-explainer-workflow/references/pixel-3d-style-spec.md",
+          "kind": "doc",
+          "size": 6399,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/six-step-prompts.md",
+          "repo_path": "skills/pixel-3d-explainer-workflow/references/six-step-prompts.md",
+          "kind": "doc",
+          "size": 9887,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/source-article-and-cases.md",
+          "repo_path": "skills/pixel-3d-explainer-workflow/references/source-article-and-cases.md",
+          "kind": "doc",
+          "size": 6203,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/pixel_3d_planner.py",
+          "repo_path": "skills/pixel-3d-explainer-workflow/scripts/pixel_3d_planner.py",
+          "kind": "script",
+          "size": 20033,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "核心心法：先拆《风格说明.md》，再让 AI 写 3D 代码"
+        },
+        {
+          "level": 2,
+          "text": "适用场景"
+        },
+        {
+          "level": 2,
+          "text": "目录结构蓝图"
+        },
+        {
+          "level": 2,
+          "text": "6 步标准生产流程与免费/Pro 门槛"
+        },
+        {
+          "level": 2,
+          "text": "核心技术红线（从实测提炼）"
+        },
+        {
+          "level": 2,
+          "text": "工具脚本与配套资源"
+        }
+      ],
+      "markdown": "# 3D 像素科普动画 6 步复刻工作流\n\n> 源头出处：[大卫｜AI抄作业 (@AI_DVD6)](https://x.com/AI_DVD6/status/2132098753955778947) · 原文长文：[不会编程也能做 3D 像素动画？我用 Google Antigravity 跑了一遍（6 个步骤，指令全公开）](https://x.com/i/article/2131853090361856001) · 对标风格参考：[Instagram @engineeredwithin1](https://www.instagram.com/engineeredwithin1/)\n\n## 核心心法：先拆《风格说明.md》，再让 AI 写 3D 代码\n\n不要直接用一句提示词让 AI“帮我做一个 3D 科普视频”。本工作流把原本不可控的审美变成可复用资产：**先让 AI 逐帧看完同账号 2–3 条爆款视频，量化出像素栅格、Toon/Bayer 着色、色板 HEX、BPM 节拍与 HUD 坐标写成《风格说明.md》和 `style-refs/` 代表帧；再换全新科普选题按说明书用 Three.js + Playwright + Python 合成配乐 + FFmpeg 自动化渲染出片，并通过“AI 审片找穿帮 -> 人类指定最佳几秒拉齐全片标准”两轮迭代定稿。**\n\n## 适用场景\n\n- 制作无真人出镜、零旁白纯 HUD 信息卡驱动的 15 秒竖屏（`1080×1920 @ 60fps`）硬核科普 / 机械拆解 / 原理演示动画\n- 使用 Google Antigravity + Three.js 自动搭建“浏览器逐帧渲染 + 代码合成电子配乐 + FFmpeg 压制”全链路流水线\n- 想“学画风不搬内容”，把某个爆款账号的视觉语法沉淀成长期可换题复用的项目模板\n\n## 目录结构蓝图\n\n运行 `scripts/pixel_3d_planner.py init --project <dir> --topic \"<你的选题>\"` 可一键创建如下工程目录及骨架文档：\n\n```plaintext\n你的项目/\n├── refs/               # 放入 2-3 条同风格对标爆款视频（MP4）\n├── style-refs/         # 第 03 步：AI 抽取的 9 张代表帧（每条 3 张）\n├── 风格说明.md          # 第 03 步：量化后的风格说明书 + 复刻检查清单\n├── <topic-slug>/       # 第 04 步：AI 生成的 Three.js 3D 场景与音频合成脚本\n├── output/             # 非覆盖式渲染输出：_v1.mp4 / _v2.mp4 / _v3.mp4\n└── .agents/skills/     # 第 02 步：安装的 4 套 16 个开源 Skill\n```\n\n## 6 步标准生产流程与免费/Pro 门槛\n\n| 步骤 | 目标与产出 | 实测模型与耗时 | 详细文档 |\n|---|---|---|---|\n| **01｜配环境选模型** | 新建项目、`refs/` 入库，确认可用模型 | 免费版 `Gemini 4 Hydrogen` | [6步指令手册](references/six-step-prompts.md) |\n| **02｜装 4 套开源技能** | 1 条指令安装 Three.js(13) + watch + rea-video + webapp-testing 共 16 个 Skill | 免费版 · 约 5 分钟 | [6步指令手册](references/six-step-prompts.md#step-02) |\n| **03｜拆风格写说明书** | 逐帧拆解 `refs/`，生成《风格说明.md》+ 9 张代表帧 + 复刻清单 | 免费版 · 约 9 分钟（额度用尽点） | [风格技术规范](references/pixel-3d-style-spec.md) |\n| **04｜15 秒首版出片** | Three.js 搭场景 + Playwright 录 900 帧 + Python 合成电音 + FFmpeg 压 `v1` | `Pro / Gemini 4 Neon` · 约 15 分钟 | [6步指令手册](references/six-step-prompts.md#step-04) |\n| **05｜AI 挑剔审片改版** | 按 P1 叙事穿帮 / P2 动作僵硬 / P3 风格偏差排序，非覆盖生成 `v2` | `Pro / Gemini 4 Neon` · 约 5 分钟 | [6步指令手册](references/six-step-prompts.md#step-05) |\n| **06｜人类锚定最佳几秒** | 人眼找出真 3D 高光秒数（如 2–4s），抹除扁平 2D 剪影/板片，生成 `v3` | `Pro / Gemini 4 Neon` · 约 6 分钟 | [案例拆解与复盘](references/source-article-and-cases.md) |\n\n> **关键坑点提示**：开通 Google AI Pro 后若 `Gemini 4 Neon` 仍呈灰色，需**彻底退出并重启桌面端**；第一版出片若遇报错点 `Retry` 即可接续。\n\n## 核心技术红线（从实测提炼）\n\n1. **严格像素栅格**：成片 `1080×1920 @ 60fps`（15 秒 = 900 帧），但底层 3D 与 HUD 严格渲染在 `270×480` 后做 **`4×4 NearestFilter` 最近邻放大**；仅火花、磁极光环、应力线等局域发光叠加轻量平滑 Bloom。\n2. **表面着色与双通道描边**：2–3 阶 Toon 量化光照 + `4×4 Bayer` 有序抖动 + `1px`（成片 `4px`）深蓝紫描边（`#080616` / `#08112C`）。**必须同时结合 Depth 与 Normal 法线通道做描边**，否则机身接缝、窗框折角等内部结构线会发虚。\n3. **5 段式节拍结构（120 BPM / 30 帧每拍）**：`0–3s 实速钩子` → `3–5s TOO FAST TO SEE 极慢拆解` → `60%–70% 篇幅逐段 ×2 翻倍提速（3–5 步）` → `倒数 2–4s ALL TOGETHER 白闪回实速` → `最后 1–2s 无缝循环回第 0 帧`。\n4. **审片防 2D 偷懒准则**：AI 写首版常把开头、中间镜头偷懒画成“扁平剪影或 2D 板子+横线”。第 06 步必须强制将全片拉齐到“有厚度、有透视、镜头斜 45 度绕转或剖开爆炸的 3D 实物特写”。\n5. **学画风，别搬内容**：可复用像素 3D 画风、深蓝紫配色、慢放→提速→循环结构；**严禁照搬原片题材、文案与具体镜头构图**，务必用全新选题、独立建模脚本与自合成配乐。\n\n## 工具脚本与配套资源\n\n- **自动化脚手架与检查工具**：[scripts/pixel_3d_planner.py](scripts/pixel_3d_planner.py)\n  - `init`：生成完整项目目录、`STYLE_SPEC_TEMPLATE.md`（中文可直接使用）及 `style-config.json`\n  - `storyboard`：按总时长（默认 15s）与 BPM（120 / 128.57）计算 5 段结构精确帧号、拍数与倍速节奏表\n  - `prompts`：按步骤号 `1–5` 或 `review` 一键导出干净可复制的中文实战指令\n  - `qa`：输出 AI 审片 + 人类最佳几秒检查表（含 v1/v2/v3 常见 WebGL 穿帮坑）\n  - `audit`：校验本地项目目录完整性、`refs/`/`style-refs/` 状态与 `output/` 非覆盖版本序列\n- **文档集合**：\n  - [references/six-step-prompts.md](references/six-step-prompts.md) — 4 套开源 Skill 安装细节、5 条实测完整中文指令、通用审片模板、实测账单与原创合规边界\n  - [references/pixel-3d-style-spec.md](references/pixel-3d-style-spec.md) — `270×480` Three.js 管线、Toon/Bayer/描边参数、HEX 色板、HUD 像素坐标系与音乐卡点公式\n  - [references/source-article-and-cases.md](references/source-article-and-cases.md) — 原文归档、9 张爆款代表帧解读、飞机圆窗 `v1→v2→v3` 演变复盘与关联教程索引\n- **图文与视频原件**：\n  - 图库（14 张，含文章原图、9 代表帧、v1/v2/v3 对比及视频关键帧）：`assets/images/`\n  - 原片参考与实测成片（2 条 15s MP4）：[对标电钻原片](assets/videos/01_ref_drill_engineeredwithin1_15s.mp4) · [实测飞机圆窗 v3 成片](assets/videos/02_output_airplane_window_v3_15s.mp4)\n",
+      "frontmatter": {
+        "name": "pixel-3d-explainer-workflow",
+        "description": "零 3D 建模基础复刻高播放 3D 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 Antigravity + 4 套开源 Skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 AI 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3D 像素科普短视频、用 Three.js + Playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。"
+      },
+      "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
+    },
+    {
+      "index": 24,
+      "code": "SK-24",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -6251,8 +6488,8 @@
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -6686,8 +6923,8 @@
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -6938,8 +7175,8 @@
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -7202,8 +7439,8 @@
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -7363,8 +7600,8 @@
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -7628,8 +7865,8 @@
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -7893,8 +8130,8 @@
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -8156,8 +8393,8 @@
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -8256,8 +8493,8 @@
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -8536,8 +8773,8 @@
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -8701,8 +8938,8 @@
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -8862,8 +9099,8 @@
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
