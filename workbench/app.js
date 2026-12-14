@@ -38,6 +38,11 @@
     inspectorEmpty: document.getElementById("inspector-empty"),
     inspectorContent: document.getElementById("inspector-content"),
     inspectorScroll: document.getElementById("inspector-scroll"),
+    insHero: document.getElementById("ins-hero"),
+    insHeroImg: document.getElementById("ins-hero-img"),
+    insHeroBlueprint: document.getElementById("ins-hero-blueprint"),
+    insHeroSeal: document.getElementById("ins-hero-seal"),
+    insHeroZoom: document.getElementById("ins-hero-zoom"),
     insCode: document.getElementById("ins-code"),
     insCategory: document.getElementById("ins-category"),
     insSuiteBadge: document.getElementById("ins-suite-badge"),
@@ -162,7 +167,6 @@
     while (i < lines.length) {
       const line = lines[i];
 
-      // Fenced code blocks
       if (line.trim().startsWith("```")) {
         const codeLines = [];
         i += 1;
@@ -175,7 +179,6 @@
         continue;
       }
 
-      // Standalone Markdown image
       const imgMatch = line.trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
       if (imgMatch) {
         const alt = imgMatch[1].trim();
@@ -189,7 +192,6 @@
         continue;
       }
 
-      // Headings
       const hMatch = line.match(/^(#{1,4})\s+(.+)$/);
       if (hMatch) {
         const level = hMatch[1].length;
@@ -200,14 +202,12 @@
         continue;
       }
 
-      // Horizontal rule
       if (/^---+$/.test(line.trim())) {
         out.push("<hr style='border:none;border-top:1px solid var(--border-hairline);margin:14px 0;' />");
         i += 1;
         continue;
       }
 
-      // Blockquote
       if (line.trim().startsWith(">")) {
         const quoteLines = [];
         while (i < lines.length && lines[i].trim().startsWith(">")) {
@@ -218,7 +218,6 @@
         continue;
       }
 
-      // Markdown tables
       if (
         line.includes("|") &&
         i + 1 < lines.length &&
@@ -255,7 +254,6 @@
         continue;
       }
 
-      // Unordered list
       if (/^\s*[-*+]\s+/.test(line)) {
         const items = [];
         while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) {
@@ -266,7 +264,6 @@
         continue;
       }
 
-      // Ordered list
       if (/^\s*\d+\.\s+/.test(line)) {
         const items = [];
         while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
@@ -282,7 +279,6 @@
         continue;
       }
 
-      // Paragraph
       const para = [];
       while (
         i < lines.length &&
@@ -328,6 +324,12 @@
     return list;
   }
 
+  function setViewMode(mode) {
+    state.view = mode;
+    document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === mode));
+    renderCatalog();
+  }
+
   function renderSidebar() {
     const reg = state.registry;
     const skills = reg.skills;
@@ -342,7 +344,7 @@
     let catHtml = `
       <li>
         <button class="cat-item-btn ${state.category === "all" ? "active" : ""}" data-cat="all" type="button">
-          <span class="cat-label-wrap"><span class="cat-dot" style="background:#17181c;"></span><span>全部 Skills</span></span>
+          <span class="cat-label-wrap"><span class="cat-dot" style="background:#16181d;"></span><span>全部 Skills</span></span>
           <span class="mono-meta">${skills.length}</span>
         </button>
       </li>
@@ -404,34 +406,34 @@
         const suiteBadge = s.is_suite
           ? `<span class="suite-pill">套件 · ${s.sub_skill_count} 子技能</span>`
           : "";
-        const tagsHtml = s.tags
-          .slice(0, 2)
-          .map((t) => `<span class="mini-tag">${escapeHtml(t)}</span>`)
-          .join("");
+        const thumbHtml = s.cover_image
+          ? `<img src="../skills/${escapeHtml(s.id)}/${escapeHtml(s.cover_image)}" alt="" loading="lazy" />`
+          : `<span class="row-thumb-seal">${st.scripts > 0 ? "SCRIPT" : "SPEC"}</span>`;
 
         return `
           <tr class="${selectedCls}" data-id="${s.id}">
             <td><span class="code-badge">${s.code}</span></td>
             <td>
-              <div class="row-title-line">
-                <span class="row-title">${escapeHtml(s.title)}</span>
-                ${suiteBadge}
+              <div class="row-main">
+                <div class="row-thumb">${thumbHtml}</div>
+                <div class="row-text">
+                  <div class="row-title-line">
+                    <span class="row-title">${escapeHtml(s.title)}</span>
+                    ${suiteBadge}
+                  </div>
+                  <span class="row-path">${escapeHtml(s.paths.skill_md)}</span>
+                  <p class="row-desc">${escapeHtml(s.description)}</p>
+                </div>
               </div>
-              <span class="row-path">${escapeHtml(s.paths.skill_md)}</span>
-              <p class="row-desc">${escapeHtml(s.description)}</p>
             </td>
             <td>
               <span class="cat-pill"><span class="cat-dot" style="background:${cat.accent};"></span>${escapeHtml(cat.short)}</span>
-              <div class="mini-tags">${tagsHtml}</div>
-            </td>
-            <td class="stats-cell">
-              ${st.refs}R · ${st.scripts}S · ${st.images}I
-              <span class="stats-sub">${st.zip_human}</span>
+              <div class="row-stat-compact">${st.refs} 文档 · ${st.images} 图<br/>${st.zip_human}</div>
             </td>
             <td>
               <div class="row-actions">
                 <button class="mini-btn" type="button" data-action="copy" data-id="${s.id}">复制路径</button>
-                <a class="mini-btn" href="../${escapeHtml(s.paths.zip)}" download onclick="event.stopPropagation()">Zip</a>
+                <a class="mini-btn mini-btn-accent" href="../${escapeHtml(s.paths.zip)}" download onclick="event.stopPropagation()">Zip</a>
               </div>
             </td>
           </tr>
@@ -491,6 +493,20 @@
     if (!s) return;
 
     const cat = getCategoryInfo(s.category);
+    const hasCover = Boolean(s.cover_image);
+
+    els.insHero.classList.toggle("is-blueprint", !hasCover);
+    els.insHeroImg.classList.toggle("hidden", !hasCover);
+    els.insHeroBlueprint.classList.toggle("hidden", hasCover);
+    els.insHeroZoom.classList.toggle("hidden", !hasCover);
+    if (hasCover) {
+      els.insHeroImg.src = `../skills/${s.id}/${s.cover_image}`;
+      els.insHeroImg.alt = s.title;
+    } else {
+      els.insHeroImg.removeAttribute("src");
+      els.insHeroSeal.textContent = s.is_suite ? `SUITE · ${s.sub_skill_count} SKILLS` : `${s.id.toUpperCase()} · SPEC`;
+    }
+
     els.insCode.textContent = s.code;
     els.insCategory.innerHTML = `<span class="cat-dot" style="background:${cat.accent};"></span>${escapeHtml(cat.label)}`;
     els.insSuiteBadge.classList.toggle("hidden", !s.is_suite);
@@ -507,10 +523,10 @@
     els.insTags.innerHTML = s.tags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("");
 
     els.insMetrics.innerHTML = `
-      <div class="metric-cell"><div class="metric-val">${s.stats.total_files}</div><div class="metric-lbl">全部文件</div></div>
-      <div class="metric-cell"><div class="metric-val">${s.stats.refs}</div><div class="metric-lbl">参考文档</div></div>
-      <div class="metric-cell"><div class="metric-val">${s.stats.scripts}</div><div class="metric-lbl">工具脚本</div></div>
-      <div class="metric-cell"><div class="metric-val">${s.stats.images}</div><div class="metric-lbl">视觉样本</div></div>
+      <div class="metric-item"><div class="metric-val">${s.stats.total_files}</div><div class="metric-lbl">全部文件</div></div>
+      <div class="metric-item"><div class="metric-val">${s.stats.refs}</div><div class="metric-lbl">参考文档</div></div>
+      <div class="metric-item"><div class="metric-val">${s.stats.scripts}</div><div class="metric-lbl">工具脚本</div></div>
+      <div class="metric-item"><div class="metric-val">${s.stats.images}</div><div class="metric-lbl">视觉样本</div></div>
     `;
 
     els.insSuiteSection.classList.toggle("hidden", !s.is_suite);
@@ -665,6 +681,16 @@
     els.lightbox.classList.remove("hidden");
   }
 
+  function stepSelection(delta) {
+    const filtered = getFilteredSkills();
+    if (!filtered.length) return;
+    const curIdx = filtered.findIndex((item) => item.id === state.selectedId);
+    const nextIdx = curIdx < 0 ? 0 : (curIdx + delta + filtered.length) % filtered.length;
+    selectSkill(filtered[nextIdx].id);
+    const row = els.skillsTbody.querySelector(`tr[data-id="${filtered[nextIdx].id}"]`);
+    if (row) row.scrollIntoView({ block: "nearest" });
+  }
+
   function bindEvents() {
     els.searchInput.addEventListener("input", () => {
       state.query = els.searchInput.value;
@@ -682,24 +708,60 @@
     });
 
     document.addEventListener("keydown", (e) => {
-      if ((e.key === "/" || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")) &&
-          document.activeElement !== els.searchInput) {
+      const inInput = ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName || "");
+      const lightboxOpen = !els.lightbox.classList.contains("hidden");
+      const modalOpen = !els.docModal.classList.contains("hidden");
+
+      if (lightboxOpen) {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          openLightbox(state.lightboxIndex - 1);
+          return;
+        }
+        if (e.key === "ArrowRight") {
+          e.preventDefault();
+          openLightbox(state.lightboxIndex + 1);
+          return;
+        }
+      }
+
+      if ((e.key === "/" || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")) && !inInput) {
         e.preventDefault();
         els.searchInput.focus();
         els.searchInput.select();
+        return;
       }
+
       if (e.key === "Escape") {
-        els.docModal.classList.add("hidden");
-        els.lightbox.classList.add("hidden");
+        if (lightboxOpen) {
+          els.lightbox.classList.add("hidden");
+          return;
+        }
+        if (modalOpen) {
+          els.docModal.classList.add("hidden");
+          return;
+        }
+      }
+
+      if (!inInput && !lightboxOpen && !modalOpen) {
+        if (e.key.toLowerCase() === "v" && !e.metaKey && !e.ctrlKey) {
+          setViewMode(state.view === "table" ? "gallery" : "table");
+          return;
+        }
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          stepSelection(1);
+          return;
+        }
+        if (e.key === "ArrowUp") {
+          e.preventDefault();
+          stepSelection(-1);
+        }
       }
     });
 
     document.querySelectorAll(".seg-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.view = btn.dataset.view;
-        document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b === btn));
-        renderCatalog();
-      });
+      btn.addEventListener("click", () => setViewMode(btn.dataset.view));
     });
 
     els.sortSelect.addEventListener("change", () => {
@@ -776,6 +838,13 @@
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
 
+    els.insHeroZoom.addEventListener("click", () => {
+      const s = getSelectedSkill();
+      if (!s || !s.images.length) return;
+      const idx = s.cover_image ? Math.max(0, s.images.indexOf(s.cover_image)) : 0;
+      openLightbox(idx);
+    });
+
     els.insCopyPath.addEventListener("click", () => {
       const s = getSelectedSkill();
       if (s) copyText(s.paths.skill_md, "主文档路径");
@@ -784,6 +853,16 @@
     els.insCopyInstall.addEventListener("click", () => {
       const s = getSelectedSkill();
       if (s) copyText(`cp -r skills/${s.id} ~/.agents/skills/`, "安装命令");
+    });
+
+    document.querySelectorAll(".addr-copy-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const s = getSelectedSkill();
+        if (!s) return;
+        const key = btn.dataset.addrTarget;
+        const val = s.paths[key];
+        if (val) copyText(val, "精确路径");
+      });
     });
 
     els.copyServeBtn.addEventListener("click", () => {
