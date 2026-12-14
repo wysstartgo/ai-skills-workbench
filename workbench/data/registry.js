@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T06:47:37Z",
+  "generated_at": "2026-12-14T07:22:38Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 32,
+    "total_skills": 33,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 188,
-    "total_scripts": 35,
-    "total_images": 411,
-    "total_zip_bytes": 62503561,
-    "total_zip_human": "59.61 MB"
+    "total_refs": 193,
+    "total_scripts": 36,
+    "total_images": 417,
+    "total_zip_bytes": 63777167,
+    "total_zip_human": "60.82 MB"
   },
   "categories": [
     {
@@ -53,6 +53,184 @@ window.SKILLS_REGISTRY = {
     {
       "index": 1,
       "code": "SK-01",
+      "id": "ai-camera-movements-100",
+      "name": "ai-camera-movements-100",
+      "title": "最全 AI 运镜教程 · 100 招实测提示词库与避坑体系",
+      "description": "最全 AI 运镜 100 招实测提示词库与避坑工作流（`ai-camera-movements-100`，源自 @servasyy_ai 本地视频模型 H3 全量实测 100 招 + 飞书完整版 + 5 条避坑红线）。收录三大类 10 小类（基础推拉摇移环绕升降 `#01–#40`、动感跟拍甩镜变焦 `#41–#70`、高概念主观视角/FPV 无人机/子弹时间/探针微缩 `#71–#100`）全部 100 条完整英文时间线 Prompt（81 招纯文生直出 + 19 招挂参考图锁人锁景），实测 88/100 通过，12 招偏离逐条附偏离原因与修正改法，并内置检索/渲染/红线体检 CLI。当用户要写 AI 视频运镜提示词、做推拉/环绕/希区柯克变焦/一镜到底/FPV 穿云/甩镜转场、排查黑屏遮挡或人物漂移乱码问题时触发。",
+      "category": "video-cinema",
+      "tags": [
+        "运镜100招",
+        "5条避坑红线",
+        "H3实测",
+        "可复制Prompt"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/ai-camera-movements-100",
+        "skill_md": "skills/ai-camera-movements-100/SKILL.md",
+        "zip": "dist/ai-camera-movements-100.zip"
+      },
+      "stats": {
+        "total_files": 14,
+        "refs": 5,
+        "scripts": 1,
+        "images": 6,
+        "zip_bytes": 1273606,
+        "zip_human": "1.21 MB"
+      },
+      "cover_image": "assets/images/01_cover.jpg",
+      "images": [
+        "assets/images/01_cover.jpg",
+        "assets/images/02_img_2132303120378277888.jpg",
+        "assets/images/03_img_2132303584658407424.jpg",
+        "assets/images/04_img_2132304166412488704.jpg",
+        "assets/images/05_img_2132304498836254720.jpg",
+        "assets/images/06_img_2132304951854686208.jpg"
+      ],
+      "refs": [
+        "references/01-basic-moves-01-to-40.md",
+        "references/02-dynamic-moves-41-to-70.md",
+        "references/03-high-concept-71-to-100.md",
+        "references/04-five-redlines-and-12-fixes.md",
+        "references/camera_moves_100.json"
+      ],
+      "scripts": [
+        "scripts/cam_prompt.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/ai-camera-movements-100/SKILL.md",
+          "kind": "doc",
+          "size": 6648,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/MEDIA_NOTICE.md",
+          "repo_path": "skills/ai-camera-movements-100/assets/MEDIA_NOTICE.md",
+          "kind": "doc",
+          "size": 875,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_cover.jpg",
+          "repo_path": "skills/ai-camera-movements-100/assets/images/01_cover.jpg",
+          "kind": "image",
+          "size": 123626,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_img_2132303120378277888.jpg",
+          "repo_path": "skills/ai-camera-movements-100/assets/images/02_img_2132303120378277888.jpg",
+          "kind": "image",
+          "size": 189603,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_img_2132303584658407424.jpg",
+          "repo_path": "skills/ai-camera-movements-100/assets/images/03_img_2132303584658407424.jpg",
+          "kind": "image",
+          "size": 254443,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_img_2132304166412488704.jpg",
+          "repo_path": "skills/ai-camera-movements-100/assets/images/04_img_2132304166412488704.jpg",
+          "kind": "image",
+          "size": 247135,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_img_2132304498836254720.jpg",
+          "repo_path": "skills/ai-camera-movements-100/assets/images/05_img_2132304498836254720.jpg",
+          "kind": "image",
+          "size": 219899,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_img_2132304951854686208.jpg",
+          "repo_path": "skills/ai-camera-movements-100/assets/images/06_img_2132304951854686208.jpg",
+          "kind": "image",
+          "size": 123591,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/01-basic-moves-01-to-40.md",
+          "repo_path": "skills/ai-camera-movements-100/references/01-basic-moves-01-to-40.md",
+          "kind": "doc",
+          "size": 65196,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/02-dynamic-moves-41-to-70.md",
+          "repo_path": "skills/ai-camera-movements-100/references/02-dynamic-moves-41-to-70.md",
+          "kind": "doc",
+          "size": 54807,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/03-high-concept-71-to-100.md",
+          "repo_path": "skills/ai-camera-movements-100/references/03-high-concept-71-to-100.md",
+          "kind": "doc",
+          "size": 54785,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/04-five-redlines-and-12-fixes.md",
+          "repo_path": "skills/ai-camera-movements-100/references/04-five-redlines-and-12-fixes.md",
+          "kind": "doc",
+          "size": 8606,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/camera_moves_100.json",
+          "repo_path": "skills/ai-camera-movements-100/references/camera_moves_100.json",
+          "kind": "doc",
+          "size": 209791,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/cam_prompt.py",
+          "repo_path": "skills/ai-camera-movements-100/scripts/cam_prompt.py",
+          "kind": "script",
+          "size": 6776,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "实测总览与核心结论"
+        },
+        {
+          "level": 2,
+          "text": "五条避坑红线（通过率从 50% 拉到 92.2%）"
+        },
+        {
+          "level": 2,
+          "text": "三大类 10 小类全量导航（按需加载）"
+        },
+        {
+          "level": 2,
+          "text": "精选高赞主力招式速查（原文推荐 20 招）"
+        },
+        {
+          "level": 2,
+          "text": "零依赖 Prompt 检索、替换与红线审计 CLI（`scripts/cam_prompt.py`）"
+        }
+      ],
+      "markdown": "# 最全 AI 运镜教程 · 100 招实测提示词库与避坑体系\n\n> 完整融合 huangserva（`@servasyy_ai`）X 长文《[最全 AI 运镜教程：100 招全部实测，从入门到大片，一步步照着写](https://x.com/servasyy_ai/status/2132305782649868656)》及关联飞书公开文档（[100 个 AI 运镜提示词完整版（H3 实测）](https://wcn8cliso7ii.feishu.cn/wiki/BL57waNEFibw5HkmlAacfwH2n6g)），打包全部 **100 条可复制时间线原文 + 12 条偏离修正改法 + 6 张实测矩阵大图**。\n\n![AI 运镜 100 招实测封面](assets/images/01_cover.jpg)\n\n## 实测总览与核心结论\n\n- **测试口径**：本地开源视频模型（H3）零成本跑完 **100 招**——初版直接跑通过率 50%，补齐 **5 条避坑红线**后后 90 招通过率拉升至 **92.2%**，整套 **88 / 100 完全通过**，**12 / 100 部分偏离**（全部保留原词并逐条附偏离原因与修正改法）。\n- **两大调用方式（共 100 招）**：\n  - `✍️ 纯文生视频直出（81 招）`：含 `<Subject 1>` / `<Subject 2>` 主体场景原文；换题材时**只替换主体与场景，下方 `[Shot 1] Camera timeline` 时间线原文保持不动**。\n  - `📷 建议挂参考图（19 招）`：强依赖人物/场景一致性，占位 `[你的主角]` / `[你的主角A]` / `[你的角色B]` / `[你的场景]`，使用时上传参考图并替换描述。\n\n---\n\n## 五条避坑红线（通过率从 50% 拉到 92.2%）\n\n写任何 AI 视频运镜 Prompt 前，先过这 5 条红线（也可直接运行 `scripts/cam_prompt.py audit --prompt \"...\"` 自动体检）：\n\n1. **红线 1｜前景遮挡必须压在 1 秒内**：穿门、擦镜、木桌沿、暗部入画，起幅遮挡不超 1/3 画面，必须显式写清 `clears completely within 0.8 seconds, zero blackout`（防止黑屏 2 秒像断片）。\n2. **红线 2｜城市与夜景千万别写文字招牌**：模型遇招牌必出乱码字，改写“无字彩色霓虹灯管、玻璃幕墙反光、光斑散景”，加上 `zero text, no signboards, no lettering anywhere`。\n3. **红线 3｜大环绕优先单主体，多人必挂参考图**：纯文生双人 360° 极易换装串色/来回摆转；单主体写死 `strictly unidirectional clockwise 360-degree orbit without reversing`，多人动作交互务必挂参考图锁死外观。\n4. **红线 4｜甩镜只在同一光区单向甩一次**：6 秒内跨明暗光区来回两甩必变成硬切；改为同一光区单向甩一次并写 `0.6s continuous motion blur smear, never whipping back`。\n5. **红线 5｜侧面平行跟拍放宽街，写死 90° 侧影**：窄巷纵深会把侧面镜头吸成正后追拍；换宽街/公路/长廊，写死 `strict 90-degree side profile parallel tracking, never drifting behind the subject`。\n\n---\n\n## 三大类 10 小类全量导航（按需加载）\n\n| 分类模块 | 覆盖招式 | 通过率 | 参考文档 |\n|---|---|---|---|\n| **第一大类：基础运镜** | 推拉 `#01–#10` · 摇移 `#11–#20` · 环绕 `#21–#30` · 升降 `#31–#40` | `35 / 40` | [references/01-basic-moves-01-to-40.md](references/01-basic-moves-01-to-40.md) |\n| **第二大类：动感实战** | 跟拍 `#41–#50` · 甩镜转场 `#51–#60` · 光学变焦 `#61–#70` | `26 / 30` | [references/02-dynamic-moves-41-to-70.md](references/02-dynamic-moves-41-to-70.md) |\n| **第三大类：高概念炫技** | 主观视角 `#71–#80` · 无人机航拍 `#81–#90` · 特种特效 `#91–#100` | `27 / 30` | [references/03-high-concept-71-to-100.md](references/03-high-concept-71-to-100.md) |\n| **避坑红线与 12 招偏离修正** | 5 条避坑铁律 + 全部 12 条 `⚠️ 部分偏离` 原委与改法 | `92.2%` 优化闭环 | [references/04-five-redlines-and-12-fixes.md](references/04-five-redlines-and-12-fixes.md) |\n\n---\n\n## 精选高赞主力招式速查（原文推荐 20 招）\n\n| 类别 | 高光招式 | 核心场景 |\n|---|---|---|\n| **基础运镜 (8 招)** | `#01` 慢推 · `#02` 急推 · `#05` 穿门推镜 · `#14` 平行横移 · `#21` 360° 全景环绕 · `#30` 过肩半弧切换 · `#33` 大摇臂升拉 · `#35` 上帝视角拉升 | 情绪推进、开场进景、角色出场、双人反打、宏大收尾 |\n| **动感实战 (6 招)** | `#41` 背后紧跟尾随 · `#43` 侧面同步横跟 · `#52` 高速纵甩 · `#53` 遮挡擦镜换季 · `#61` 希区柯克变焦 · `#64` 前景移后景变焦 | 赛场入场、骑行横跟、零硬切甩转场、悬疑眩晕 |\n| **高概念炫技 (6 招)** | `#71` 第一人称走路 · `#73` SnorriCam 胸挂 · `#75` 兵器绑定 · `#81` FPV 贴崖俯冲 · `#92` 速度斜坡变速 · `#93` 探针微缩穿梭 | 前 3 秒强抓眼球、动作随刃翻转、商业微距产品片 |\n\n![实测矩阵总览](assets/images/02_img_2132303120378277888.jpg)\n\n---\n\n## 零依赖 Prompt 检索、替换与红线审计 CLI（`scripts/cam_prompt.py`）\n\n无需手翻几千行长文，直接用内置脚本调用全量 100 招 JSON 数据库（[references/camera_moves_100.json](references/camera_moves_100.json)）：\n\n```bash\n# 1. 按分类/模式/关键词检索运镜\npython3 scripts/cam_prompt.py list --sub orbit --status pass\npython3 scripts/cam_prompt.py list --search \"环绕\"\n\n# 2. 查看某招完整原文 + 实测表现（含偏离原因与修正改法）\npython3 scripts/cam_prompt.py show --id 21\npython3 scripts/cam_prompt.py show --id 15\n\n# 3. 自动把 [你的主角] / [你的场景] 占位替换成自己的题材\npython3 scripts/cam_prompt.py render --id 61 --subject \"穿风衣的女侦探\" --scene \"雾气弥漫的老式档案长廊\"\n\n# 4. 提交模型前对任意自写提示词做 5 条红线体检\npython3 scripts/cam_prompt.py audit --prompt \"A neon street signboard at night with 360 orbit around two fighters and dark occlusion\"\n```\n",
+      "frontmatter": {
+        "name": "ai-camera-movements-100",
+        "description": "最全 AI 运镜 100 招实测提示词库与避坑工作流（`ai-camera-movements-100`，源自 @servasyy_ai 本地视频模型 H3 全量实测 100 招 + 飞书完整版 + 5 条避坑红线）。收录三大类 10 小类（基础推拉摇移环绕升降 `#01–#40`、动感跟拍甩镜变焦 `#41–#70`、高概念主观视角/FPV 无人机/子弹时间/探针微缩 `#71–#100`）全部 100 条完整英文时间线 Prompt（81 招纯文生直出 + 19 招挂参考图锁人锁景），实测 88/100 通过，12 招偏离逐条附偏离原因与修正改法，并内置检索/渲染/红线体检 CLI。当用户要写 AI 视频运镜提示词、做推拉/环绕/希区柯克变焦/一镜到底/FPV 穿云/甩镜转场、排查黑屏遮挡或人物漂移乱码问题时触发。"
+      },
+      "searchable": "ai-camera-movements-100 最全 ai 运镜教程 · 100 招实测提示词库与避坑体系 最全 ai 运镜 100 招实测提示词库与避坑工作流（`ai-camera-movements-100`，源自 @servasyy_ai 本地视频模型 h3 全量实测 100 招 + 飞书完整版 + 5 条避坑红线）。收录三大类 10 小类（基础推拉摇移环绕升降 `#01–#40`、动感跟拍甩镜变焦 `#41–#70`、高概念主观视角/fpv 无人机/子弹时间/探针微缩 `#71–#100`）全部 100 条完整英文时间线 prompt（81 招纯文生直出 + 19 招挂参考图锁人锁景），实测 88/100 通过，12 招偏离逐条附偏离原因与修正改法，并内置检索/渲染/红线体检 cli。当用户要写 ai 视频运镜提示词、做推拉/环绕/希区柯克变焦/一镜到底/fpv 穿云/甩镜转场、排查黑屏遮挡或人物漂移乱码问题时触发。 运镜100招 5条避坑红线 h3实测 可复制prompt  references/01-basic-moves-01-to-40.md references/02-dynamic-moves-41-to-70.md references/03-high-concept-71-to-100.md references/04-five-redlines-and-12-fixes.md references/camera_moves_100.json scripts/cam_prompt.py"
+    },
+    {
+      "index": 2,
+      "code": "SK-02",
       "id": "ai-cinema-directing-loop",
       "name": "ai-cinema-directing-loop",
       "title": "用 AI 拍出电影感全流程：风格 × 光色 × 表演 × 分镜四步闭环",
@@ -436,8 +614,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ai-cinema-directing-loop 用 ai 拍出电影感全流程：风格 × 光色 × 表演 × 分镜四步闭环 complete 4-step ai film directing closed-loop suite (\"给 ai 讲戏四部曲\" by miller @tuyetloanp81840, unifying n°08 东方风格师, n°09 大师配色师, n°10 表演指导, and n°11 分镜导演). takes a solo creator from a short script to a cohesive, cinematic ai short film across 4 ordered stages—style anchor (15 eastern cinema styles, 4-layer ablation), color & lighting script (15 master cinematographers, 5 color knobs, camera-model audit), realistic acting direction (4-step inner/outer acting, 5 emotion shapes, 10 tested cards, micro-expression dictionary), and storyboard directing (beat breakdown, locking cards, 7 camera moves, 4 shot-transition hooks, batch generation sheet & shot review). trigger for ai short films, ai dramas, cinematic video prompts, fixing plastic ai look/color drift/wooden acting/face-swapping across shots (ai拍电影/电影感全闭环/东方风格师/大师配色师/表演指导/分镜导演/给ai讲戏). 漫剧工业化 分镜导演 情绪弧线 多角色  references/00-master-loop-and-teahouse-demo.md references/01-style/guide.md references/01-style/五个导演决定.md references/01-style/诊断表.md references/01-style/词库与混搭.md references/01-style/风格卡.md references/02-color/guide.md references/02-color/五种配色思路.md references/02-color/设备参数体检表.md references/02-color/调色行话词典.md references/02-color/配色卡.md references/03-acting/guide.md references/03-acting/台词.md references/03-acting/微表情词典.md references/03-acting/演法和表演卡.md references/03-acting/看片和修片.md references/04-storyboard/guide.md references/04-storyboard/体检.md references/04-storyboard/拆戏和分镜表.md references/04-storyboard/案例_雨夜.md "
     },
     {
-      "index": 2,
-      "code": "SK-02",
+      "index": 3,
+      "code": "SK-03",
       "id": "ai-ui-craft-workflow",
       "name": "ai-ui-craft-workflow",
       "title": "AI 高质感界面迭代工作流（五步打磨法）",
@@ -653,8 +831,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ai-ui-craft-workflow ai 高质感界面迭代工作流（五步打磨法） use when designing or iterating high-craft interactive ui prototypes in single-file html with ai, especially when generated interfaces look generic or \"ai-template-like\", need multi-concept exploration, pixel-level visual polish, coherent multi-screen expansion, restrained micro-interactions, or cross-product visual transfer. 当用户想用 ai 打磨高质感界面原型、摆脱默认模板感、从单页扩展多屏、按截图挑刺精修或复用视觉风格到新产品时触发。 ui美学 反模板 视觉审查  references/aesthetic-audit-checklist.md references/prompt-templates.md references/visual-critique-playbook.md "
     },
     {
-      "index": 3,
-      "code": "SK-03",
+      "index": 4,
+      "code": "SK-04",
       "id": "ai-video-aesthetic-styles",
       "name": "ai-video-aesthetic-styles",
       "title": "AI 视频审美武器库：13 种顶级画风与 39 组三段式提示词系统",
@@ -885,8 +1063,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ai-video-aesthetic-styles ai 视频审美武器库：13 种顶级画风与 39 组三段式提示词系统 high-distinction visual style library and 3-layer prompt architect for ai image keyframes and image-to-video (i2v) creation, featuring 13 festival-grade aesthetic styles, 13 original keyframe references, and 39 tested prompts (style dna + full keyframe + i2v motion lock) from hailey (@haileyailabs). trigger when the user wants to pick a unique ai video art style, escape generic plastic 3d/ai-slop visuals, decompose visual aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transfer an art style onto a new story or character, or write keyframe and i2v anti-drift prompts (水粉插画/羊毛毡布偶/黏土定格/剪纸拼贴/超现实电影/生物发光/先锋图形/梦幻繁花/暗夜荧光森林/复古欧洲雕塑/东方清透三维/欧洲民间绘画/复古赛璐璐). 风格库 运镜词汇 色彩配方  references/01-style-catalog-2d-illustration.md references/02-style-catalog-stopmotion-craft.md references/03-style-catalog-cinema-fantasy-3d.md references/04-five-dimension-prompt-engineering.md "
     },
     {
-      "index": 4,
-      "code": "SK-04",
+      "index": 5,
+      "code": "SK-05",
       "id": "ai-video-director-pipeline",
       "name": "ai-video-director-pipeline",
       "title": "Claude Code / Codex + Seedance AI 视频全流程总导演工作流",
@@ -1054,8 +1232,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ai-video-director-pipeline claude code / codex + seedance ai 视频全流程总导演工作流 use when producing narrative or creative ai short videos from an idea using multi-model orchestration (claude code, codex image generation, seedance api, ffmpeg/python), especially to minimize video generation spend and gacha retries, enforce shot-level keyframe consistency, write frame-accurate video prompts, or coordinate multi-agent review gates. 当用户想用 claude code/codex + seedance + ffmpeg 从零制作低抽卡率、控成本的 ai 短片、写分镜与七段式视频提示词、用多 agent 盲审把关或做代码级后期剪辑时触发。 ai短剧 提示词链 一致性  references/pipeline-visual-playbook.md references/prompt-templates.md references/review-gates-and-four-thread.md references/seedance-prompting-and-fixes.md "
     },
     {
-      "index": 5,
-      "code": "SK-05",
+      "index": 6,
+      "code": "SK-06",
       "id": "antigravity-flow-poetry-video",
       "name": "antigravity-flow-poetry-video",
       "title": "Antigravity + Google Flow 全自动古诗词短片工作流",
@@ -1227,8 +1405,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "antigravity-flow-poetry-video antigravity + google flow 全自动古诗词短片工作流 用 antigravity + 即梦 cli + nano banana 3 + google flow (veo 3.1-lite) + ffmpeg 全自动制作电影感 ai 古诗词/意境短片（提炼自 @elleelledu 超小白 5 步实战教程）。覆盖定文案配音节奏（0.92倍语速+诗间留白）、6 版画风盲选与中英“自然电影感”万能生图提示词、5幕19镜多景别扩写与防船只穿帮连戏、google flow 单首帧/免费50点与ultra半价5点批量出片、以及免剪辑软件的 ffmpeg 1080p24fps 竖排诗句混音（sidechaincompress 闪避+高通提鸟鸣+防抖缩略）。当用户想用免费/低成本 google 与 gemini 生态全自动生成古风短片、公开课片头或批量控制 google flow + ffmpeg 成片时使用。 诗词视频 flow自动化 韵律剪辑  references/01-five-step-prompts-and-quotas.md references/02-ffmpeg-audio-subtitle-engineering.md scripts/poetry_video_helper.py"
     },
     {
-      "index": 6,
-      "code": "SK-06",
+      "index": 7,
+      "code": "SK-07",
       "id": "chinese-megastructure-atelier",
       "name": "chinese-megastructure-atelier",
       "title": "中式美学巨物营造工坊（Chinese Megastructure Atelier）",
@@ -1404,8 +1582,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "chinese-megastructure-atelier 中式美学巨物营造工坊（chinese megastructure atelier） 中式美学巨物与天宫奇观统一创作工坊。融合中式古建形制正名（《营造法式》《清式营造则例》、三远法、中式纯度三道闸、中西构图转译、烟霞锁腰与 15% 破格律、密/均/疏三档双语出图）、30 秒 6 镜头天宫奇观短视频流水线（不可能关系、四级尺度链、0.25%–0.8% 极小人物红线、第 5 镜认知反转与单段四节拍图生视频提示词），以及物理焦段深度诚实系统（300–800mm 超长焦压缩 vs 10–24mm 远距超广角、多模型公平评测协议与三大开源巨物 skill 选型/合规安装指南）。当用户说「中式巨物」「云上白玉京」「天宫奇观」「仙侠巨构」「把诗句/参考图改成中式巨物」「做30秒天宫短视频」「中式巨物怎么选型/防串味/防缩成盆景」时使用。 国风巨构 空间建筑 视觉美学  references/01-chinese-architecture-purity-lexicon.md references/02-sky-palace-30s-wonder-pipeline.md references/03-optical-scale-model-routing-and-selection.md scripts/megastructure_studio.py"
     },
     {
-      "index": 7,
-      "code": "SK-07",
+      "index": 8,
+      "code": "SK-08",
       "id": "creator-storytelling-suite",
       "name": "creator-storytelling-suite",
       "title": "爆款创作与叙事心理学技能套装（总路由）",
@@ -1834,8 +2012,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "creator-storytelling-suite 爆款创作与叙事心理学技能套装（总路由） use when orchestrating end-to-end viral writing and short-form video creation across idea generation, outlier research, authentic storytelling, prose fundamentals, title-thumbnail packaging, and retention neuroscience. 当用户需要打通「灵感选题 → 离群爆款狩猎 → 故事化表达 → 写作基本功 → 标题封面包装 → 爆款叙事心理学」全链路内容创作，或按需调用其中任意单个子技能时触发。 6 子技能 叙事套装 爆款标题 eden-outlier-hunting eden 创作者离群内容狩猎与逆向工作流 kimia-idea-engine kimia 灵感永动机系统（how to become ridiculously creative） kimia-viral-packaging kimia 爆款包装与标题技巧（how to make your writing impossible to ignore） kimia-writing-fundamentals kimia 写作基本功指南（how to become a ridiculously good writer） tim-denning-story-craft tim denning 0.01% 顶级故事化表达框架 tuan-viral-storytelling-psychology 40 亿播放爆款叙事心理学（stop → stay → feel → finish → send） skills/eden-outlier-hunting/skill.md skills/eden-outlier-hunting/references/eden-discover-and-boost-guide.md skills/kimia-idea-engine/skill.md skills/kimia-idea-engine/references/idea-system-playbook.md skills/kimia-viral-packaging/skill.md skills/kimia-viral-packaging/references/packaging-and-hooks-playbook.md skills/kimia-writing-fundamentals/skill.md skills/kimia-writing-fundamentals/references/writing-fundamentals-playbook.md skills/tim-denning-story-craft/skill.md skills/tim-denning-story-craft/references/top-001-storytelling-playbook.md skills/tuan-viral-storytelling-psychology/skill.md skills/tuan-viral-storytelling-psychology/references/five-step-neuroscience-playbook.md "
     },
     {
-      "index": 8,
-      "code": "SK-08",
+      "index": 9,
+      "code": "SK-09",
       "id": "de-ai-writing-distribution",
       "name": "de-ai-writing-distribution",
       "title": "去 AI 味写作与一稿六端裂变系统（De-AI Writing Factory）",
@@ -2004,8 +2182,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "de-ai-writing-distribution 去 ai 味写作与一稿六端裂变系统（de-ai writing factory） 去 ai 味写作与一稿六端原生裂变系统（de-ai writing & 6-platform distribution factory，@stanleysobest《ai agent 内容工业化》第 2 篇）。包含「ai 塑料味处决黑名单（banned_words.md 6大重灾区）」「≤120 行法医级个人声纹库（voice.md）」「5 分钟人类原始弹药 + 蓝图追问」「主笔 × 毒舌主编上下文隔离双进程改稿」以及「1 鱼 6 吃原生裂变协议（x ≤256 加权字符主推、x 串推、小红书卡片、抖音 60 秒带换气停顿口播、评论区钓鱼首评、公众号长阅读）」，并内置零依赖脚手架与 ai 味体检扫描 cli。当用户说「去 ai 味」「别写得像机器人」「提取写作声纹」「voice.md」「毒舌主编改稿」「一稿多发 / 一稿六端裂变」「改写为 x/小红书/抖音/公众号」「搭个人内容中台」时触发。 去ai味 voice.md 一鱼六吃 毒舌主编  references/01-banned-words-and-rewrite-table.md references/02-prompts-and-six-platform-specs.md scripts/studio_kit.py"
     },
     {
-      "index": 9,
-      "code": "SK-09",
+      "index": 10,
+      "code": "SK-10",
       "id": "douyin-interest-card-dev",
       "name": "douyin-interest-card-dev",
       "title": "抖音兴趣卡从 0 到送审完整开发手册",
@@ -2233,8 +2411,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "douyin-interest-card-dev 抖音兴趣卡从 0 到送审完整开发手册 use when building, debugging, configuring, verifying, or submitting douyin interest cards (抖音兴趣卡) via interest-card-cli with local coding ai or via douyin creator center ai studio (ai 工坊) web chat—including card architecture, /api/dy_card/data contracts, @open-dy/threejs 3d integration, feed-card.json shell assets via reply, card-to-landing-page handoff, cloud browser screenshots, and publish pre-checks. 抖音兴趣卡 schema 端到端验证  references/architecture-data-and-3d.md references/quickstart-and-web-chat.md references/verification-publish-and-pitfalls.md "
     },
     {
-      "index": 10,
-      "code": "SK-10",
+      "index": 11,
+      "code": "SK-11",
       "id": "frame-accurate-poetry-video",
       "name": "frame-accurate-poetry-video",
       "title": "帧级零错位 × 古诗词大片全自动生产流水线（Frame-Accurate Poetry Video）",
@@ -2394,8 +2572,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "frame-accurate-poetry-video 帧级零错位 × 古诗词大片全自动生产流水线（frame-accurate poetry video） frame-accurate ai long-form video replication and original classical chinese poetry film production skill (by andy feng @andyfeng2016, battle-tested across 87 shots / 7,298 frames / 243.27s with zero frame drift). provides dual workflows—workflow a (url frame-accurate shot-by-shot replication) and workflow b (tts-first classical poetry cinema)—feeding a shared 6-stage industrial engine enforcing 9 non-negotiable engineering rules and 14 failure fixes (strict shot-vs-subtitle track separation, cumulative frame rounding with concat-filter re-encoding, 5-point full-clip visual qc, localized opencv telea watermark removal, 3-item secondary asr audio verification against classical chinese/japanese tts mispronunciation, and 4-variant +faststart delivery). trigger for ai long-video replication, classical chinese poetry video pipelines, fixing ai video frame/subtitle drift, tts mispronunciation qa, or batch ai video assembly (逐帧复刻/古诗词大片/长视频零错位/二次验音/五点抽检/分批替换). 帧级卡点 ffmpeg 诗意视频  references/01-dual-workflow-and-frame-specs.md references/02-nine-rules-and-14-fixes-playbook.md scripts/assemble_and_verify.py scripts/download_and_analyze.py"
     },
     {
-      "index": 11,
-      "code": "SK-11",
+      "index": 12,
+      "code": "SK-12",
       "id": "gemini-neon-first-draft",
       "name": "gemini-neon-first-draft",
       "title": "Gemini 4 Neon 高质量第一稿工作流（First-Draft UI Iteration Atelier）",
@@ -2631,8 +2809,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "gemini-neon-first-draft gemini 4 neon 高质量第一稿工作流（first-draft ui iteration atelier） 面向 ai ui 设计的从 0 到 1 高质量第一稿工作流（提炼自 @ianneo_ai《用 gemini 4 neon 从 0 到 1 磨出高质量第一稿》）。涵盖“拆透参考机制→三版同台探方向与整版打回→拆硬框与单主角生长→200%自查与红框定点精修→4:3画布同框收官”，以及单方案扩展多屏、克制微动效、webgl2 浅色 liquid glass 工程规范和反 ai 味自检 cli。当用户给参考图/设计系统让 ai 做 ui、觉得“第一稿很廉价/有 ai 味”、要做三版方向对比或修复材质/对齐/留白瑕疵时使用。 霓虹首稿 快速出图 gemini  references/01-five-step-prompts-and-defects.md references/02-aesthetic-judgment-and-resources.md scripts/first_draft_reviewer.py"
     },
     {
-      "index": 12,
-      "code": "SK-12",
+      "index": 13,
+      "code": "SK-13",
       "id": "gemini-notebook-visual-studio",
       "name": "gemini-notebook-visual-studio",
       "title": "Gemini Notebook 高级视觉化工作流（1 份笔记 × 5 种视觉 × 8 套模板）",
@@ -2848,8 +3026,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "gemini-notebook-visual-studio gemini notebook 高级视觉化工作流（1 份笔记 × 5 种视觉 × 8 套模板） gemini notebook（原 notebooklm，接入 nano banana 3）全模态视觉化创作工作流。把 1 份纯文字笔记、英文长文、x 文章、研报或带字幕 youtube 视频一键变成 5 种高级中文视觉成品（杂志级高密度信息图、交互式思维导图、防踩坑流程图、nano banana 3 多页原生漫画与按页 revise 修订、带配音的动态解说视频概览），内置完整 8 套提示词模板、200 字角色卡机制、单源锁定防串味工作台设法、google ai free/plus/pro 权益限额对照及自动化脚本。当用户说「用 gemini notebook / notebooklm 出图」「长文转信息图/漫画/解说视频」「把文章变成杂志图解或连载漫画」「notebooklm studio 怎么写提示词」时使用。 notebooklm 信息图 视觉工坊  references/01-workspace-and-studio-workflow.md references/02-eight-visual-prompt-templates.md references/03-notebooklm-quotas-and-automation.md scripts/notebook_visual_kit.py"
     },
     {
-      "index": 13,
-      "code": "SK-13",
+      "index": 14,
+      "code": "SK-14",
       "id": "gpt-6-3-astra-playbook",
       "name": "gpt-6-3-astra-playbook",
       "title": "GPT-6.3 Astra 全场景实战指南（整合架构实测 + 20 条可复用喂法）",
@@ -3113,8 +3291,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "gpt-6-3-astra-playbook gpt-6.3 astra 全场景实战指南（整合架构实测 + 20 条可复用喂法） gpt-6.3 astra (gpt-6.3-astra) 全场景实战喂法与生产力工作流合集（整合 @ayi_ainotes 17 大神级实测与 4 套高阶工作流 + @mileson07 15 个可复现案例、20 条零门槛直抄提示词与新手 8 问避坑）。覆盖三大能力跃迁（订阅 3× 额度、原生音视频理解、codex ∞ 24h 持久模式 + clock 工具）、三层能力模型（找出来→推出来→做出来）、blender/three.js 零外部素材交付、<100kb 离线网页、三轮“每次只改一件事”精修法、5 道无文件认知校验题、critical 网安风控与 >272k/fast 计费跳档防烧钱护栏及 cli 工具。当用户使用 gpt-6.3 astra、开启 codex ∞ 持久模式、分析录屏/音频/文档一致性、制作 3d/网页/解说成片、选档位或控制 api 成本时使用。 长文策略 结构推演 astra  references/01-17-verified-cases-catalog.md references/02-four-prompt-workflows-and-guardrails.md references/03-15-practical-cases-and-20-prompts.md scripts/astra_playbook.py"
     },
     {
-      "index": 14,
-      "code": "SK-14",
+      "index": 15,
+      "code": "SK-15",
       "id": "gzh-daily-viral-system",
       "name": "gzh-daily-viral-system",
       "title": "日更爆文公众号写作系统（`gzh-daily-viral-system` 总控）",
@@ -3844,8 +4022,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "gzh-daily-viral-system 日更爆文公众号写作系统（`gzh-daily-viral-system` 总控） use when building, operating, or automating a daily wechat official account (微信公众号) viral writing workflow—covering account positioning, viral topic discovery and trend analysis, cloze-style human-skeleton longform/short-post writing with voice profiles, 100k+ title generation, 2.35:1 safe-zone covers, charts and logic diagrams, wechat html layout, and multi-platform video/article repurposing via the 10 open-source gzh-skills. 12 子技能 公众号日更 矩阵运营 baokuan-article-analysis 爆款文章分析 baokuan-title-generator 爆款标题生成器（科技 / ai / 互联网向） global-content-search 全域内容搜索 gzh-explosive-content-detector 公众号爆款文章查询 gzh-longform-writer 公众号长文写作 gzh-positioning 公众号定位三件套 gzh-short-post 公众号短文写作 space-chart-image chart image：ai 图表绘制器 space-gzh-cover 公众号封面制作（2.35:1） space-text-logic-diagram 文本逻辑关系图 space-wechat-layout 微信公众号排版 xhs-hotnotes 小红书爆款笔记查询 references/article-workflow-and-methodology.md references/gzh-skills-index-and-safety.md skills/baokuan-article-analysis/skill.md skills/baokuan-article-analysis/references/default-sectors.json skills/baokuan-title-generator/skill.md skills/global-content-search/skill.md skills/global-content-search/references/changelog.md skills/global-content-search/references/options.md skills/gzh-explosive-content-detector/skill.md skills/gzh-explosive-content-detector/references/gzh_explosive_content_workflow.md skills/gzh-explosive-content-detector/references/gzh_trend_data_format.md skills/gzh-longform-writer/skill.md skills/gzh-longform-writer/references/method-templates.md skills/gzh-positioning/skill.md skills/gzh-positioning/references/menu-blueprints.md skills/gzh-short-post/skill.md skills/references/my-voice.md skills/space-chart-image/skill.md skills/space-chart-image/references/chart-prompts.md skills/space-gzh-cover/skill.md skills/baokuan-article-analysis/scripts/daily_sector_trends.py skills/gzh-explosive-content-detector/scripts/fetch_gzh_trends.py skills/space-chart-image/scripts/generate_chart.py skills/space-gzh-cover/scripts/check_cover.py skills/xhs-hotnotes/scripts/fetch_xhs_hot_articles.py"
     },
     {
-      "index": 15,
-      "code": "SK-15",
+      "index": 16,
+      "code": "SK-16",
       "id": "handraw-style-open-library",
       "name": "handraw-style-open-library",
       "title": "手绘风（Handraw）开源画风库 · 9 款上新与 382 画风工作台",
@@ -4258,8 +4436,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "handraw-style-open-library 手绘风（handraw）开源画风库 · 9 款上新与 382 画风工作台 手绘风（handraw / yang0/handraw-style，github 8.7k+ stars）开源画风库与双语提示词生成器，完整收录本次上新的 9 款非独占开源画风（fc-034 现代艺术水粉、fb-067 梦幻繁花、fb-068 欧洲民间雕塑蛋彩、fe-069 东方清透 3d、fh-045 先锋图形剪影、fh-046 暗夜荧光森林、fh-047 复古雕塑动画、fi-036 超现实 35mm 电影摄影、fi-037 有机生物发光奇幻）+ 27 组海报/社媒卡/分镜实测搭配、36 张高清实测样图，并打包全部 382 个开源风格与 36 个单色主题色离线索引 cli。当用户说「手绘风上新 9 款」「fc-034 / fe-069 / fi-036」「选个 handraw 编号画风配图」「生成小红书卡片/海报/漫画分镜双语提示词」或调用开源 `handraw-style` 库时触发。 手绘风382 9款新画风 排版图型 双语prompt  references/01-nine-new-styles-and-prompts.md references/02-layouts-colors-and-repo-guide.md references/catalog.json scripts/handraw_prompt.py"
     },
     {
-      "index": 16,
-      "code": "SK-16",
+      "index": 17,
+      "code": "SK-17",
       "id": "idea-to-story-writers-room",
       "name": "idea-to-story-writers-room",
       "title": "人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室",
@@ -4410,8 +4588,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "idea-to-story-writers-room 人人都是好编剧：从灵光点子到去 ai 味剧本的四步编剧室 interactive hollywood 6-element screenwriting and ai writers' room skill (by eian @eianlu) that transforms a raw spark, dream, or worldbuilding idea into a watertight, anti-ai-slop story or screenplay. enforces director-led creative control across 4 staged roles—brainstorm director (idea coordinate + causal why-probing + 3 genre directions), story architect (robert mckee's 6 elements with therefore/but pressure-cooker progression and genuine crisis dilemma), ruthless script doctor (6-point flaw audit), and scene-by-scene anti-ai-slop drafter (10–12 scene cards + zero emotion-telling / cliché blacklist). trigger when the user wants to turn a spark/brainstorm into a story, build a 6-element plot outline, cure middle-act sag, ruthlessly critique a story outline, or write screenplay/fiction scenes without ai clichés (把点子变成好故事/故事六要素/ai编剧室/毒舌剧本医生/分场大纲/去ai味写作). 编剧室 多agent碰撞 故事孵化  references/01-story-six-elements-and-cases.md references/02-ai-writers-room-prompts-and-anti-slop.md "
     },
     {
-      "index": 17,
-      "code": "SK-17",
+      "index": 18,
+      "code": "SK-18",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -4583,8 +4761,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 18,
-      "code": "SK-18",
+      "index": 19,
+      "code": "SK-19",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -4733,8 +4911,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 19,
-      "code": "SK-19",
+      "index": 20,
+      "code": "SK-20",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -5022,8 +5200,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 20,
-      "code": "SK-20",
+      "index": 21,
+      "code": "SK-21",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -5622,8 +5800,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 21,
-      "code": "SK-21",
+      "index": 22,
+      "code": "SK-22",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -5899,8 +6077,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 22,
-      "code": "SK-22",
+      "index": 23,
+      "code": "SK-23",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -6334,8 +6512,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 23,
-      "code": "SK-23",
+      "index": 24,
+      "code": "SK-24",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -6586,8 +6764,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -6850,8 +7028,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -7011,8 +7189,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -7276,8 +7454,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -7541,8 +7719,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -7804,8 +7982,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -7904,8 +8082,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -8184,8 +8362,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -8349,8 +8527,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",

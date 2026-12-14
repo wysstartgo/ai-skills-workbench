@@ -61,6 +61,7 @@ CATEGORIES = [
 ]
 
 SKILL_CATEGORY_MAP = {
+    "ai-camera-movements-100": "video-cinema",
     "ai-cinema-directing-loop": "video-cinema",
     "ai-video-aesthetic-styles": "video-cinema",
     "ai-video-director-pipeline": "video-cinema",
@@ -96,6 +97,7 @@ SKILL_CATEGORY_MAP = {
 }
 
 SKILL_TAGS_MAP = {
+    "ai-camera-movements-100": ["运镜100招", "5条避坑红线", "H3实测", "可复制Prompt"],
     "ai-cinema-directing-loop": ["漫剧工业化", "分镜导演", "情绪弧线", "多角色"],
     "ai-video-aesthetic-styles": ["风格库", "运镜词汇", "色彩配方"],
     "ai-video-director-pipeline": ["AI短剧", "提示词链", "一致性"],
