@@ -1368,9 +1368,15 @@ kbd,
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1380px) {
   .workbench-body {
-    grid-template-columns: 210px minmax(360px, 1fr) 400px;
+    grid-template-columns: 204px minmax(480px, 1fr) 400px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .workbench-body {
+    grid-template-columns: 188px minmax(400px, 1fr) 360px;
   }
 }
 

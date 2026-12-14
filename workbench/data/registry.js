@@ -1,6 +1,6 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T02:42:22Z",
+  "generated_at": "2026-12-14T02:59:29Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
     "total_skills": 30,
