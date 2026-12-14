@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T06:40:30Z",
+  "generated_at": "2026-12-14T06:47:37Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 31,
+    "total_skills": 32,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 185,
-    "total_scripts": 34,
-    "total_images": 375,
-    "total_zip_bytes": 53038558,
-    "total_zip_human": "50.58 MB"
+    "total_refs": 188,
+    "total_scripts": 35,
+    "total_images": 411,
+    "total_zip_bytes": 62503561,
+    "total_zip_human": "59.61 MB"
   },
   "categories": [
     {
@@ -3846,6 +3846,420 @@ window.SKILLS_REGISTRY = {
     {
       "index": 15,
       "code": "SK-15",
+      "id": "handraw-style-open-library",
+      "name": "handraw-style-open-library",
+      "title": "手绘风（Handraw）开源画风库 · 9 款上新与 382 画风工作台",
+      "description": "手绘风（Handraw / yang0/handraw-style，GitHub 8.7k+ Stars）开源画风库与双语提示词生成器，完整收录本次上新的 9 款非独占开源画风（FC-034 现代艺术水粉、FB-067 梦幻繁花、FB-068 欧洲民间雕塑蛋彩、FE-069 东方清透 3D、FH-045 先锋图形剪影、FH-046 暗夜荧光森林、FH-047 复古雕塑动画、FI-036 超现实 35mm 电影摄影、FI-037 有机生物发光奇幻）+ 27 组海报/社媒卡/分镜实测搭配、36 张高清实测样图，并打包全部 382 个开源风格与 36 个单色主题色离线索引 CLI。当用户说「手绘风上新 9 款」「FC-034 / FE-069 / FI-036」「选个 handraw 编号画风配图」「生成小红书卡片/海报/漫画分镜双语提示词」或调用开源 `handraw-style` 库时触发。",
+      "category": "visual-character",
+      "tags": [
+        "手绘风382",
+        "9款新画风",
+        "排版图型",
+        "双语Prompt"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/handraw-style-open-library",
+        "skill_md": "skills/handraw-style-open-library/SKILL.md",
+        "zip": "dist/handraw-style-open-library.zip"
+      },
+      "stats": {
+        "total_files": 42,
+        "refs": 3,
+        "scripts": 1,
+        "images": 36,
+        "zip_bytes": 9465003,
+        "zip_human": "9.03 MB"
+      },
+      "cover_image": "assets/images/01_cover.jpg",
+      "images": [
+        "assets/images/01_cover.jpg",
+        "assets/images/02_img_2132057551001022464.jpg",
+        "assets/images/03_img_2132057577076998145.jpg",
+        "assets/images/04_img_2132057602519629824.jpg",
+        "assets/images/05_img_2132057627551219712.jpg",
+        "assets/images/06_img_2132057696732119040.jpg",
+        "assets/images/07_img_2132057730684952576.jpg",
+        "assets/images/08_img_2132057754579984384.jpg",
+        "assets/images/09_img_2132057800796934144.jpg",
+        "assets/images/10_img_2132057830161342464.jpg",
+        "assets/images/11_img_2132057880006463488.jpg",
+        "assets/images/12_img_2132057912097062912.jpg",
+        "assets/images/13_img_2132057948029661184.jpg",
+        "assets/images/14_img_2132057970397900800.jpg",
+        "assets/images/15_img_2132057999049175040.jpg",
+        "assets/images/16_img_2132058705365737472.jpg",
+        "assets/images/17_img_2132058079902748672.jpg",
+        "assets/images/18_img_2132058098651287552.jpg",
+        "assets/images/19_img_2132058123225669632.jpg",
+        "assets/images/20_img_2132058693227429888.jpg",
+        "assets/images/21_img_2132058141521244160.jpg",
+        "assets/images/22_img_2132058254700359680.jpg",
+        "assets/images/23_img_2132058275437039616.jpg",
+        "assets/images/24_img_2132058292084150272.jpg",
+        "assets/images/25_img_2132058314305662976.jpg",
+        "assets/images/26_img_2132058347767832576.jpg",
+        "assets/images/27_img_2132058372338077696.jpg",
+        "assets/images/28_img_2132058392248406016.jpg",
+        "assets/images/29_img_2132058435554578432.jpg",
+        "assets/images/30_img_2132058460225478657.jpg",
+        "assets/images/31_img_2132058485345169408.jpg",
+        "assets/images/32_img_2132058527376261120.jpg",
+        "assets/images/33_img_2132058578232193024.jpg",
+        "assets/images/34_img_2132058606455697408.jpg",
+        "assets/images/35_img_2132058628521873408.jpg",
+        "assets/images/36_img_2132058647798919169.jpg"
+      ],
+      "refs": [
+        "references/01-nine-new-styles-and-prompts.md",
+        "references/02-layouts-colors-and-repo-guide.md",
+        "references/catalog.json"
+      ],
+      "scripts": [
+        "scripts/handraw_prompt.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/handraw-style-open-library/SKILL.md",
+          "kind": "doc",
+          "size": 7149,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/MEDIA_NOTICE.md",
+          "repo_path": "skills/handraw-style-open-library/assets/MEDIA_NOTICE.md",
+          "kind": "doc",
+          "size": 793,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_cover.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/01_cover.jpg",
+          "kind": "image",
+          "size": 147268,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_img_2132057551001022464.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/02_img_2132057551001022464.jpg",
+          "kind": "image",
+          "size": 416690,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_img_2132057577076998145.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/03_img_2132057577076998145.jpg",
+          "kind": "image",
+          "size": 305867,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_img_2132057602519629824.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/04_img_2132057602519629824.jpg",
+          "kind": "image",
+          "size": 241244,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_img_2132057627551219712.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/05_img_2132057627551219712.jpg",
+          "kind": "image",
+          "size": 235285,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_img_2132057696732119040.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/06_img_2132057696732119040.jpg",
+          "kind": "image",
+          "size": 260708,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_img_2132057730684952576.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/07_img_2132057730684952576.jpg",
+          "kind": "image",
+          "size": 412908,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_img_2132057754579984384.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/08_img_2132057754579984384.jpg",
+          "kind": "image",
+          "size": 228733,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_img_2132057800796934144.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/09_img_2132057800796934144.jpg",
+          "kind": "image",
+          "size": 245125,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/10_img_2132057830161342464.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/10_img_2132057830161342464.jpg",
+          "kind": "image",
+          "size": 317710,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/11_img_2132057880006463488.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/11_img_2132057880006463488.jpg",
+          "kind": "image",
+          "size": 425802,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/12_img_2132057912097062912.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/12_img_2132057912097062912.jpg",
+          "kind": "image",
+          "size": 225462,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/13_img_2132057948029661184.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/13_img_2132057948029661184.jpg",
+          "kind": "image",
+          "size": 192486,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/14_img_2132057970397900800.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/14_img_2132057970397900800.jpg",
+          "kind": "image",
+          "size": 340181,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/15_img_2132057999049175040.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/15_img_2132057999049175040.jpg",
+          "kind": "image",
+          "size": 231208,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/16_img_2132058705365737472.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/16_img_2132058705365737472.jpg",
+          "kind": "image",
+          "size": 133126,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/17_img_2132058079902748672.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/17_img_2132058079902748672.jpg",
+          "kind": "image",
+          "size": 126157,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/18_img_2132058098651287552.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/18_img_2132058098651287552.jpg",
+          "kind": "image",
+          "size": 248375,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/19_img_2132058123225669632.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/19_img_2132058123225669632.jpg",
+          "kind": "image",
+          "size": 319784,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/20_img_2132058693227429888.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/20_img_2132058693227429888.jpg",
+          "kind": "image",
+          "size": 315998,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/21_img_2132058141521244160.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/21_img_2132058141521244160.jpg",
+          "kind": "image",
+          "size": 149724,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/22_img_2132058254700359680.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/22_img_2132058254700359680.jpg",
+          "kind": "image",
+          "size": 305943,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/23_img_2132058275437039616.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/23_img_2132058275437039616.jpg",
+          "kind": "image",
+          "size": 303101,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/24_img_2132058292084150272.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/24_img_2132058292084150272.jpg",
+          "kind": "image",
+          "size": 374584,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/25_img_2132058314305662976.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/25_img_2132058314305662976.jpg",
+          "kind": "image",
+          "size": 292857,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/26_img_2132058347767832576.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/26_img_2132058347767832576.jpg",
+          "kind": "image",
+          "size": 224452,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/27_img_2132058372338077696.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/27_img_2132058372338077696.jpg",
+          "kind": "image",
+          "size": 260228,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/28_img_2132058392248406016.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/28_img_2132058392248406016.jpg",
+          "kind": "image",
+          "size": 277514,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/29_img_2132058435554578432.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/29_img_2132058435554578432.jpg",
+          "kind": "image",
+          "size": 267439,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/30_img_2132058460225478657.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/30_img_2132058460225478657.jpg",
+          "kind": "image",
+          "size": 259458,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/31_img_2132058485345169408.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/31_img_2132058485345169408.jpg",
+          "kind": "image",
+          "size": 176265,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/32_img_2132058527376261120.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/32_img_2132058527376261120.jpg",
+          "kind": "image",
+          "size": 175492,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/33_img_2132058578232193024.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/33_img_2132058578232193024.jpg",
+          "kind": "image",
+          "size": 324753,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/34_img_2132058606455697408.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/34_img_2132058606455697408.jpg",
+          "kind": "image",
+          "size": 219357,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/35_img_2132058628521873408.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/35_img_2132058628521873408.jpg",
+          "kind": "image",
+          "size": 182034,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/36_img_2132058647798919169.jpg",
+          "repo_path": "skills/handraw-style-open-library/assets/images/36_img_2132058647798919169.jpg",
+          "kind": "image",
+          "size": 232524,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/01-nine-new-styles-and-prompts.md",
+          "repo_path": "skills/handraw-style-open-library/references/01-nine-new-styles-and-prompts.md",
+          "kind": "doc",
+          "size": 15173,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/02-layouts-colors-and-repo-guide.md",
+          "repo_path": "skills/handraw-style-open-library/references/02-layouts-colors-and-repo-guide.md",
+          "kind": "doc",
+          "size": 27192,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/catalog.json",
+          "repo_path": "skills/handraw-style-open-library/references/catalog.json",
+          "kind": "doc",
+          "size": 190687,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/handraw_prompt.py",
+          "repo_path": "skills/handraw-style-open-library/scripts/handraw_prompt.py",
+          "kind": "script",
+          "size": 6365,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "三端免费入口（画风与配方互通）"
+        },
+        {
+          "level": 2,
+          "text": "本次上新 9 款开源画风 × 27 套三场景速查"
+        },
+        {
+          "level": 2,
+          "text": "核心使用工作流（四模式按需路由）"
+        },
+        {
+          "level": 3,
+          "text": "1. 精准三元组指定模式（推荐日常高控生图）"
+        },
+        {
+          "level": 3,
+          "text": "2. 无编号智能推荐模式（零门槛直出）"
+        },
+        {
+          "level": 3,
+          "text": "3. 双模式切换：纯图模式 vs 图文模式"
+        },
+        {
+          "level": 3,
+          "text": "4. 模型激活分层与参考图隔离铁律"
+        },
+        {
+          "level": 2,
+          "text": "离线参考文档与 CLI 工具"
+        }
+      ],
+      "markdown": "# 手绘风（Handraw）开源画风库 · 9 款上新与 382 画风工作台\n\n> 整合自牙仔（`@yang02010`）文章《[手绘风上新 9 款开源画风：水粉、35mm 超现实、先锋动画与东方清透 3D，全免费直接用](https://x.com/yang02010/status/2132060386354700384)》全部 36 张实测图文，并深度融合开源仓库 [`yang0/handraw-style`](https://github.com/yang0/handraw-style) 的 **382 个全量画风编号、36 个单色主题色与 27 套上新实测排版配方**。\n\n![9款开源画风上新封面](assets/images/01_cover.jpg)\n\n## 三端免费入口（画风与配方互通）\n\n| 入口 | 定位与特点 | 访问地址 |\n|---|---|---|\n| **GitHub 开源 Skill 仓库** | 永久免费开源、382 款画风 + 194 款图型 + 36 主题色 | https://github.com/yang0/handraw-style |\n| **官网在线创作台** | 同步 397 款画风，网页直搜编号一键出图 | https://handraw-style.com/?view=styles |\n| **手绘风桌面客户端** | Windows / macOS 本地客户端，支持混搭扩展库 | https://handraw-style.com/?view=download |\n\n---\n\n## 本次上新 9 款开源画风 × 27 套三场景速查\n\n这 9 款全部为**非独占开源画风**（无需积分/解锁），每款均经过 **1 张海报（IG/IP/EC）+ 1 张社媒卡（SC）+ 1 页漫画分镜（SB）** 三套零重复实战验图：\n\n| 画风编号 | 中文画风名 & 分组 | 海报图型 | 社媒卡图型 | 漫画分镜图型 |\n|---|---|---|---|---|\n| **FC-034** | 现代艺术水粉插画风（FC） | `IG-034` 编辑式等距轴测全景地图 | `SC-014` 留白驱动主视觉信息卡 | `SB-067` 色块主导式无框四格 |\n| **FB-067** | 梦幻繁花艺术插画风（FB） | `IG-031` 百科全书式信息卡 | `SC-020` 一大一组非对称信息卡 | `SB-058` 封面式叙事页 |\n| **FB-068** | 欧洲民间雕塑绘画风（FB） | `IG-026` 拆解爆炸图型 | `SC-019` 中央人物细线标注卡 | `SB-044` 时间轴式叙事分镜 |\n| **FE-069** | 东方清透三维艺术动画风（FE） | `IG-005` 大主视觉下方图鉴 | `SC-015` 上下双区递进短句卡 | `SB-061` 竖卷式长卷分镜 |\n| **FH-045** | 先锋图形艺术动画风（FH） | `IP-001` IP 定位封面卡 | `SC-016` 极简大字小图点缀卡 | `SB-007` 对角切割动感分镜 |\n| **FH-046** | 暗夜荧光森林手绘幻想风（FH） | `IG-035` 2.5D 等距轴测微缩场景 | `SC-021` 自适应双拼撕纸裂变 | `SB-049` 上下坠落式失重分镜 |\n| **FH-047** | 复古欧洲雕塑感手绘动画风（FH） | `IG-027` 剖面 / 截面型建筑海报 | `SC-001` 上文下图社媒卡 | `SB-029` 静止重复冷幽默四格 |\n| **FI-036** | 超现实自然主义电影摄影风（FI） | `EC-024` 广告主视觉 Hero KV | `SC-008` 图上文下留白卡 | `SB-017` 35mm 电影胶片式分镜 |\n| **FI-037** | 有机生物发光奇幻电影风（FI） | `EC-021` 新品上市主视觉海报 | `SC-017` 自由标注留白信息卡 | `SB-023` 由远到近电影推进分镜 |\n\n> 完整英文画风名、全量视觉特征描述与 36 张实测对比样图请见：[9 款新画风详情与 Prompts](references/01-nine-new-styles-and-prompts.md)。\n\n---\n\n## 核心使用工作流（四模式按需路由）\n\n### 1. 精准三元组指定模式（推荐日常高控生图）\n直接报出 `画风编号 + 图型编号 + 主题色（可选） + 主题`，例如：\n- `用 FI-036 + SB-017 电影胶片分镜，画上班族走进电梯误入 13 楼向日葵花海`\n- `用 FE-069 + IG-005 + 主题色 C-30 象牙白，绘制宋代点茶器皿全图`\n- CLI 一键拼装双语 Prompt：`python3 scripts/handraw_prompt.py compose --style FI-036 --layout SB-017 --color C-01 --topic \"上班族电梯误入向日葵花海\"`\n\n### 2. 无编号智能推荐模式（零门槛直出）\n当用户未给编号只描述主题/场景时，根据主题的深层隐喻从全库 382 款风格与 36 款色彩中动态匹配（**禁止机械写死固定映射**）：\n- 未给任何编号：同时推荐「1 款最优画风 + 1–3 个单色主题色（主色 / 辅助色 / 点缀色）+ 1 句美学理由」，直接输出完整双语提示词；\n- 仅给画风或仅给色彩：自动补全最和谐的另一半搭配。\n\n### 3. 双模式切换：纯图模式 vs 图文模式\n- **纯图模式（默认）**：画面只保留纯粹视觉叙事与插画主体，不强塞文字。\n- **图文模式**：让标题文字、金句、标签或手写批注自然融入构图（适配封面、海报、小红书卡片 `SC-*` 与信息图 `IG-*`）。\n  - *海报/封面核心注入句*：`先设计隐喻再出图，主标题明显，小字少或者没有小字。文字参与构图，图文一体。`\n\n### 4. 模型激活分层与参考图隔离铁律\n- 若目标生图模型原生支持 `reference + generation_name`（如显式标定的艺术风格或 GPT-Image 2/2.5），输出「参考风格名 + 正向核心视觉特征 + 用户主题」（严格剔除任何含「避免/不要/禁止」的负向纠缠句）。\n- 若需要上传垫图保持风格一致，使用如下**参考图内容隔离声明**：\n  > `所附图片仅用于参考画风。只提取参考图的风格特征（线条、笔触、媒介、材质、色彩倾向）；不要复制参考图中的任何具体人物、动作、道具、布局或文字，最终画面内容完全以用户主题为准。`\n\n---\n\n## 离线参考文档与 CLI 工具\n\n| 文件路径 | 说明 |\n|---|---|\n| [references/01-nine-new-styles-and-prompts.md](references/01-nine-new-styles-and-prompts.md) | 9 款上新画风官方中英特征、27 组实测图型搭配与全部 36 张实测样本 |\n| [references/02-layouts-colors-and-repo-guide.md](references/02-layouts-colors-and-repo-guide.md) | 36 种经典单色图鉴（`C-01`~`C-36`）、27 款上新对应排版图型 Prompt 与 `handraw-style` 全仓库 11 子技能地图 |\n| [references/catalog.json](references/catalog.json) | 完整 382 款画风 + 36 种经典主题色 + 27 款重点图型结构化离线数据 |\n| [scripts/handraw_prompt.py](scripts/handraw_prompt.py) | 零依赖提示词拼装与检索 CLI（`list` / `compose` / `pairings`） |\n| [assets/MEDIA_NOTICE.md](assets/MEDIA_NOTICE.md) | 36 张实测图与开源仓库版权归属说明（保留作者 `yang0` 与原仓库声明） |\n",
+      "frontmatter": {
+        "name": "handraw-style-open-library",
+        "description": "手绘风（Handraw / yang0/handraw-style，GitHub 8.7k+ Stars）开源画风库与双语提示词生成器，完整收录本次上新的 9 款非独占开源画风（FC-034 现代艺术水粉、FB-067 梦幻繁花、FB-068 欧洲民间雕塑蛋彩、FE-069 东方清透 3D、FH-045 先锋图形剪影、FH-046 暗夜荧光森林、FH-047 复古雕塑动画、FI-036 超现实 35mm 电影摄影、FI-037 有机生物发光奇幻）+ 27 组海报/社媒卡/分镜实测搭配、36 张高清实测样图，并打包全部 382 个开源风格与 36 个单色主题色离线索引 CLI。当用户说「手绘风上新 9 款」「FC-034 / FE-069 / FI-036」「选个 handraw 编号画风配图」「生成小红书卡片/海报/漫画分镜双语提示词」或调用开源 `handraw-style` 库时触发。"
+      },
+      "searchable": "handraw-style-open-library 手绘风（handraw）开源画风库 · 9 款上新与 382 画风工作台 手绘风（handraw / yang0/handraw-style，github 8.7k+ stars）开源画风库与双语提示词生成器，完整收录本次上新的 9 款非独占开源画风（fc-034 现代艺术水粉、fb-067 梦幻繁花、fb-068 欧洲民间雕塑蛋彩、fe-069 东方清透 3d、fh-045 先锋图形剪影、fh-046 暗夜荧光森林、fh-047 复古雕塑动画、fi-036 超现实 35mm 电影摄影、fi-037 有机生物发光奇幻）+ 27 组海报/社媒卡/分镜实测搭配、36 张高清实测样图，并打包全部 382 个开源风格与 36 个单色主题色离线索引 cli。当用户说「手绘风上新 9 款」「fc-034 / fe-069 / fi-036」「选个 handraw 编号画风配图」「生成小红书卡片/海报/漫画分镜双语提示词」或调用开源 `handraw-style` 库时触发。 手绘风382 9款新画风 排版图型 双语prompt  references/01-nine-new-styles-and-prompts.md references/02-layouts-colors-and-repo-guide.md references/catalog.json scripts/handraw_prompt.py"
+    },
+    {
+      "index": 16,
+      "code": "SK-16",
       "id": "idea-to-story-writers-room",
       "name": "idea-to-story-writers-room",
       "title": "人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室",
@@ -3996,8 +4410,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "idea-to-story-writers-room 人人都是好编剧：从灵光点子到去 ai 味剧本的四步编剧室 interactive hollywood 6-element screenwriting and ai writers' room skill (by eian @eianlu) that transforms a raw spark, dream, or worldbuilding idea into a watertight, anti-ai-slop story or screenplay. enforces director-led creative control across 4 staged roles—brainstorm director (idea coordinate + causal why-probing + 3 genre directions), story architect (robert mckee's 6 elements with therefore/but pressure-cooker progression and genuine crisis dilemma), ruthless script doctor (6-point flaw audit), and scene-by-scene anti-ai-slop drafter (10–12 scene cards + zero emotion-telling / cliché blacklist). trigger when the user wants to turn a spark/brainstorm into a story, build a 6-element plot outline, cure middle-act sag, ruthlessly critique a story outline, or write screenplay/fiction scenes without ai clichés (把点子变成好故事/故事六要素/ai编剧室/毒舌剧本医生/分场大纲/去ai味写作). 编剧室 多agent碰撞 故事孵化  references/01-story-six-elements-and-cases.md references/02-ai-writers-room-prompts-and-anti-slop.md "
     },
     {
-      "index": 16,
-      "code": "SK-16",
+      "index": 17,
+      "code": "SK-17",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -4169,8 +4583,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 17,
-      "code": "SK-17",
+      "index": 18,
+      "code": "SK-18",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -4319,8 +4733,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 18,
-      "code": "SK-18",
+      "index": 19,
+      "code": "SK-19",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -4608,8 +5022,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 19,
-      "code": "SK-19",
+      "index": 20,
+      "code": "SK-20",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -5208,8 +5622,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 20,
-      "code": "SK-20",
+      "index": 21,
+      "code": "SK-21",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -5485,8 +5899,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 21,
-      "code": "SK-21",
+      "index": 22,
+      "code": "SK-22",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -5920,8 +6334,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 22,
-      "code": "SK-22",
+      "index": 23,
+      "code": "SK-23",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -6172,8 +6586,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 23,
-      "code": "SK-23",
+      "index": 24,
+      "code": "SK-24",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -6436,8 +6850,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -6597,8 +7011,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -6862,8 +7276,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -7127,8 +7541,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -7390,8 +7804,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -7490,8 +7904,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -7770,8 +8184,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -7935,8 +8349,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
