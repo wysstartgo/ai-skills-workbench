@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Skills Workbench · 统一技能寻址与管理工作台</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317181c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-size='14' font-weight='700'%3ESW%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部命令栏 -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-mark" aria-hidden="true">SW</span>
+        <div class="brand-text">
+          <strong>AI Skills Workbench</strong>
+          <span id="summary-badge" class="mono-meta">加载中…</span>
+        </div>
+      </div>
+
+      <div class="topbar-search">
+        <label for="search-input" class="sr-only">搜索 Skill</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="搜索 Skill ID、标题、触发词、子技能或脚本…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="search-clear" class="icon-btn hidden" type="button" title="清空搜索">✕</button>
+        <kbd class="kbd-hint" title="快捷键聚焦搜索">/</kbd>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="segmented" role="group" aria-label="视图切换">
+          <button id="view-table-btn" class="seg-btn active" type="button" data-view="table">目录视图</button>
+          <button id="view-gallery-btn" class="seg-btn" type="button" data-view="gallery">图鉴视图</button>
+        </div>
+        <button id="copy-serve-cmd-btn" class="btn-secondary" type="button" title="复制本地启动命令">
+          复制启动命令
+        </button>
+        <a class="btn-secondary" href="../README.md" target="_blank" rel="noopener">README</a>
+      </div>
+    </header>
+
+    <!-- 三栏操作主体 -->
+    <div class="workbench-body">
+      <!-- 左栏：分类过滤与快速寻址 -->
+      <aside class="rail-pane" aria-label="分类与快速寻址">
+        <section class="rail-section">
+          <div class="section-head">
+            <span>领域分类</span>
+            <span id="filter-status" class="mono-meta">30 / 30</span>
+          </div>
+          <ul id="category-list" class="category-list"></ul>
+        </section>
+
+        <section class="rail-section">
+          <div class="section-head">
+            <span>能力筛选</span>
+          </div>
+          <div class="filter-chips">
+            <button id="chip-suite" class="chip-btn" type="button">仅看多技能套件</button>
+            <button id="chip-scripts" class="chip-btn" type="button">含可执行脚本</button>
+            <button id="chip-images" class="chip-btn" type="button">含视觉样本</button>
+          </div>
+        </section>
+
+        <section class="rail-section rail-jump-section">
+          <div class="section-head">
+            <span>编号速查（SK-01 ~ 30）</span>
+          </div>
+          <ul id="quick-jump-list" class="quick-jump-list"></ul>
+        </section>
+      </aside>
+
+      <!-- 中栏：主索引目录 / 视觉图鉴 -->
+      <main class="catalog-pane" aria-label="Skill 索引列表">
+        <div class="catalog-toolbar">
+          <div class="catalog-heading">
+            <h1 id="active-heading">全部 Skills</h1>
+            <span id="active-subtitle" class="sub-copy">涵盖本系列沉淀的全部 30 个最新 Skill 与可直接安装的 .zip 包</span>
+          </div>
+          <div class="catalog-controls">
+            <label class="sort-label" for="sort-select">排序</label>
+            <select id="sort-select" class="sort-select">
+              <option value="index">默认编号 (SK-01 → 30)</option>
+              <option value="files">文件总资产由多到少</option>
+              <option value="images">视觉样本由多到少</option>
+              <option value="zip">压缩包体积由大到小</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="catalog-container" class="catalog-scroll">
+          <div id="table-view" class="table-wrap">
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th style="width: 72px;">编号</th>
+                  <th>Skill 标识 / 介绍 / 路径</th>
+                  <th style="width: 148px;">分类与标签</th>
+                  <th style="width: 118px; text-align: right;">资产数</th>
+                  <th style="width: 152px; text-align: right;">操作</th>
+                </tr>
+              </thead>
+              <tbody id="skills-tbody"></tbody>
+            </table>
+          </div>
+
+          <div id="gallery-view" class="gallery-grid hidden"></div>
+
+          <div id="empty-state" class="empty-state hidden">
+            <p class="empty-title">未找到匹配的 Skill</p>
+            <p class="empty-desc">尝试清空关键词，或切换左侧领域分类与能力筛选条件。</p>
+            <button id="reset-filters-btn" class="btn-primary" type="button">重置所有筛选</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- 右栏：详情检查器 -->
+      <aside class="inspector-pane" aria-label="Skill 详情检查器">
+        <div id="inspector-empty" class="inspector-empty">
+          <p>点击任意 Skill 行或编号，即可查看完整说明、精确寻址路径与视觉样本。</p>
+        </div>
+
+        <div id="inspector-content" class="inspector-content hidden">
+          <div class="inspector-header">
+            <div class="inspector-meta-row">
+              <span id="ins-code" class="code-badge">SK-01</span>
+              <span id="ins-category" class="cat-pill">分类</span>
+              <span id="ins-suite-badge" class="suite-pill hidden">套件</span>
+            </div>
+            <h2 id="ins-title" class="ins-title">Skill 标题</h2>
+            <p id="ins-id-path" class="ins-path mono-meta"></p>
+
+            <div class="ins-actions">
+              <button id="ins-copy-path" class="btn-secondary" type="button">复制 SKILL 路径</button>
+              <button id="ins-copy-install" class="btn-secondary" type="button">复制安装命令</button>
+              <a id="ins-download-zip" class="btn-primary" href="#" download>下载 .zip</a>
+            </div>
+          </div>
+
+          <div class="ins-tabs" role="tablist">
+            <button class="tab-btn active" type="button" data-tab="overview">概览与说明</button>
+            <button class="tab-btn" type="button" data-tab="files">文件寻址 (<span id="tab-files-count">0</span>)</button>
+            <button class="tab-btn" type="button" data-tab="gallery">视觉样本 (<span id="tab-images-count">0</span>)</button>
+            <button class="tab-btn" type="button" data-tab="toc">文档大纲</button>
+          </div>
+
+          <div class="inspector-scroll" id="inspector-scroll">
+            <!-- Tab 1: 概览与 SKILL.md 正文 -->
+            <section id="tab-overview" class="tab-panel active">
+              <div class="detail-block">
+                <div class="block-label">核心定位与触发场景</div>
+                <p id="ins-desc" class="ins-desc"></p>
+                <div id="ins-tags" class="tag-row"></div>
+              </div>
+
+              <div class="metrics-strip" id="ins-metrics"></div>
+
+              <div id="ins-suite-section" class="detail-block hidden">
+                <div class="block-label">套件内嵌子技能（点击查看子技能文档）</div>
+                <div id="ins-subskills" class="subskills-list"></div>
+              </div>
+
+              <div class="detail-block">
+                <div class="block-label">标准安装与引用路径</div>
+                <div class="address-box">
+                  <div class="addr-row">
+                    <span>目录路径</span>
+                    <code id="addr-dir"></code>
+                  </div>
+                  <div class="addr-row">
+                    <span>主文档</span>
+                    <code id="addr-skillmd"></code>
+                  </div>
+                  <div class="addr-row">
+                    <span>Zip 包</span>
+                    <code id="addr-zip"></code>
+                  </div>
+                </div>
+              </div>
+
+              <div class="detail-block">
+                <div class="block-head-row">
+                  <span class="block-label">SKILL.md 完整指南</span>
+                  <button id="open-fullscreen-md" class="link-btn" type="button">全屏阅读</button>
+                </div>
+                <article id="ins-markdown" class="md-body"></article>
+              </div>
+            </section>
+
+            <!-- Tab 2: 文件寻址与源码预览 -->
+            <section id="tab-files" class="tab-panel">
+              <div class="files-toolbar">
+                <input id="file-filter-input" type="search" placeholder="筛选当前 Skill 内的文件…" />
+              </div>
+              <div id="ins-file-list" class="file-list"></div>
+              <div id="file-preview-box" class="file-preview-box hidden">
+                <div class="preview-header">
+                  <code id="preview-filename"></code>
+                  <div class="preview-actions">
+                    <button id="preview-copy-path" class="link-btn" type="button">复制路径</button>
+                    <button id="preview-close" class="link-btn" type="button">收起</button>
+                  </div>
+                </div>
+                <pre id="preview-content" class="preview-code"></pre>
+              </div>
+            </section>
+
+            <!-- Tab 3: 视觉样本 -->
+            <section id="tab-gallery" class="tab-panel">
+              <div id="ins-images-grid" class="ins-images-grid"></div>
+              <div id="ins-images-empty" class="empty-mini hidden">该 Skill 为纯文档/工程规范型，无内嵌示例图片。</div>
+            </section>
+
+            <!-- Tab 4: 大纲 -->
+            <section id="tab-toc" class="tab-panel">
+              <ul id="ins-toc-list" class="toc-list"></ul>
+            </section>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 全屏文档阅读 / 子技能模态框 -->
+  <div id="doc-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span id="modal-subtitle" class="mono-meta"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <article id="modal-markdown" class="md-body"></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- 图片灯箱 -->
+  <div id="lightbox" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+      <div class="modal-head">
+        <code id="lightbox-caption" class="mono-meta"></code>
+        <div class="lightbox-nav">
+          <button id="lightbox-prev" class="btn-secondary" type="button">上一张</button>
+          <button id="lightbox-next" class="btn-secondary" type="button">下一张</button>
+          <button id="lightbox-close" class="icon-btn" type="button" aria-label="关闭">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast 通知 -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- 离线注册表兜底（file:// 直接打开可用） -->
+  <script src="./data/registry.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
