@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T14:00:20Z",
+  "generated_at": "2026-12-14T14:30:58Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 36,
+    "total_skills": 37,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 200,
-    "total_scripts": 39,
-    "total_images": 447,
-    "total_zip_bytes": 80482685,
-    "total_zip_human": "76.75 MB"
+    "total_refs": 203,
+    "total_scripts": 40,
+    "total_images": 463,
+    "total_zip_bytes": 91001094,
+    "total_zip_human": "86.79 MB"
   },
   "categories": [
     {
@@ -4763,6 +4763,259 @@ window.SKILLS_REGISTRY = {
     {
       "index": 19,
       "code": "SK-19",
+      "id": "muse-beat-cut-anthology",
+      "name": "muse-beat-cut-anthology",
+      "title": "Muse 百集音乐卡点大合集工作流",
+      "description": "用对话式编程环境（Muse + Python + FFmpeg）把多季多集系列 AI 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（BPM/首拍/逐拍 RMS）、高潮锚点反推切片起点、十朝代双语 ASS 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 AI 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 FFmpeg 批渲染流水线时触发。",
+      "category": "video-cinema",
+      "tags": [
+        "百集合集",
+        "音乐卡点",
+        "FFmpeg",
+        "Muse"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/muse-beat-cut-anthology",
+        "skill_md": "skills/muse-beat-cut-anthology/SKILL.md",
+        "zip": "dist/muse-beat-cut-anthology.zip"
+      },
+      "stats": {
+        "total_files": 23,
+        "refs": 3,
+        "scripts": 1,
+        "images": 16,
+        "zip_bytes": 10518409,
+        "zip_human": "10.03 MB"
+      },
+      "cover_image": "assets/images/00_cover_muse_100ep_251slices.jpg",
+      "images": [
+        "assets/images/00_cover_muse_100ep_251slices.jpg",
+        "assets/images/01_output_specs_summary_table.jpg",
+        "assets/images/02_9frames_10_dynasties_same_face.jpg",
+        "assets/images/03_step01_beat_analysis_table.jpg",
+        "assets/images/04_step01_rms_energy_curve.jpg",
+        "assets/images/05_step02_rms_to_slice_beats_table.jpg",
+        "assets/images/06_step02_peacock_climax_anchor_frame.jpg",
+        "assets/images/07_step03_ass_caption_watermark_spec.jpg",
+        "assets/images/08_step03_frame_preqin_watermark.jpg",
+        "assets/images/09_step04_xfade_render_spec_table.jpg",
+        "assets/images/10_step05_brighten_before_after.jpg",
+        "assets/images/11_step06_5layer_intro_title_spec.jpg",
+        "assets/images/12_full_params_cheatsheet_table.jpg",
+        "assets/images/13_video_intro_peach_blossom_cover.jpg",
+        "assets/images/14_frame_qinhan_drum_dance_caption.jpg",
+        "assets/images/15_frame_modern_beiping_spring_caption.jpg"
+      ],
+      "refs": [
+        "references/ass-grading-intro-spec.md",
+        "references/beat-and-slice-engine.md",
+        "references/source-prompts-and-cases.md"
+      ],
+      "scripts": [
+        "scripts/anthology_beat_planner.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/muse-beat-cut-anthology/SKILL.md",
+          "kind": "doc",
+          "size": 6931,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover_muse_100ep_251slices.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/00_cover_muse_100ep_251slices.jpg",
+          "kind": "image",
+          "size": 174532,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_output_specs_summary_table.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/01_output_specs_summary_table.jpg",
+          "kind": "image",
+          "size": 89101,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_9frames_10_dynasties_same_face.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/02_9frames_10_dynasties_same_face.jpg",
+          "kind": "image",
+          "size": 197667,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_step01_beat_analysis_table.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/03_step01_beat_analysis_table.jpg",
+          "kind": "image",
+          "size": 51262,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_step01_rms_energy_curve.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/04_step01_rms_energy_curve.jpg",
+          "kind": "image",
+          "size": 60316,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_step02_rms_to_slice_beats_table.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/05_step02_rms_to_slice_beats_table.jpg",
+          "kind": "image",
+          "size": 50619,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_step02_peacock_climax_anchor_frame.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/06_step02_peacock_climax_anchor_frame.jpg",
+          "kind": "image",
+          "size": 127288,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_step03_ass_caption_watermark_spec.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/07_step03_ass_caption_watermark_spec.jpg",
+          "kind": "image",
+          "size": 54486,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_step03_frame_preqin_watermark.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/08_step03_frame_preqin_watermark.jpg",
+          "kind": "image",
+          "size": 114930,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_step04_xfade_render_spec_table.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/09_step04_xfade_render_spec_table.jpg",
+          "kind": "image",
+          "size": 57470,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/10_step05_brighten_before_after.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/10_step05_brighten_before_after.jpg",
+          "kind": "image",
+          "size": 98750,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/11_step06_5layer_intro_title_spec.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/11_step06_5layer_intro_title_spec.jpg",
+          "kind": "image",
+          "size": 53080,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/12_full_params_cheatsheet_table.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/12_full_params_cheatsheet_table.jpg",
+          "kind": "image",
+          "size": 125541,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/13_video_intro_peach_blossom_cover.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/13_video_intro_peach_blossom_cover.jpg",
+          "kind": "image",
+          "size": 169244,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/14_frame_qinhan_drum_dance_caption.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/14_frame_qinhan_drum_dance_caption.jpg",
+          "kind": "image",
+          "size": 124013,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/15_frame_modern_beiping_spring_caption.jpg",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/images/15_frame_modern_beiping_spring_caption.jpg",
+          "kind": "image",
+          "size": 164979,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/01_pipa_100ep_highlight_26s.mp4",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/videos/01_pipa_100ep_highlight_26s.mp4",
+          "kind": "doc",
+          "size": 8910435,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/MEDIA_SOURCE_NOTE.md",
+          "repo_path": "skills/muse-beat-cut-anthology/assets/videos/MEDIA_SOURCE_NOTE.md",
+          "kind": "doc",
+          "size": 605,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/ass-grading-intro-spec.md",
+          "repo_path": "skills/muse-beat-cut-anthology/references/ass-grading-intro-spec.md",
+          "kind": "doc",
+          "size": 4767,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/beat-and-slice-engine.md",
+          "repo_path": "skills/muse-beat-cut-anthology/references/beat-and-slice-engine.md",
+          "kind": "doc",
+          "size": 4011,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/source-prompts-and-cases.md",
+          "repo_path": "skills/muse-beat-cut-anthology/references/source-prompts-and-cases.md",
+          "kind": "doc",
+          "size": 4386,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/anthology_beat_planner.py",
+          "repo_path": "skills/muse-beat-cut-anthology/scripts/anthology_beat_planner.py",
+          "kind": "script",
+          "size": 19715,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "核心心法：复刻一套公式 + 6 段 Muse 问法"
+        },
+        {
+          "level": 2,
+          "text": "准备清单"
+        },
+        {
+          "level": 2,
+          "text": "6 步生产流水线"
+        },
+        {
+          "level": 2,
+          "text": "两条硬核防翻车公式"
+        },
+        {
+          "level": 2,
+          "text": "适用边界（3 条实战教训）"
+        },
+        {
+          "level": 2,
+          "text": "配套 CLI 与文档归档"
+        }
+      ],
+      "markdown": "# Muse 百集音乐卡点大合集工作流\n\n> 源头出处：[安富佳（Andy feng） (@andyfeng2016)](https://x.com/andyfeng2016/status/2125194098219094197) · 原文长文：[用 Muse 剪出百集大合集：251 个切片，卡着《琵琶曲》的每一拍](https://x.com/i/article/2125187070352412673)\n\n## 核心心法：复刻一套公式 + 6 段 Muse 问法\n\n本流程全程**不打开任何剪映/PR 等桌面剪辑软件**，完全在对话中驱动 Muse 调 Python（音频分析/字幕计算）与 FFmpeg 完成。对标案例《千年一舞 · 华裳孔雀》把 10 季共 **100 集 10 秒短视频** 与一首 234.6 秒《琵琶曲》精确对位成 **251 个切片、232.4 秒大合集**：\n1. 测出每拍精准时刻与 RMS 能量曲线，**高潮短切（0.5–1.5 拍）、低能长镜（2–3 拍）**；\n2. 利用**高潮锚定公式**反推每集切片起点，确保每集舞蹈“开屏”高潮正好压在切片最后一拍；\n3. **每 30 个切片渲染成一个中间段**，先统一 `fps=30` 解决 `xfade` timebase 报错，并按 `拍数 × T + 0.09` 补偿转场吃掉的时长；\n4. 先调亮（`gamma=1.10`）再分两路压制：**带双语水印版 + 无水印纯净版**；\n5. 片头音乐从 **0 秒直入**，通过让正片提前 `片头时长 - 第一拍位置` 接入，保住整支 251 切片节拍严丝合缝。\n\n## 准备清单\n\n- **环境**：能读写目录并执行 Python + FFmpeg / FFprobe 的 Agent 环境（原文使用 Muse）\n- **多集素材**：如 100 集同角色一致的 10 秒竖屏单集（含统一命名与各集“高潮/开屏时刻表”）\n- **音频自备**：完整的目标歌曲 MP3/音频（商业曲目无合法自动下载接口，需用户自行提供）\n- **免费字体**：`Noto Serif CJK SC`（中英标题说明）、`Noto Sans CJK SC`（半透明角标水印）\n\n## 6 步生产流水线\n\n| 步骤 | 目标与关键参数 | 详细文档 / 工具 |\n|---|---|---|\n| **01｜测节拍与能量** | 单声道解码 → 频谱通量起音 → 自相关测拍周期 $T$ → 对齐首拍 + 逐拍 RMS 能量分级 | [节拍与切片引擎](references/beat-and-slice-engine.md) |\n| **02｜定 251 切片计划** | 按能量分配拍数（高 `0.5–1.5` / 中 `1–2` / 低 `2–3`），高潮锚定公式算源起点，二轮出镜前移 `1.5 拍` | [scripts/anthology_beat_planner.py](scripts/anthology_beat_planner.py) |\n| **03｜双语 ASS 与水印** | 10 朝代口径提前映射；中文 `37px #F7F3E8`、英文斜体 `24px #C9A227`、`70ms` 淡入淡出；左上 `21px` 全程水印 | [字幕、调色与片头规范](references/ass-grading-intro-spec.md) |\n| **04｜分段渲染再拼接** | 每 30 切片合成 1 段（共 9 段）；两路 `xfade 0.09s` 前必过 `fps=30` 防 `Invalid argument` | [节拍与切片引擎](references/beat-and-slice-engine.md#step-04) |\n| **05｜调亮与纯净版** | 在叠字幕**之前**加 `ffmpeg eq (gamma=1.10)`，同步输出带字幕版与无水印纯净版 | [字幕、调色与片头规范](references/ass-grading-intro-spec.md#step-05) |\n| **06｜3 秒淡出片头** | 桃花坞底图 `zoompan` `1.00→1.05` + 五层标题 `\\fad(300,1200)` + `0.4s` 叠化 + `正片提前 2.43s` | [字幕、调色与片头规范](references/ass-grading-intro-spec.md#step-06) |\n\n## 两条硬核防翻车公式\n\n```plaintext\n# 1. 高潮锚定切片起点公式（让第 6-8s 开屏瞬间落在切片最后一拍）\n切片源起点 = 开屏时刻 - (切片拍数 - 1) × T\n（第二轮同一集再次出镜：源起点再前移 1.5 × T，取开屏前蓄势动作防重复）\n\n# 2. 片头 0 秒起音乐 vs 正片防错拍公式\n正片切入偏移 = 片头时长 - 歌曲第一拍时间\n（例：3.0s 片头 - 0.570s 首拍 = 正片从自身第 2.43s 开始播，整片后段 250 个切点零错位）\n```\n\n## 适用边界（3 条实战教训）\n\n1. **碎切 vs 连贯**：巡礼型百集大合集靠 `0.38–2.26s` 碎切建立震撼感；若是**单季/单舞种合集**，切忌碎切打断舞姿连贯，应整集保留只裁片头蓄势对位。\n2. **如实标注估算口径**：若前 90 集未逐一标定实测峰值而是统一锚在 `7.0s`，对外说明务必声明“切点严卡节拍网格，个别高潮落点按统一编排估算”。\n3. **音轨响度与纯净备份**：全片音轨须做 `loudnorm I=-13, TP=-1.5, LRA=11`；调色与改字幕前务必先留一版**无水印无字幕纯净成片**。\n\n## 配套 CLI 与文档归档\n\n- **自动计算与 ASS 生成工具**：[scripts/anthology_beat_planner.py](scripts/anthology_beat_planner.py)\n  - `plan`：按歌曲时长、BPM、首拍位置与高潮峰值时刻，自动导出完整轮切计划（支持高/中/低能量交替模拟、每 30 切片分段编号、`拍数×T + 0.09` 转场时长补偿）\n  - `intro-offset`：计算片头音乐零秒接入提前量并生成现成 `ffmpeg` 调亮 / `zoompan` / `loudnorm` / `xfade` 命令参数\n  - `ass-gen`：根据片名与切片计划直接生成规范的 UTF-8 `.ass` 双语字幕与全程水印文件（含 3 秒片头五层标题与 `\\fad(300,1200)`）\n  - `dynasties` / `prompts` / `qa`：导出 10 朝代标准双语对照表、全套 7 条 Muse 中文指令与 5 项发版前硬性核查清单\n- **深度参考文档**：\n  - [references/beat-and-slice-engine.md](references/beat-and-slice-engine.md) — 音频拍点测算、RMS 分档表、720×1280/768×1152 背景虚化填充与分段渲染规范\n  - [references/ass-grading-intro-spec.md](references/ass-grading-intro-spec.md) — ASS 颜色字号坐标系、10 朝代英文标准名、调亮 `eq`、片头 5 层参数与质检清单\n  - [references/source-prompts-and-cases.md](references/source-prompts-and-cases.md) — 100 集一致性前置单集指令、6+1 条给 Muse 原样指令、3 条实战复盘与参数总表\n- **图文与视频样本**：\n  - 图表与分镜样本（16 张，含成片数据表、RMS 曲线、ASS 规格、参数总表、9 朝代拼图与调亮对比）：`assets/images/`\n  - 成片三段精华演示（26 秒 MP4）：[01_pipa_100ep_highlight_26s.mp4](assets/videos/01_pipa_100ep_highlight_26s.mp4)（完整 232.4s 原片链接见 [MEDIA_SOURCE_NOTE.md](assets/videos/MEDIA_SOURCE_NOTE.md)）\n",
+      "frontmatter": {
+        "name": "muse-beat-cut-anthology",
+        "description": "用对话式编程环境（Muse + Python + FFmpeg）把多季多集系列 AI 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（BPM/首拍/逐拍 RMS）、高潮锚点反推切片起点、十朝代双语 ASS 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 AI 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 FFmpeg 批渲染流水线时触发。"
+      },
+      "searchable": "muse-beat-cut-anthology muse 百集音乐卡点大合集工作流 用对话式编程环境（muse + python + ffmpeg）把多季多集系列 ai 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（bpm/首拍/逐拍 rms）、高潮锚点反推切片起点、十朝代双语 ass 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 ai 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 ffmpeg 批渲染流水线时触发。 百集合集 音乐卡点 ffmpeg muse  references/ass-grading-intro-spec.md references/beat-and-slice-engine.md references/source-prompts-and-cases.md scripts/anthology_beat_planner.py"
+    },
+    {
+      "index": 20,
+      "code": "SK-20",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -4935,8 +5188,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 20,
-      "code": "SK-20",
+      "index": 21,
+      "code": "SK-21",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -5085,8 +5338,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 21,
-      "code": "SK-21",
+      "index": 22,
+      "code": "SK-22",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -5374,8 +5627,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 22,
-      "code": "SK-22",
+      "index": 23,
+      "code": "SK-23",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -5974,8 +6227,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 23,
-      "code": "SK-23",
+      "index": 24,
+      "code": "SK-24",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -6211,8 +6464,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -6488,8 +6741,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -6923,8 +7176,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -7175,8 +7428,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -7439,8 +7692,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -7600,8 +7853,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -7865,8 +8118,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -8130,8 +8383,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -8393,8 +8646,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -8493,8 +8746,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -8773,8 +9026,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -8938,8 +9191,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -9099,8 +9352,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
