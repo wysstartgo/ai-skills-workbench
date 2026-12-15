@@ -1,0 +1,543 @@
+[
+  {
+    "idx": 1,
+    "track": "A",
+    "track_name": "3D 游戏与实时物理世界",
+    "author": "Kevin Ngo (@kevin_t_ngo)",
+    "tweet_url": "https://x.com/kevin_t_ngo/status/2132349886591013282",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Unreal Engine",
+      "Blender",
+      "fal"
+    ],
+    "highlight_zh": "1 day · 80.3s 实机游戏资产影视级穿梭Demo",
+    "text": "GPT 6.3 Astra + Unreal + Blender + fal, made in 1 day\n\nCinematic tech demo featuring real game assets",
+    "local_images": [
+      "assets/images/b01_kevin_t_ngo_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 80.316,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132349402144751616/vid/avc1/480x270/CS_mRAX1rDym-4A5.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132349402144751616/vid/avc1/1920x1080/pEhrBsZjHYeLeXYz.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 2,
+    "track": "A",
+    "track_name": "3D 游戏与实时物理世界",
+    "author": "Felix Yang (@gofelixpy)",
+    "tweet_url": "https://x.com/gofelixpy/status/2132050455282974891",
+    "quote_url": "https://x.com/gofelixpy/status/2131688509824217581",
+    "external_urls": [],
+    "stack": [
+      "Three.js",
+      "Persistent Mode",
+      "Public APIs"
+    ],
+    "highlight_zh": "28h+ 连续运行 · 自动程序化建筑与地标生成全球飞行模拟",
+    "text": "GPT-6.3 Astra has been running for over 28 hours straight.\n\nOvernight, it added procedural buildings and modeled a few landmarks on its own. It's around 90% done with no sign of stopping, so I had it record a preview mid-run.\n\nIt relies on a few free public services. To avoid overloading them, I'll release the source code for learning instead of hosting a live demo.\n\n@threejs @OpenAIDevs",
+    "local_images": [
+      "assets/images/b02_gofelixpy_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 29.2,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132041318511861760/vid/avc1/480x270/HFOi3F3XDPr6Bnod.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132041318511861760/vid/avc1/1920x1080/NLDNFd4g9Yb33kdo.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 3,
+    "track": "A",
+    "track_name": "3D 游戏与实时物理世界",
+    "author": "MizuGame｜無駄にガチなAI使い (@mizugame_22)",
+    "tweet_url": "https://x.com/mizugame_22/status/2132090662145470798",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Blender",
+      "Zero Video Model",
+      "Synth Audio"
+    ],
+    "highlight_zh": "10s 一镜到底穿越大烟花内部 + 全程代码合成音效",
+    "text": "GPT-6.3 Astra（OpenAI の最新モデル）に、花火の大輪を突き抜けるドローン映像を Blender で作ってもらいました。\n\n10秒・カメラ1台のひと続き。動画生成 AI なし。音まで全部 6.3 製です。\n\nFlying through a firework shell in one take. Built in Blender by GPT-6.3 Astra. No video models.",
+    "local_images": [
+      "assets/images/b03_mizugame_22_v1_thumb.jpg"
+    ],
+    "local_sample_video": "assets/videos/01_trackA_blender_firework_10s.mp4",
+    "remote_videos": [
+      {
+        "duration_s": 10,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132002527151579136/vid/avc1/480x270/Ciw29zMTRt3rtObY.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132002527151579136/vid/avc1/1920x1080/vuPT6e5tApuXGgg9.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 4,
+    "track": "A",
+    "track_name": "3D 游戏与实时物理世界",
+    "author": "lucent (@lucent0x)",
+    "tweet_url": "https://x.com/lucent0x/status/2131865004224000268",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Code-to-Video",
+      "3D/Shader"
+    ],
+    "highlight_zh": "21.9s · 逐帧纯代码生成的 F1 赛车竞速场景",
+    "text": "Holy shit… GPT-6.3 Astra just took code-generated video to a completely new level.\n\nThis entire F1 race is code.\n\nfull workflow below",
+    "local_images": [
+      "assets/images/b04_lucent0x_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 21.9,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131864969138581504/vid/avc1/492x270/YNAf-3ELKUi1qJx8.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131864969138581504/vid/avc1/848x464/kT_UwC_UhuhDWwTS.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 5,
+    "track": "A",
+    "track_name": "3D 游戏与实时物理世界",
+    "author": "el.cine (@EHuanglu)",
+    "tweet_url": "https://x.com/EHuanglu/status/2132311506851405966",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Blender"
+    ],
+    "highlight_zh": "15 min · 13.5s 鲸鱼跃出海面流体海洋仿真",
+    "text": "gpt astra 6.3 made this on blender in 15mins",
+    "local_images": [
+      "assets/images/b05_EHuanglu_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 13.512,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132311470851694592/vid/avc1/576x270/ahFGnYXZwr0rJWsj.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132311470851694592/vid/avc1/1920x900/EHJbxHbt1KVZUv9x.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 6,
+    "track": "A",
+    "track_name": "3D 游戏与实时物理世界",
+    "author": "Pietro Schirano (@skirano)",
+    "tweet_url": "https://x.com/skirano/status/2131468244158726622",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Persistent Mode",
+      "Native A/V"
+    ],
+    "highlight_zh": "1 Prompt · 24h 持续运行构建完整可玩赛车游戏",
+    "text": "I can't describe how powerful Astra 6.3 is.\nIt's so good it might as well be called GPT-7.\n\nIt can conjure almost anything you want. It's an LLM, but also a world model with native audio and video understanding.\n\nThis was built in one prompt with persistence mode over 24 hours.",
+    "local_images": [
+      "assets/images/b06_skirano_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 75.046,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/480x270/c8toT-PqYLgncqZN.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 7,
+    "track": "B",
+    "track_name": "CAD 运动学、历史建筑与 4K/4KiB 极客渲染",
+    "author": "Dhruval (@dhruvalgolakiya)",
+    "tweet_url": "https://x.com/dhruvalgolakiya/status/2132175187894555069",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Blender",
+      "fal"
+    ],
+    "highlight_zh": "2h 出 V1 · 从灰模场景推进至云端之上的科幻世界",
+    "text": "Astra 6.3 + Blender + @fal is getting pretty good\n\nV1 of this entire scene with astra 6.3 in 2 hours",
+    "local_images": [
+      "assets/images/b07_dhruvalgolakiya_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 18.75,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132174977638268928/vid/avc1/480x270/LX1FrzR7AxidliP0.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132174977638268928/vid/avc1/1920x1080/hMZ_PVLjkWobXFcq.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 8,
+    "track": "B",
+    "track_name": "CAD 运动学、历史建筑与 4K/4KiB 极客渲染",
+    "author": "Leon Lin (@LexnLin)",
+    "tweet_url": "https://x.com/LexnLin/status/2131793126889271687",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "3D Engine / Render"
+    ],
+    "highlight_zh": "40s · 3840×2160 4K 从雪山飞越至热带海滩",
+    "text": "GPT-Astra 6.3 is INSANE at 3D, just look at the details",
+    "local_images": [
+      "assets/images/b08_LexnLin_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 40,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/480x270/hV8spMSC84NEo8_z.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/3840x2160/nrpOq_9fjwGWBk8V.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 9,
+    "track": "B",
+    "track_name": "CAD 运动学、历史建筑与 4K/4KiB 极客渲染",
+    "author": "krish (@krishnerkar)",
+    "tweet_url": "https://x.com/krishnerkar/status/2131877531280347304",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Blender",
+      "Blueprints",
+      "Satellite"
+    ],
+    "highlight_zh": "1 Prompt · 20h 自动考据图纸卫星图重建圣家堂 144 年建造史（4K 120s）",
+    "text": "i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse of the 144 year long construction of the famous Sagrada Familia.\n\nover the course of 20 hours it found historical archives/images/blueprints/satellite imagery to construct the entire model in 3D to an excruciating detail inside blender.\n\nits truly the first model where you can be extremely ambitious and unrealistic with your prompts and actually see it come to life.",
+    "local_images": [
+      "assets/images/b09_krishnerkar_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 120,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131872402816765952/vid/avc1/480x270/mIOWM4ohteo1V4W0.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131872402816765952/vid/avc1/3840x2160/62bHuBUTasz0naNA.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 10,
+    "track": "B",
+    "track_name": "CAD 运动学、历史建筑与 4K/4KiB 极客渲染",
+    "author": "nil (@dhvanil)",
+    "tweet_url": "https://x.com/dhvanil/status/2132522505122508988",
+    "quote_url": "https://x.com/dhvanil/status/2131476805081239810",
+    "external_urls": [],
+    "stack": [
+      "Blender",
+      "CAD",
+      "Glif MCP"
+    ],
+    "highlight_zh": "喷涂机器人 CAD + 100Hz 运动轨迹直接转数字孪生短片",
+    "text": "6.3 Astra did indeed cook!\n\nall the simulation and digital twin work was done on Blender and audio was thru Glif MCP.\n\ni love that AI agents can now just take the CAD models, kinematics, and 100 Hz trajectories and generate whole 3D explainer films about the rig itself.",
+    "local_images": [
+      "assets/images/b10_dhvanil_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 39,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132135705040015360/vid/avc1/320x320/f8AKVJTbLydxO9FC.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132135705040015360/vid/avc1/2160x2160/U4ocMTC2mB84ajMw.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 11,
+    "track": "B",
+    "track_name": "CAD 运动学、历史建筑与 4K/4KiB 极客渲染",
+    "author": "Janek Mann (@janekm)",
+    "tweet_url": "https://x.com/janekm/status/2131509568417284606",
+    "quote_url": null,
+    "external_urls": [
+      "https://demobench.janekm.com"
+    ],
+    "stack": [
+      "Demoscene",
+      "4KiB Binary"
+    ],
+    "highlight_zh": "4,093 字节极限可执行程序：近地轨道至街道俯冲 + 立体声配乐",
+    "text": "And another absurd 4KiB demo from Astra 6.3 on https://demobench.janekm.com",
+    "local_images": [
+      "assets/images/b11_janekm_v1_thumb.jpg"
+    ],
+    "local_sample_video": "assets/videos/02_trackB_4kib_demobench_34s.mp4",
+    "remote_videos": [
+      {
+        "duration_s": 34.233,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131509451077148672/vid/avc1/360x270/l_7TA5l4M1s-VoHY.mp4?tag=14",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131509451077148672/vid/avc1/960x720/1-pBCgjidO8-QeoB.mp4?tag=14"
+      }
+    ]
+  },
+  {
+    "idx": 12,
+    "track": "C",
+    "track_name": "原生音视频感知与 AR 空间标注",
+    "author": "Gavin Purcell (@gavinpurcell)",
+    "tweet_url": "https://x.com/gavinpurcell/status/2132273031494197470",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Video Vision",
+      "KBB Telemetry"
+    ],
+    "highlight_zh": "16.4s · 出租车实拍窗外车流实时识别品牌、型号与 KBB 估值",
+    "text": "got bored in the taxi from the airport so i asked gpt-6.3 astra to give me the make, model and kelly blue book value of the cars i was passing\n\nyep, they cooked on this",
+    "local_images": [
+      "assets/images/b12_gavinpurcell_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 16.366,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132272766942339073/vid/avc1/480x270/cl2UuJyfcoll56U8.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132272766942339073/vid/avc1/1920x1080/aKgl9MAXh6CR7oiN.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 13,
+    "track": "C",
+    "track_name": "原生音视频感知与 AR 空间标注",
+    "author": "Gabor Herget (@gherget)",
+    "tweet_url": "https://x.com/gherget/status/2131806638306734255",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Video Analysis",
+      "Ghost Overlay"
+    ],
+    "highlight_zh": "39.5s · 识别板式网球录像并叠绘反事实最佳跑位“影子教练”",
+    "text": "GPT-6.3 Astra is my new coach.\n\n\"Analyze my Padel game and show me how I should have moved instead as a shadow\"",
+    "local_images": [
+      "assets/images/b13_gherget_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 39.466,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131806344155893760/vid/avc1/320x400/d8e1EJ-vNMTchuyy.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131806344155893760/vid/avc1/1080x1350/R-rG8rSYnOGtjFdB.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 14,
+    "track": "C",
+    "track_name": "原生音视频感知与 AR 空间标注",
+    "author": "Bilawal Sidhu (@bilawalsidhu)",
+    "tweet_url": "https://x.com/bilawalsidhu/status/2132140356338593848",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "3D AR",
+      "Suno Stem Mix"
+    ],
+    "highlight_zh": "FretSight：3D 吉他指板音符标定 + Suno 分轨鼓点贝斯伴奏与消音切换",
+    "text": "Pushed my Astra 6.3 guitar experiment further. Upgraded the 3D augmented reality annotations and plugged in Suno so Astra can now jam with me - generating drums & bass around my riffs, isolating the stems and mixing it all down into my original performance.\n\nKinda cool having a backing track that plays along with you vs. you playing along with it.\n\nOh and when the drums kick in, it engages killswitch mode lol\n\nHaving way too much fun with it! Calling this FretSight.",
+    "local_images": [
+      "assets/images/b14_bilawalsidhu_v1_thumb.jpg"
+    ],
+    "local_sample_video": "assets/videos/03_trackC_fretsight_ar_guitar_24s.mp4",
+    "remote_videos": [
+      {
+        "duration_s": 24.466,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132140324164120576/vid/avc1/478x270/3NkLFe0VhiaI3eYn.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132140324164120576/vid/avc1/1820x1024/_87E1p3UOHg3NXgd.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 15,
+    "track": "D",
+    "track_name": "具身智能、无线传感与高密度 PCB 布线",
+    "author": "Runtime (@runtimesi)",
+    "tweet_url": "https://x.com/runtimesi/status/2131592184004755529",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Embodied AI",
+      "Robotics"
+    ],
+    "highlight_zh": "Embodied First Exam 攻克 4/7 难题：用工具扫 50 方块、主动护童避烫、USB 步数-32%",
+    "text": "we tested @OpenAI’s GPT-6.3 Astra on 7 of the hardest robotics tasks from Embodied First Exam @ManlingLi_ @RuohanZhang76\n\n4 had never been solved by any agent\nthe other 3 had pass rates as low as 1/8\n\nGPT-6.3 solved 4 out of 7\n\nhere's what changed compared to GPT-6.2:\n\n1. physical intuition\nwe asked both models to move 50 cubes into a designated area.\n6.2 picked them up one by one.\n6.3 found a tool in its environment and used it to sweep entire rows.\n21 vs. 50 cubes, in almost exactly the same number of steps.\n\n2. safety\nwe asked both models to deliver a tray of glasses.\na child approached a hot plate.\n6.2 continued the delivery.\n6.3 put the tray down, stopped the child from getting burned, then finished the delivery.\nnobody asked it to protect the child.\n\n11 previous public attempts failed this test. 6.3 passed on its first try.\n\n3. dexterity\nplugging in a USB took 32% fewer control steps.\n1,071 → 727\n\n4. visual precision\nwhen reproducing a reference painting, 6.3 reduced mean color error by 14.5%.\n\nthe most interesting improvement to us is that GPT-6.3 seems to have a better understanding of what matters in a physical environment, even when it isn't explicitly stated in the prompt.\n\nastra 6.3 also made both the video and the music itself!\n\nwe're getting closer to general-purpose robot agents.",
+    "local_images": [
+      "assets/images/b15_runtimesi_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 32.566,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131589582785556480/vid/avc1/480x270/vma8f08_FfjOnb-9.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131589582785556480/vid/avc1/1280x720/-0yOch-y7Qs6_Vuh.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 16,
+    "track": "D",
+    "track_name": "具身智能、无线传感与高密度 PCB 布线",
+    "author": "José Carlos (@josegarciaor)",
+    "tweet_url": "https://x.com/josegarciaor/status/2132056423597322548",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "ESP32",
+      "Wi-Fi CSI"
+    ],
+    "highlight_zh": "仅用多块 ESP32 Wi-Fi 无线电波特征检测人体运动（无摄像头传感器）",
+    "text": "Tengo varias ESP32 por casa y le he pedido a GPT 6.3 Astra si era capaz de detectar movimiento usando las ondas wifi \n\nNo hay más sensores ni cámara ni nada",
+    "local_images": [
+      "assets/images/b16_josegarciaor_v1_thumb.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": [
+      {
+        "duration_s": 15.933,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2132055493120004096/vid/avc1/480x270/6t0vw0Tz-1DcHUAj.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2132055493120004096/vid/avc1/1920x1080/3Q6nYTghb8uBeO9L.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 17,
+    "track": "D",
+    "track_name": "具身智能、无线传感与高密度 PCB 布线",
+    "author": "KellyV (@Kellyv_ai)",
+    "tweet_url": "https://x.com/Kellyv_ai/status/2131740127005483303",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "High-Density BGA",
+      "PCB"
+    ],
+    "highlight_zh": "1 天接近完成先前 1 个月工作量：564 封装、9,627 段走线、1,450 过孔",
+    "text": "GPT-6.3 的 PCB 设计能力有点恐怖了\n\n之前用 GPT-5.6 搞了整整一个月的复杂 PCB\n现在用 GPT-6.3，几乎一天就快做完了\n\n高密度 BGA、多层板、复杂走线\n564 个封装、9,627 段走线、1,450 个过孔",
+    "local_images": [
+      "assets/images/b17_Kellyv_ai_v1_thumb.jpg"
+    ],
+    "local_sample_video": "assets/videos/04_trackD_pcb_9627_traces_10s.mp4",
+    "remote_videos": [
+      {
+        "duration_s": 10,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/480x270/UazQ4IEiq87_lVU4.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 18,
+    "track": "D",
+    "track_name": "具身智能、无线传感与高密度 PCB 布线",
+    "author": "Rusty Meadows (@rameadows)",
+    "tweet_url": "https://x.com/rameadows/status/2131852975228473699",
+    "quote_url": "https://x.com/rameadows/status/2127568700853383489",
+    "external_urls": [
+      "https://x.com/rameadows/status/2127568700853383489?a=RDGgJZrcQPvxlnG76kg&s=20"
+    ],
+    "stack": [
+      "KiCad",
+      "tscircuit"
+    ],
+    "highlight_zh": "31 min 锁定元件重布：8 层缩至 6 层、挪动 87 器件、线长 -22%、过孔 -33%",
+    "text": "Okay I think 6.3 Astra is much better with hardware PCB work. At the very least, it's much better at handing off info, running checks, and explaining decisions. \n\nHere's a new rev on my Lab Pocket Computer Astra just finished. I had it start from my locked physical component placements and tasked it with rebuilding the entire schematic and routing the board. \n\nIt took about 31 minutes on 6.3 Astra Ultra using Kicad. \n\nIt was able to drop us from a 8-layer board to a 6-layer which required moving 87 supporting components. It reduced routing length by 22% and eliminated 33% of the vias while dedicating two entire layers to ground. \n\nHere's a few assets from the handoff. \n\nNext up is a test to try and push to 4 layer or improve our 6 layer version using @tscircuit.\n\nhttps://x.com/rameadows/status/2127568700853383489?a=RDGgJZrcQPvxlnG76kg&s=20",
+    "local_images": [
+      "assets/images/b18_rameadows_p1.jpg",
+      "assets/images/b18_rameadows_p2.jpg",
+      "assets/images/b18_rameadows_p3.jpg",
+      "assets/images/b18_rameadows_p4.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": []
+  },
+  {
+    "idx": 19,
+    "track": "E",
+    "track_name": "科研级生物仿真、实体档案扫描与外交破译",
+    "author": "Derya Unutmaz, MD (@DeryaTR_)",
+    "tweet_url": "https://x.com/DeryaTR_/status/2131507984966504682",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Bio Simulation"
+    ],
+    "highlight_zh": "120s 1080p · 高度复杂的研究级免疫细胞信号转导模拟器",
+    "text": "GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator ever built! I feel this is my first truly research-grade simulation & I'm now convinced that I will be able to build an entire virtual immune cell with 6.3! This model is unbelievably good!",
+    "local_images": [
+      "assets/images/b19_DeryaTR__v1_thumb.jpg"
+    ],
+    "local_sample_video": "assets/videos/05_trackE_immune_cell_sim_low.mp4",
+    "remote_videos": [
+      {
+        "duration_s": 120,
+        "low_mp4_url": "https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/480x270/4XqNY86UheFE5dKz.mp4?tag=29",
+        "high_mp4_url": "https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1920x1080/KOtcT6b5U1RLTYs1.mp4?tag=29"
+      }
+    ]
+  },
+  {
+    "idx": 20,
+    "track": "E",
+    "track_name": "科研级生物仿真、实体档案扫描与外交破译",
+    "author": "Mark Humphries (@HistoryGPT)",
+    "tweet_url": "https://x.com/HistoryGPT/status/2131737866803839245",
+    "quote_url": null,
+    "external_urls": [
+      "https://generativehistory.substack.com"
+    ],
+    "stack": [
+      "USB Servo Control",
+      "Microfilm"
+    ],
+    "highlight_zh": "操控 ScanPro 3000 实体缩微胶片机：4s/高清页、总工期缩减 ~2/3、成本极低",
+    "text": "I’ve had access to GPT-6.3 Astra for a couple weeks now and it’s an impressive model that solves a lot of the issues I had with GPT-6.2.\n\nThe most exciting thing it did for me was to operate a physical robotic microfilm scanning machine which allowed it to digitize a microfilm in codex for the cost of a gumball.\n\nYou can read about how that process worked and why that’s a big deal for historians on my substack, here:\n\nhttps://generativehistory.substack.com\n\nIf you haven’t seen an automated microfilm scanner, these are devices onto which you load a physical roll of film that contains tiny images of documents. It connects to a computer with a USB cable and researchers then use a software program to control the machine’s servos  to advance and retreat the film, focus or zoom the lens, adjust brightness and contrast etc. \n\nThe program was already capable of doing some automatic scanning but the feature relies on there being a sizeable blank space between documents on the reel to trigger the actions. Many reels lack such ideal separations and in the past this would have meant sitting at the scanner manually adjusting and capturing images. \n\nIn fact on a previous project I ran, it took a rotating team of grad students three years just to capture 1,500 microfilm reels containing about 10 million images using three different scanners.\n\nGPT 6.3 Astra scanned images at a rate of about 4 seconds per HD image, including adjustments and capture. That would have cut down the time necessary to complete a project like this by about two thirds, while driving the cost to almost nothing (about 2% of weekly usage on a $100 a month plan per reel). Those students I employed at significant hourly rates could have spent their time actually analyzing the data (a much more useful exercise for them and researchers) rather than operating scanning software.\n\nIt was a surreal experience to watch ChatGPT run a robotic scanner in my office, faster and more effortlessly than I would have done. All I had to do was load the film and centre it in the carrier.\n\nWe are genuinely at the point where, for all practical purposes, I don’t see much left that I’d want AI to be able to do in historical research. That’s not to say that it won’t continue to improve at things like researching and writing whole books or articles, but I actually don’t want it to do that for me. This is why we desperately need think about what we want to specifically reserve for human historians, when to do that, and why because we may not agree on where those lines should be drawn. And we’ll need to draw it very soon because of how fast the technology is accelerating.",
+    "local_images": [
+      "assets/images/b20_HistoryGPT_p1.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": []
+  },
+  {
+    "idx": 21,
+    "track": "E",
+    "track_name": "科研级生物仿真、实体档案扫描与外交破译",
+    "author": "prinz (@deredleritt3r)",
+    "tweet_url": "https://x.com/deredleritt3r/status/2131507816342966685",
+    "quote_url": null,
+    "external_urls": [],
+    "stack": [
+      "Cryptanalysis",
+      "Frequency/Domain"
+    ],
+    "highlight_zh": "无密钥破译 1841–1843 萨克森德法外交密信 5,703 位数字（含 CHIFFRE/GESANDTSCHAFTSARCHIF）",
+    "text": "GPT-6.3 Astra and I managed to crack a diplomatic cipher used by the Kingdom of Saxony in the 1840s!\n\nThe cipher appears in four letters written between 1841 and 1843 by the Saxon Foreign Minister, Heinrich Anton von Zeschau, to the envoy in St. Petersburg, Albin Leo von Seebach. To my knowledge, no full decipherment of these letters has ever been published.\n\nThe letters (two composed in German and two in French) are written partly in plaintext and partly in cipher, with Zeschau occasionally switching from one to the other in the middle of a sentence. The encrypted portions of the letters contain a total of 5,703 numerical digits.\n\nWe had no key.\n\nOne of the difficulties with this cipher is that each character consists of either 2, 3 or 4 digits and can represent an individual letter, a syllable or, apparently, the name of a person or country.  There was some existing work on how to separate the characters (Brice Dudout), but nothing sufficient to fully decipher the letters.\n\nAstra guessed that the two diplomats might have been discussing \"Gesandtschaft\" (diplomatic mission).  Using a statistical clue from the French letters that 216 might mean S, the model found this word in the following sequence of characters:\n\n533 791 66 14 11 216 796 288 11 216\n\nThe model reasoned that 11 216 (which repeats twice in this sequence) might mean T S.  Plugging in the remaining letters and syllables, we get:\n\nGE SA N D T S CH AF T S\n\nThe next four characters are 588 796 43 86, which we eventually deciphered as AR CH I F.\n\nGesandtschaftsarchif!  The archives of the diplomatic mission.\n\nSo, what were the Saxons encrypting?\n\n- A large portion of the coins circulating in northern Germany had mysteriously disappeared. Zeschau suspected that the money was making its way to Russia and wanted to know by what routes it was getting there.\n\n- Zeschau was interested in Britain's fears regarding its possessions in the East Indies and had apparently spent much time contemplating the peculiar relationship between the East India Company and the British government.\n\n- In October 1843, shortly after a military uprising in Athens forced King Otto of Greece to agree to a constitution, Zeschau wanted to know what the Russians thought of recent events in Greece.\n\n- In June 1843, the King of Saxony had graciously granted Seebach four months' leave to visit the baths.  Zeschau wanted him to pack his confidential papers in a sturdy chest, tie it up, seal it, deposit it with a friendly German diplomatic mission and send the original receipt back to Dresden.\n\nOne of the items Seebach was specifically instructed to put in the chest was:\n\n796 43 86 09 593\n\nCH I F F RE\n\nThe very cipher we were trying to crack!",
+    "local_images": [
+      "assets/images/b21_deredleritt3r_p1.jpg",
+      "assets/images/b21_deredleritt3r_p2.jpg",
+      "assets/images/b21_deredleritt3r_p3.jpg"
+    ],
+    "local_sample_video": null,
+    "remote_videos": []
+  }
+]

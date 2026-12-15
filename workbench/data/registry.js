@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T06:22:20Z",
+  "generated_at": "2026-12-15T07:41:24Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 38,
+    "total_skills": 39,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 206,
-    "total_scripts": 41,
-    "total_images": 470,
-    "total_zip_bytes": 94782272,
-    "total_zip_human": "90.39 MB"
+    "total_refs": 209,
+    "total_scripts": 42,
+    "total_images": 497,
+    "total_zip_bytes": 103539954,
+    "total_zip_human": "98.74 MB"
   },
   "categories": [
     {
@@ -3463,6 +3463,363 @@ window.SKILLS_REGISTRY = {
     {
       "index": 16,
       "code": "SK-16",
+      "id": "gpt63-astra-community-builds",
+      "name": "gpt63-astra-community-builds",
+      "title": "GPT-6.3 Astra 官方 21 案例全景图谱与工程模式库",
+      "description": "OpenAI Developers 官方汇编《GPT-6.3 Astra: Community Builds》的完整工程模式图谱与 21 个跨领域实测案例知识库。涵盖五大核心能力赛道（A: 3D游戏/Unreal/Three.js/物理世界、B: Blender考据建模/CAD 100Hz运动学/4KiB极限程序、C: 原生音视频感知/AR空间教练标注、D: 具身机器人/ESP32 Wi-Fi CSI/高密度KiCad PCB、E: 免疫仿真/实体缩微胶片机控制/外交密码破译），提炼 5 条可迁移到复杂自动化任务 Prompt 架构与本地 CLI 检索器。当用户需要评估 GPT-6.3 Astra 在 3D、硬件、具身、音视频理解或科研场景的真实能力边界、寻找对标工程案例、或复用经过验证的 Persistent 提示架构时触发。",
+      "category": "engineering-ui",
+      "tags": [
+        "GPT-6.3 Astra",
+        "21个社区案例",
+        "3D/CAD/PCB",
+        "具身与科研"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/gpt63-astra-community-builds",
+        "skill_md": "skills/gpt63-astra-community-builds/SKILL.md",
+        "zip": "dist/gpt63-astra-community-builds.zip"
+      },
+      "stats": {
+        "total_files": 38,
+        "refs": 3,
+        "scripts": 1,
+        "images": 27,
+        "zip_bytes": 8757682,
+        "zip_human": "8.35 MB"
+      },
+      "cover_image": "assets/images/00_cover_community_builds.jpg",
+      "images": [
+        "assets/images/00_cover_community_builds.jpg",
+        "assets/images/b01_kevin_t_ngo_v1_thumb.jpg",
+        "assets/images/b02_gofelixpy_v1_thumb.jpg",
+        "assets/images/b03_mizugame_22_v1_thumb.jpg",
+        "assets/images/b04_lucent0x_v1_thumb.jpg",
+        "assets/images/b05_EHuanglu_v1_thumb.jpg",
+        "assets/images/b06_skirano_v1_thumb.jpg",
+        "assets/images/b07_dhruvalgolakiya_v1_thumb.jpg",
+        "assets/images/b08_LexnLin_v1_thumb.jpg",
+        "assets/images/b09_krishnerkar_v1_thumb.jpg",
+        "assets/images/b10_dhvanil_v1_thumb.jpg",
+        "assets/images/b11_janekm_v1_thumb.jpg",
+        "assets/images/b12_gavinpurcell_v1_thumb.jpg",
+        "assets/images/b13_gherget_v1_thumb.jpg",
+        "assets/images/b14_bilawalsidhu_v1_thumb.jpg",
+        "assets/images/b15_runtimesi_v1_thumb.jpg",
+        "assets/images/b16_josegarciaor_v1_thumb.jpg",
+        "assets/images/b17_Kellyv_ai_v1_thumb.jpg",
+        "assets/images/b18_rameadows_p1.jpg",
+        "assets/images/b18_rameadows_p2.jpg",
+        "assets/images/b18_rameadows_p3.jpg",
+        "assets/images/b18_rameadows_p4.jpg",
+        "assets/images/b19_DeryaTR__v1_thumb.jpg",
+        "assets/images/b20_HistoryGPT_p1.jpg",
+        "assets/images/b21_deredleritt3r_p1.jpg",
+        "assets/images/b21_deredleritt3r_p2.jpg",
+        "assets/images/b21_deredleritt3r_p3.jpg"
+      ],
+      "refs": [
+        "references/catalog.json",
+        "references/tracks-a-b-3d-cad-motion.md",
+        "references/tracks-c-d-e-av-pcb-science.md"
+      ],
+      "scripts": [
+        "scripts/astra_builds_explorer.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/gpt63-astra-community-builds/SKILL.md",
+          "kind": "doc",
+          "size": 5918,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover_community_builds.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/00_cover_community_builds.jpg",
+          "kind": "image",
+          "size": 109415,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b01_kevin_t_ngo_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b01_kevin_t_ngo_v1_thumb.jpg",
+          "kind": "image",
+          "size": 119882,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b02_gofelixpy_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b02_gofelixpy_v1_thumb.jpg",
+          "kind": "image",
+          "size": 75694,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b03_mizugame_22_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b03_mizugame_22_v1_thumb.jpg",
+          "kind": "image",
+          "size": 154339,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b04_lucent0x_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b04_lucent0x_v1_thumb.jpg",
+          "kind": "image",
+          "size": 33339,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b05_EHuanglu_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b05_EHuanglu_v1_thumb.jpg",
+          "kind": "image",
+          "size": 86551,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b06_skirano_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b06_skirano_v1_thumb.jpg",
+          "kind": "image",
+          "size": 78739,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b07_dhruvalgolakiya_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b07_dhruvalgolakiya_v1_thumb.jpg",
+          "kind": "image",
+          "size": 145953,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b08_LexnLin_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b08_LexnLin_v1_thumb.jpg",
+          "kind": "image",
+          "size": 292789,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b09_krishnerkar_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b09_krishnerkar_v1_thumb.jpg",
+          "kind": "image",
+          "size": 111152,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b10_dhvanil_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b10_dhvanil_v1_thumb.jpg",
+          "kind": "image",
+          "size": 99411,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b11_janekm_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b11_janekm_v1_thumb.jpg",
+          "kind": "image",
+          "size": 76517,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b12_gavinpurcell_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b12_gavinpurcell_v1_thumb.jpg",
+          "kind": "image",
+          "size": 128129,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b13_gherget_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b13_gherget_v1_thumb.jpg",
+          "kind": "image",
+          "size": 203844,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b14_bilawalsidhu_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b14_bilawalsidhu_v1_thumb.jpg",
+          "kind": "image",
+          "size": 129624,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b15_runtimesi_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b15_runtimesi_v1_thumb.jpg",
+          "kind": "image",
+          "size": 74890,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b16_josegarciaor_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b16_josegarciaor_v1_thumb.jpg",
+          "kind": "image",
+          "size": 103735,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b17_Kellyv_ai_v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b17_Kellyv_ai_v1_thumb.jpg",
+          "kind": "image",
+          "size": 173250,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b18_rameadows_p1.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b18_rameadows_p1.jpg",
+          "kind": "image",
+          "size": 768805,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b18_rameadows_p2.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b18_rameadows_p2.jpg",
+          "kind": "image",
+          "size": 1199189,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b18_rameadows_p3.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b18_rameadows_p3.jpg",
+          "kind": "image",
+          "size": 413529,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b18_rameadows_p4.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b18_rameadows_p4.jpg",
+          "kind": "image",
+          "size": 309314,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b19_DeryaTR__v1_thumb.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b19_DeryaTR__v1_thumb.jpg",
+          "kind": "image",
+          "size": 113600,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b20_HistoryGPT_p1.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b20_HistoryGPT_p1.jpg",
+          "kind": "image",
+          "size": 425195,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b21_deredleritt3r_p1.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b21_deredleritt3r_p1.jpg",
+          "kind": "image",
+          "size": 72704,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b21_deredleritt3r_p2.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b21_deredleritt3r_p2.jpg",
+          "kind": "image",
+          "size": 97796,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/b21_deredleritt3r_p3.jpg",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/images/b21_deredleritt3r_p3.jpg",
+          "kind": "image",
+          "size": 125328,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/01_trackA_blender_firework_10s.mp4",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/videos/01_trackA_blender_firework_10s.mp4",
+          "kind": "doc",
+          "size": 333735,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/02_trackB_4kib_demobench_34s.mp4",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/videos/02_trackB_4kib_demobench_34s.mp4",
+          "kind": "doc",
+          "size": 806490,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/03_trackC_fretsight_ar_guitar_24s.mp4",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/videos/03_trackC_fretsight_ar_guitar_24s.mp4",
+          "kind": "doc",
+          "size": 549971,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/04_trackD_pcb_9627_traces_10s.mp4",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/videos/04_trackD_pcb_9627_traces_10s.mp4",
+          "kind": "doc",
+          "size": 239288,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/05_trackE_immune_cell_sim_low.mp4",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/videos/05_trackE_immune_cell_sim_low.mp4",
+          "kind": "doc",
+          "size": 1499248,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/VIDEO_SOURCES.md",
+          "repo_path": "skills/gpt63-astra-community-builds/assets/videos/VIDEO_SOURCES.md",
+          "kind": "doc",
+          "size": 6881,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/catalog.json",
+          "repo_path": "skills/gpt63-astra-community-builds/references/catalog.json",
+          "kind": "doc",
+          "size": 29959,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/tracks-a-b-3d-cad-motion.md",
+          "repo_path": "skills/gpt63-astra-community-builds/references/tracks-a-b-3d-cad-motion.md",
+          "kind": "doc",
+          "size": 6609,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/tracks-c-d-e-av-pcb-science.md",
+          "repo_path": "skills/gpt63-astra-community-builds/references/tracks-c-d-e-av-pcb-science.md",
+          "kind": "doc",
+          "size": 13831,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/astra_builds_explorer.py",
+          "repo_path": "skills/gpt63-astra-community-builds/scripts/astra_builds_explorer.py",
+          "kind": "script",
+          "size": 7239,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "五大能力赛道总览（共 21 个真实社区构建案例）"
+        },
+        {
+          "level": 2,
+          "text": "从 21 个案例蒸馏出的 5 条高胜率 Prompt 设计模式"
+        },
+        {
+          "level": 2,
+          "text": "CLI 查询工具与多媒体资源索引"
+        }
+      ],
+      "markdown": "# GPT-6.3 Astra 官方 21 案例全景图谱与工程模式库\n\n> 源头出处：[OpenAI Developers (@OpenAIDevs)](https://x.com/OpenAIDevs/status/2132644775132020982) · 原文汇编：[GPT-6.3 Astra: Community Builds](https://x.com/i/article/2132598961739280384)\n\n![GPT-6.3 Astra Community Builds 封面](assets/images/00_cover_community_builds.jpg)\n\n## 五大能力赛道总览（共 21 个真实社区构建案例）\n\n| 赛道 | 编号 | 核心技术栈与标志性战绩 | 详述文档 |\n|---|---|---|---|\n| **Track A｜3D 游戏与实时物理世界** | `#01–06` | Unreal + Blender + fal 1 天出片；Three.js 全球飞行模拟连续跑 28h+；Blender 10s 一镜穿烟花（0 视频模型）；15 分钟鲸鱼仿真；24h 单 Prompt 完整赛车 | [Track A & B 详拆](references/tracks-a-b-3d-cad-motion.md) |\n| **Track B｜CAD、建筑考据与极限渲染** | `#07–11` | 灰模 2h 转云端科幻；4K 40s 雪山至海滩；1 Prompt 20h 考据图纸卫星图重建圣家堂 144 年历史；喷涂机器人 100Hz CAD 数字孪生；4,093 字节演示程序 | [Track A & B 详拆](references/tracks-a-b-3d-cad-motion.md#track-b) |\n| **Track C｜原生音视频感知与 AR 叠加** | `#12–14` | 窗外车流车型+KBB 估值实时叠加；板式网球反事实“影子最佳站位”；`FretSight` 3D 吉他指板标注 + Suno 分轨伴奏消音切换 | [Track C/D/E 详拆](references/tracks-c-d-e-av-pcb-science.md) |\n| **Track D｜具身智能、射频与 PCB 布线** | `#15–18` | `Embodied First Exam` 首破 4/7 难题（扫工具聚方块/主动护童）；ESP32 无相机 Wi-Fi 感知；564 封装 9,627 线 PCB；KiCad 31min 8 层压缩到 6 层（-22% 线长 / -33% 过孔） | [Track C/D/E 详拆](references/tracks-c-d-e-av-pcb-science.md#track-d) |\n| **Track E｜科研仿真、物理设备与破译** | `#19–21` | 研究级免疫细胞信号仿真；USB 驱动 ScanPro 3000 自动扫缩微胶片（4s/页，总耗时降 2/3）；无密钥破译 1840s 萨克森外交 5,703 数字密信 | [Track C/D/E 详拆](references/tracks-c-d-e-av-pcb-science.md#track-e) |\n\n## 从 21 个案例蒸馏出的 5 条高胜率 Prompt 设计模式\n\n1. **Persistent 长跑必须附带中途验收与数据源克制规则**：\n   参考 `#02`（28h+）与 `#09`（20h）：长时间自主构建时，明确指定“调用哪些公开档案/卫星图/自由服务不得过载”，并设定分段自检里程碑（如每夜自动录预览、对比参考图修细节）。\n2. **硬件 PCB 优化从“锁定物理布局边界”切入**：\n   参考 `#18`（31 分钟完成 8→6 层缩减）：先锁定关键接口/屏幕/按键物理坐标 (`locked component placements`)，允许模型在保持约束下挪动阻容周边器件（87 颗），以专层铺地 (`2 dedicated ground planes`) + 减孔降线长作为可量化 KPI。\n3. **CAD / 100Hz 遥测驱动“工程可信度影视化”**：\n   参考 `#10`：让模型直接吞入机器人的 CAD 模型 + `100 Hz` 实测运动学轨迹进 Blender 建数字孪生，再耦合 Glif MCP 声效出片——远比手调关键帧真实。\n4. **原生音视频理解 + 反事实影子叠加（Counterfactual Overlay）**：\n   参考 `#13` 与 `#14`：不仅让模型“描述视频里发生了什么”，而是直接让它计算**应该站在哪里（Shadow Player）** 或 **拆出吉他频率触发 Suno 伴奏干湿混音**，把观察转为可执行反馈。\n5. **非密钥密码破译靠“领域猜词 + 统计特征锚点”**：\n   参考 `#21`：针对 2–4 位变长编码数字（5,703 位），不硬爆搜；先由法语密信统计锁定高频尾音数字（`216=S`），再结合历史背景猜测核心高频词（`Gesandtschaftsarchif` / `CHIFFRE`）撕开突破口。\n\n## CLI 查询工具与多媒体资源索引\n\n- **本地案例检索引擎**：[scripts/astra_builds_explorer.py](scripts/astra_builds_explorer.py)\n  - `list`：按赛道（`--track A/B/C/D/E`）列出所有 21 个实测案例、技术栈与关键战绩（支持 `--json`）\n  - `search`：按关键字（如 `Blender`、`KiCad`、`Persistent`、`ESP32`、`Suno`）检索匹配案例\n  - `show`：查看任意编号 `--id 1..21` 的完整原帖全文、图片视频路径与关联链接\n  - `benchmarks`：聚合导出全集硬核量化指标对比表\n  - `prompt-blueprint`：按指定赛道一键生成“已对齐社区最佳工程约束”的中文提示词起点框架\n- **完整案例与原件归档**：\n  - 结构化全量数据：[references/catalog.json](references/catalog.json)\n  - 图文深度解析：[Track A & B（#01–11）](references/tracks-a-b-3d-cad-motion.md) · [Track C/D/E（#12–21）](references/tracks-c-d-e-av-pcb-science.md)\n  - 视觉资产库：`assets/images/` 共 **27 张**（封面 + 18 条视频封面缩略图 + 8 张原帖高清图，含 4 张 KiCad 铜箔排布图、ScanPro 3000 实体台架图及 3 张萨克森密文破译图）\n  - 视频样本与外链总表：`assets/videos/` 内含 5 条各赛道代表性 270p MP4（共 3.43 MB），全 18 条视频 1080p/4K 原直链见 [VIDEO_SOURCES.md](assets/videos/VIDEO_SOURCES.md)\n",
+      "frontmatter": {
+        "name": "gpt63-astra-community-builds",
+        "description": "OpenAI Developers 官方汇编《GPT-6.3 Astra: Community Builds》的完整工程模式图谱与 21 个跨领域实测案例知识库。涵盖五大核心能力赛道（A: 3D游戏/Unreal/Three.js/物理世界、B: Blender考据建模/CAD 100Hz运动学/4KiB极限程序、C: 原生音视频感知/AR空间教练标注、D: 具身机器人/ESP32 Wi-Fi CSI/高密度KiCad PCB、E: 免疫仿真/实体缩微胶片机控制/外交密码破译），提炼 5 条可迁移到复杂自动化任务 Prompt 架构与本地 CLI 检索器。当用户需要评估 GPT-6.3 Astra 在 3D、硬件、具身、音视频理解或科研场景的真实能力边界、寻找对标工程案例、或复用经过验证的 Persistent 提示架构时触发。"
+      },
+      "searchable": "gpt63-astra-community-builds gpt-6.3 astra 官方 21 案例全景图谱与工程模式库 openai developers 官方汇编《gpt-6.3 astra: community builds》的完整工程模式图谱与 21 个跨领域实测案例知识库。涵盖五大核心能力赛道（a: 3d游戏/unreal/three.js/物理世界、b: blender考据建模/cad 100hz运动学/4kib极限程序、c: 原生音视频感知/ar空间教练标注、d: 具身机器人/esp32 wi-fi csi/高密度kicad pcb、e: 免疫仿真/实体缩微胶片机控制/外交密码破译），提炼 5 条可迁移到复杂自动化任务 prompt 架构与本地 cli 检索器。当用户需要评估 gpt-6.3 astra 在 3d、硬件、具身、音视频理解或科研场景的真实能力边界、寻找对标工程案例、或复用经过验证的 persistent 提示架构时触发。 gpt-6.3 astra 21个社区案例 3d/cad/pcb 具身与科研  references/catalog.json references/tracks-a-b-3d-cad-motion.md references/tracks-c-d-e-av-pcb-science.md scripts/astra_builds_explorer.py"
+    },
+    {
+      "index": 17,
+      "code": "SK-17",
       "id": "gzh-daily-viral-system",
       "name": "gzh-daily-viral-system",
       "title": "日更爆文公众号写作系统（`gzh-daily-viral-system` 总控）",
@@ -4192,8 +4549,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "gzh-daily-viral-system 日更爆文公众号写作系统（`gzh-daily-viral-system` 总控） use when building, operating, or automating a daily wechat official account (微信公众号) viral writing workflow—covering account positioning, viral topic discovery and trend analysis, cloze-style human-skeleton longform/short-post writing with voice profiles, 100k+ title generation, 2.35:1 safe-zone covers, charts and logic diagrams, wechat html layout, and multi-platform video/article repurposing via the 10 open-source gzh-skills. 12 子技能 公众号日更 矩阵运营 baokuan-article-analysis 爆款文章分析 baokuan-title-generator 爆款标题生成器（科技 / ai / 互联网向） global-content-search 全域内容搜索 gzh-explosive-content-detector 公众号爆款文章查询 gzh-longform-writer 公众号长文写作 gzh-positioning 公众号定位三件套 gzh-short-post 公众号短文写作 space-chart-image chart image：ai 图表绘制器 space-gzh-cover 公众号封面制作（2.35:1） space-text-logic-diagram 文本逻辑关系图 space-wechat-layout 微信公众号排版 xhs-hotnotes 小红书爆款笔记查询 references/article-workflow-and-methodology.md references/gzh-skills-index-and-safety.md skills/baokuan-article-analysis/skill.md skills/baokuan-article-analysis/references/default-sectors.json skills/baokuan-title-generator/skill.md skills/global-content-search/skill.md skills/global-content-search/references/changelog.md skills/global-content-search/references/options.md skills/gzh-explosive-content-detector/skill.md skills/gzh-explosive-content-detector/references/gzh_explosive_content_workflow.md skills/gzh-explosive-content-detector/references/gzh_trend_data_format.md skills/gzh-longform-writer/skill.md skills/gzh-longform-writer/references/method-templates.md skills/gzh-positioning/skill.md skills/gzh-positioning/references/menu-blueprints.md skills/gzh-short-post/skill.md skills/references/my-voice.md skills/space-chart-image/skill.md skills/space-chart-image/references/chart-prompts.md skills/space-gzh-cover/skill.md skills/baokuan-article-analysis/scripts/daily_sector_trends.py skills/gzh-explosive-content-detector/scripts/fetch_gzh_trends.py skills/space-chart-image/scripts/generate_chart.py skills/space-gzh-cover/scripts/check_cover.py skills/xhs-hotnotes/scripts/fetch_xhs_hot_articles.py"
     },
     {
-      "index": 17,
-      "code": "SK-17",
+      "index": 18,
+      "code": "SK-18",
       "id": "handraw-style-open-library",
       "name": "handraw-style-open-library",
       "title": "手绘风（Handraw）开源画风库 · 9 款上新与 382 画风工作台",
@@ -4606,8 +4963,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "handraw-style-open-library 手绘风（handraw）开源画风库 · 9 款上新与 382 画风工作台 手绘风（handraw / yang0/handraw-style，github 8.7k+ stars）开源画风库与双语提示词生成器，完整收录本次上新的 9 款非独占开源画风（fc-034 现代艺术水粉、fb-067 梦幻繁花、fb-068 欧洲民间雕塑蛋彩、fe-069 东方清透 3d、fh-045 先锋图形剪影、fh-046 暗夜荧光森林、fh-047 复古雕塑动画、fi-036 超现实 35mm 电影摄影、fi-037 有机生物发光奇幻）+ 27 组海报/社媒卡/分镜实测搭配、36 张高清实测样图，并打包全部 382 个开源风格与 36 个单色主题色离线索引 cli。当用户说「手绘风上新 9 款」「fc-034 / fe-069 / fi-036」「选个 handraw 编号画风配图」「生成小红书卡片/海报/漫画分镜双语提示词」或调用开源 `handraw-style` 库时触发。 手绘风382 9款新画风 排版图型 双语prompt  references/01-nine-new-styles-and-prompts.md references/02-layouts-colors-and-repo-guide.md references/catalog.json scripts/handraw_prompt.py"
     },
     {
-      "index": 18,
-      "code": "SK-18",
+      "index": 19,
+      "code": "SK-19",
       "id": "idea-to-story-writers-room",
       "name": "idea-to-story-writers-room",
       "title": "人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室",
@@ -4758,8 +5115,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "idea-to-story-writers-room 人人都是好编剧：从灵光点子到去 ai 味剧本的四步编剧室 interactive hollywood 6-element screenwriting and ai writers' room skill (by eian @eianlu) that transforms a raw spark, dream, or worldbuilding idea into a watertight, anti-ai-slop story or screenplay. enforces director-led creative control across 4 staged roles—brainstorm director (idea coordinate + causal why-probing + 3 genre directions), story architect (robert mckee's 6 elements with therefore/but pressure-cooker progression and genuine crisis dilemma), ruthless script doctor (6-point flaw audit), and scene-by-scene anti-ai-slop drafter (10–12 scene cards + zero emotion-telling / cliché blacklist). trigger when the user wants to turn a spark/brainstorm into a story, build a 6-element plot outline, cure middle-act sag, ruthlessly critique a story outline, or write screenplay/fiction scenes without ai clichés (把点子变成好故事/故事六要素/ai编剧室/毒舌剧本医生/分场大纲/去ai味写作). 编剧室 多agent碰撞 故事孵化  references/01-story-six-elements-and-cases.md references/02-ai-writers-room-prompts-and-anti-slop.md "
     },
     {
-      "index": 19,
-      "code": "SK-19",
+      "index": 20,
+      "code": "SK-20",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -4931,8 +5288,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 20,
-      "code": "SK-20",
+      "index": 21,
+      "code": "SK-21",
       "id": "muse-beat-cut-anthology",
       "name": "muse-beat-cut-anthology",
       "title": "Muse 百集音乐卡点大合集工作流",
@@ -5184,8 +5541,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-beat-cut-anthology muse 百集音乐卡点大合集工作流 用对话式编程环境（muse + python + ffmpeg）把多季多集系列 ai 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（bpm/首拍/逐拍 rms）、高潮锚点反推切片起点、十朝代双语 ass 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 ai 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 ffmpeg 批渲染流水线时触发。 百集合集 音乐卡点 ffmpeg muse  references/ass-grading-intro-spec.md references/beat-and-slice-engine.md references/source-prompts-and-cases.md scripts/anthology_beat_planner.py"
     },
     {
-      "index": 21,
-      "code": "SK-21",
+      "index": 22,
+      "code": "SK-22",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -5358,8 +5715,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 22,
-      "code": "SK-22",
+      "index": 23,
+      "code": "SK-23",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -5508,8 +5865,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 23,
-      "code": "SK-23",
+      "index": 24,
+      "code": "SK-24",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -5797,8 +6154,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -6397,8 +6754,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -6634,8 +6991,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -6911,8 +7268,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -7346,8 +7703,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -7598,8 +7955,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -7862,8 +8219,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -8023,8 +8380,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -8288,8 +8645,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -8553,8 +8910,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -8816,8 +9173,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -8916,8 +9273,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -9196,8 +9553,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -9361,8 +9718,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -9522,8 +9879,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
