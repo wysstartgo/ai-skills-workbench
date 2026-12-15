@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T07:41:24Z",
+  "generated_at": "2026-12-15T07:59:14Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
     "total_skills": 39,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 209,
-    "total_scripts": 42,
-    "total_images": 497,
-    "total_zip_bytes": 103539954,
-    "total_zip_human": "98.74 MB"
+    "total_refs": 212,
+    "total_scripts": 43,
+    "total_images": 520,
+    "total_zip_bytes": 116122393,
+    "total_zip_human": "110.74 MB"
   },
   "categories": [
     {
@@ -835,13 +835,14 @@ window.SKILLS_REGISTRY = {
       "code": "SK-04",
       "id": "ai-video-aesthetic-styles",
       "name": "ai-video-aesthetic-styles",
-      "title": "AI 视频审美武器库：13 种顶级画风与 39 组三段式提示词系统",
-      "description": "High-distinction visual style library and 3-layer prompt architect for AI image keyframes and image-to-video (I2V) creation, featuring 13 festival-grade aesthetic styles, 13 original keyframe references, and 39 tested prompts (Style DNA + Full Keyframe + I2V Motion Lock) from Hailey (@HaileyAILabs). Trigger when the user wants to pick a unique AI video art style, escape generic plastic 3D/AI-slop visuals, decompose visual aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transfer an art style onto a new story or character, or write keyframe and I2V anti-drift prompts (水粉插画/羊毛毡布偶/黏土定格/剪纸拼贴/超现实电影/生物发光/先锋图形/梦幻繁花/暗夜荧光森林/复古欧洲雕塑/东方清透三维/欧洲民间绘画/复古赛璐璐).",
+      "title": "AI 视频审美武器库（第一弹 + 第二弹合并完全版）：32 种画风 × 116 组提示词 × Frame Atlas",
+      "description": "High-distinction visual style library and 3-layer prompt architect for AI image keyframes and image-to-video (I2V) creation, merging Hailey (@HaileyAILabs) Vol.01 (13 styles, 39 prompts) and Vol.02 (19 styles, 77 prompts) plus the online Frame Atlas (https://lhlgithub.github.io/frame-atlas/) into a unified 32-style, 116-prompt, 33-reference aesthetic system with HEX palettes, reproduction prompts, I2V motion locks, and explicit negative prompts. Trigger when choosing a distinct AI video art style, escaping plastic AI-slop, mapping aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transferring style DNA to new stories, or generating anti-drift I2V prompts.",
       "category": "video-cinema",
       "tags": [
-        "风格库",
-        "运镜词汇",
-        "色彩配方"
+        "32种画风",
+        "116组提示词",
+        "HEX色板",
+        "Frame Atlas"
       ],
       "is_suite": false,
       "sub_skill_count": 0,
@@ -852,12 +853,12 @@ window.SKILLS_REGISTRY = {
         "zip": "dist/ai-video-aesthetic-styles.zip"
       },
       "stats": {
-        "total_files": 20,
-        "refs": 4,
-        "scripts": 0,
-        "images": 14,
-        "zip_bytes": 2630844,
-        "zip_human": "2.51 MB"
+        "total_files": 48,
+        "refs": 7,
+        "scripts": 1,
+        "images": 37,
+        "zip_bytes": 15213283,
+        "zip_human": "14.51 MB"
       },
       "cover_image": "assets/images/01_gouache_illustration.jpg",
       "images": [
@@ -874,28 +875,56 @@ window.SKILLS_REGISTRY = {
         "assets/images/11_paper_cut_collage.jpg",
         "assets/images/12_euro_folk_sculptural.jpg",
         "assets/images/13_retro_cel_animation.jpg",
-        "assets/images/cover.jpg"
+        "assets/images/201_risograph_animation.jpg",
+        "assets/images/202_european_handdrawn.jpg",
+        "assets/images/202b_european_handdrawn_2.jpg",
+        "assets/images/203_oriental_geometric_epic.jpg",
+        "assets/images/204_urban_romance_3d.jpg",
+        "assets/images/205_gothic_porcelain.jpg",
+        "assets/images/206_surreal_editorial_collage.jpg",
+        "assets/images/207_gold_leaf_mineral.jpg",
+        "assets/images/208_designer_art_toy_3d.jpg",
+        "assets/images/209_celtic_mythology.jpg",
+        "assets/images/210_retro_geometric_gouache.jpg",
+        "assets/images/211_miniature_puppet_cinema.jpg",
+        "assets/images/212_oriental_poetic.jpg",
+        "assets/images/213_persian_miniature.jpg",
+        "assets/images/214_oriental_cel.jpg",
+        "assets/images/215_oriental_blue_fantasy.jpg",
+        "assets/images/216_backlit_fantasy_storybook.jpg",
+        "assets/images/217_botanical_gouache_fantasy.jpg",
+        "assets/images/218_vintage_western_cel.jpg",
+        "assets/images/219_high_detail_fantasy_3d.jpg",
+        "assets/images/219b_fantasy_3d_witch_cat.jpg",
+        "assets/images/cover.jpg",
+        "assets/images/frame_atlas_tour_thumb.jpg",
+        "assets/images/part2_cover.jpg"
       ],
       "refs": [
         "references/01-style-catalog-2d-illustration.md",
         "references/02-style-catalog-stopmotion-craft.md",
         "references/03-style-catalog-cinema-fantasy-3d.md",
-        "references/04-five-dimension-prompt-engineering.md"
+        "references/04-five-dimension-prompt-engineering.md",
+        "references/05-vol2-styles-201-210.md",
+        "references/06-vol2-styles-211-219.md",
+        "references/atlas.json"
       ],
-      "scripts": [],
+      "scripts": [
+        "scripts/frame_atlas_cli.py"
+      ],
       "files": [
         {
           "rel_path": "SKILL.md",
           "repo_path": "skills/ai-video-aesthetic-styles/SKILL.md",
           "kind": "doc",
-          "size": 9868,
+          "size": 8694,
           "previewable": true
         },
         {
           "rel_path": "assets/MEDIA_NOTICE.md",
           "repo_path": "skills/ai-video-aesthetic-styles/assets/MEDIA_NOTICE.md",
           "kind": "doc",
-          "size": 903,
+          "size": 1010,
           "previewable": true
         },
         {
@@ -990,11 +1019,179 @@ window.SKILLS_REGISTRY = {
           "previewable": true
         },
         {
+          "rel_path": "assets/images/201_risograph_animation.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/201_risograph_animation.jpg",
+          "kind": "image",
+          "size": 250543,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/202_european_handdrawn.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/202_european_handdrawn.jpg",
+          "kind": "image",
+          "size": 130529,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/202b_european_handdrawn_2.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/202b_european_handdrawn_2.jpg",
+          "kind": "image",
+          "size": 496648,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/203_oriental_geometric_epic.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/203_oriental_geometric_epic.jpg",
+          "kind": "image",
+          "size": 177984,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/204_urban_romance_3d.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/204_urban_romance_3d.jpg",
+          "kind": "image",
+          "size": 173356,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/205_gothic_porcelain.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/205_gothic_porcelain.jpg",
+          "kind": "image",
+          "size": 145988,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/206_surreal_editorial_collage.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/206_surreal_editorial_collage.jpg",
+          "kind": "image",
+          "size": 213109,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/207_gold_leaf_mineral.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/207_gold_leaf_mineral.jpg",
+          "kind": "image",
+          "size": 261702,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/208_designer_art_toy_3d.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/208_designer_art_toy_3d.jpg",
+          "kind": "image",
+          "size": 108112,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/209_celtic_mythology.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/209_celtic_mythology.jpg",
+          "kind": "image",
+          "size": 302314,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/210_retro_geometric_gouache.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/210_retro_geometric_gouache.jpg",
+          "kind": "image",
+          "size": 188937,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/211_miniature_puppet_cinema.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/211_miniature_puppet_cinema.jpg",
+          "kind": "image",
+          "size": 152184,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/212_oriental_poetic.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/212_oriental_poetic.jpg",
+          "kind": "image",
+          "size": 190013,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/213_persian_miniature.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/213_persian_miniature.jpg",
+          "kind": "image",
+          "size": 348540,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/214_oriental_cel.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/214_oriental_cel.jpg",
+          "kind": "image",
+          "size": 147554,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/215_oriental_blue_fantasy.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/215_oriental_blue_fantasy.jpg",
+          "kind": "image",
+          "size": 151075,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/216_backlit_fantasy_storybook.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/216_backlit_fantasy_storybook.jpg",
+          "kind": "image",
+          "size": 199856,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/217_botanical_gouache_fantasy.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/217_botanical_gouache_fantasy.jpg",
+          "kind": "image",
+          "size": 211345,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/218_vintage_western_cel.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/218_vintage_western_cel.jpg",
+          "kind": "image",
+          "size": 135588,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/219_high_detail_fantasy_3d.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/219_high_detail_fantasy_3d.jpg",
+          "kind": "image",
+          "size": 146439,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/219b_fantasy_3d_witch_cat.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/219b_fantasy_3d_witch_cat.jpg",
+          "kind": "image",
+          "size": 481401,
+          "previewable": true
+        },
+        {
           "rel_path": "assets/images/cover.jpg",
           "repo_path": "skills/ai-video-aesthetic-styles/assets/images/cover.jpg",
           "kind": "image",
           "size": 200092,
           "previewable": true
+        },
+        {
+          "rel_path": "assets/images/frame_atlas_tour_thumb.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/frame_atlas_tour_thumb.jpg",
+          "kind": "image",
+          "size": 143315,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/part2_cover.jpg",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/images/part2_cover.jpg",
+          "kind": "image",
+          "size": 195780,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/frame_atlas_tour_17s.mp4",
+          "repo_path": "skills/ai-video-aesthetic-styles/assets/videos/frame_atlas_tour_17s.mp4",
+          "kind": "doc",
+          "size": 7593734,
+          "previewable": false
         },
         {
           "rel_path": "references/01-style-catalog-2d-illustration.md",
@@ -1023,44 +1220,64 @@ window.SKILLS_REGISTRY = {
           "kind": "doc",
           "size": 6994,
           "previewable": true
+        },
+        {
+          "rel_path": "references/05-vol2-styles-201-210.md",
+          "repo_path": "skills/ai-video-aesthetic-styles/references/05-vol2-styles-201-210.md",
+          "kind": "doc",
+          "size": 35525,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/06-vol2-styles-211-219.md",
+          "repo_path": "skills/ai-video-aesthetic-styles/references/06-vol2-styles-211-219.md",
+          "kind": "doc",
+          "size": 34844,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/atlas.json",
+          "repo_path": "skills/ai-video-aesthetic-styles/references/atlas.json",
+          "kind": "doc",
+          "size": 108240,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/frame_atlas_cli.py",
+          "repo_path": "skills/ai-video-aesthetic-styles/scripts/frame_atlas_cli.py",
+          "kind": "script",
+          "size": 5747,
+          "previewable": true
         }
       ],
       "headings": [
         {
           "level": 2,
-          "text": "一、13 种顶级画风速查路由矩阵"
+          "text": "一、32 种顶级画风全景索引（Vol. 01 `101–113` + Vol. 02 `201–219`）"
+        },
+        {
+          "level": 3,
+          "text": "Vol. 01（13 种经典画风 · 39 组提示词）"
+        },
+        {
+          "level": 3,
+          "text": "Vol. 02（19 种新增画风 · 77 组提示词 + 6 色 HEX + 负面词）"
         },
         {
           "level": 2,
-          "text": "二、四步标准创作工作流（从选题到关键帧与视频）"
-        },
-        {
-          "level": 3,
-          "text": "第 1 步：先锁画风，不混搭失焦"
-        },
-        {
-          "level": 3,
-          "text": "第 2 步：按「五维审美法」设计新故事内容"
-        },
-        {
-          "level": 3,
-          "text": "第 3 步：组装「可直出关键帧提示词」"
-        },
-        {
-          "level": 3,
-          "text": "第 4 步：输出「图生视频（I2V）动态与防漂移提示词」"
+          "text": "二、四步标准工作流 + Frame Atlas 五层提示词结构"
         },
         {
           "level": 2,
-          "text": "三、按需查阅的参考资料与样片索引"
+          "text": "三、CLI 工具与多媒体资产总览"
         }
       ],
-      "markdown": "# AI 视频审美武器库：13 种顶级画风与 39 组三段式提示词系统\n\n![AI 视频审美图鉴封面](assets/images/cover.jpg)\n\n> **核心理念**：AI 视频的下一个竞争壁垒是**审美**。不要只告诉 AI “高级一点”“更有电影感”，而是把画面拆成 **造型 · 色彩 · 材质 · 构图 · 光影** 五个维度逐项锁定；坚持 **先确定风格 → 再设计内容 → 先把关键帧做对 → 再做图生视频**，就能换故事、换角色也不跑偏，持续输出一眼惊艳的统一视觉语言。\n\n---\n\n## 一、13 种顶级画风速查路由矩阵\n\n根据用户的故事题材、情绪基调与制作媒介，先定位所属画风家族，再按需读取对应图鉴中的**完整三段式提示词**（可复用风格基因 + 样片关键帧 + 图生视频防漂移建议）：\n\n| 编号 | 画风名称 | 核心审美关键词 | 适用题材 / 情绪 | 画风家族与直达手册 |\n|---|---|---|---|---|\n| **01** | **现代艺术水粉插画风** | 纯净撞色 · 个性造型 · 非对称留白 · 干笔排线 | 都市轻喜剧、独立绘本短片、情绪随笔、生活趣味 | [组一：2D 手绘与先锋动画](references/01-style-catalog-2d-illustration.md#01现代艺术水粉插画风) |\n| **02** | **手工织物布偶定格动画风** | 针毡纤维 · 织物反差 · 微缩实景 · 标志性轮廓 | 温暖童话、治愈奇想、手工质感品牌短片 | [组二：实物手工定格动画](references/02-style-catalog-stopmotion-craft.md#02手工织物布偶定格动画风) |\n| **03** | **手工雕塑黏土定格动画风** | 几何五官 · 哑光手捏痕迹 · 冷暖撞色 · 荒诞表演 | 荒诞喜剧、脑洞短剧、角色戏剧反差 | [组二：实物手工定格动画](references/02-style-catalog-stopmotion-craft.md#03手工雕塑黏土定格动画风) |\n| **04** | **超现实自然主义电影摄影风** | 真实摄影 · 巨物尺度反差 · 35mm 自然日光 · 轻微胶片 | 诗意奇观、公路旅行、治愈孤独、自然电影预告 | [组三：电影、幻想与三维](references/03-style-catalog-cinema-fantasy-3d.md#04超现实自然主义电影摄影风) |\n| **05** | **有机生物发光奇幻电影风** | 透明羽翼 · 组织内生物光 · 湿润生态 · 冷青暖金 | 奇幻生态探险、神秘神兽邂逅、电影级微距奇观 | [组三：电影、幻想与三维](references/03-style-catalog-cinema-fantasy-3d.md#05有机生物发光奇幻电影风) |\n| **06** | **先锋图形艺术动画风** | 极端比例 · 几何剪影 · 强烈撞色 · 干笔刷痕 | 暗黑童话、史诗隐喻、强戏剧冲突、独立动画节风格 | [组一：2D 手绘与先锋动画](references/01-style-catalog-2d-illustration.md#06先锋图形艺术动画风) |\n| **07** | **梦幻繁花艺术插画风** | 柔润瓷肌 · 精细笔触 · 繁花满版 · 晴空浪漫 | 浪漫童话、人物肖像短片、唯美梦境、美妆/香氛美学 | [组一：2D 手绘与先锋动画](references/01-style-catalog-2d-illustration.md#07梦幻繁花艺术插画风) |\n| **08** | **暗夜荧光森林手绘幻想风** | 深蓝夜色 · 极光透光 · 幻想生态 · 剪影框景 | 氛围空镜、世界观建构、空灵神秘夜林叙事 | [组一：2D 手绘与先锋动画](references/01-style-catalog-2d-illustration.md#08暗夜荧光森林手绘幻想风) |\n| **09** | **复古欧洲雕塑感手绘动画风** | 冷感正脸 · 雕塑五官 · 菱格纹样 · 哑光蛋彩水粉 | 复古人物肖像、克制文艺寓言、4:3 经典画幅 | [组三：电影、幻想与三维](references/03-style-catalog-cinema-fantasy-3d.md#09复古欧洲雕塑感手绘动画风) |\n| **10** | **东方清透三维艺术动画风** | 清透三维 · 正面全身群像 · 几何交领廓形 · 低饱和月白 | 国风幻想群像、仙侠/志怪角色设定、清雅东方世界观 | [组三：电影、幻想与三维](references/03-style-catalog-cinema-fantasy-3d.md#10东方清透三维艺术动画风) |\n| **11** | **手工剪纸拼贴动画风** | 彩纸纤维与撕边 · 几何纸偶 · 分层接触阴影 | 诗意童话、节日/儿童叙事、手工层次视差动画 | [组二：实物手工定格动画](references/02-style-catalog-stopmotion-craft.md#11手工剪纸拼贴动画风) |\n| **12** | **欧洲民间雕塑绘画风** | 几何圆弧体块 · 织物纹样 · 冷蓝湿地 × 暖橙灯笼 | 民间寓言、群像行进叙事、冬日暮色诗意长镜 | [组三：电影、幻想与三维](references/03-style-catalog-cinema-fantasy-3d.md#12欧洲民间雕塑绘画风) |\n| **13** | **复古手绘赛璐璐动画风** | 深棕手绘勾线 · 有限暖色平涂 · 舞台式日常幽默 | 日常轻喜剧、打工人/萌宠互动、经典手绘动画质感 | [组一：2D 手绘与先锋动画](references/01-style-catalog-2d-illustration.md#13复古手绘赛璐璐动画风) |\n\n---\n\n## 二、四步标准创作工作流（从选题到关键帧与视频）\n\n帮用户把任意故事、脚本或创意落地为高辨识度 AI 关键帧与图生视频提示词时，严格执行以下 4 步：\n\n### 第 1 步：先锁画风，不混搭失焦\n- 根据故事主题、情感温度和角色数量，从上方 13 种画风中选定 **1 种主风格**（若用户未指定，提供 2–3 个最契合的候选并说明理由），并读取对应图鉴中的**可复用风格提示词（Style DNA）**。\n- **绝不删减风格基因末尾的 `禁止……` 反油腻约束**——正是这些精准负向词挡住了 AI 默认的塑料 3D、光滑矢量、日漫大眼、泛黄复古滤镜与廉价光效。\n\n### 第 2 步：按「五维审美法」设计新故事内容\n读取 [五维审美拆解与新故事迁移方法论](references/04-five-dimension-prompt-engineering.md)，在**保持 Style DNA 原封不动**的前提下，逐项替换故事层：\n1. **造型（Form）**：角色年龄/比例/标志性发型/服装大廓形与饰品（确保契合该风格的比例语言，如水粉的纤细四肢+大廓形、黏土的长三角鼻与细颈、东方的修长交领）。\n2. **色彩（Color）**：严格沿用该风格的有限色板与主次撞色关系（1 个主色调 + 1–2 个高纯度焦点色），避免乱塞杂色破坏画风统一。\n3. **材质（Material）**：在画面内显式制造**材质反差**（如平滑瓷肌 vs 细密花瓣毛发、哑光绒毡 vs 粗糙木纹、湿润深青苔藓 vs 透明发光羽翼）。\n4. **构图（Composition）**：选用与该风格绑定的标志性构图语言（对角线留白、巨物局部出框、包围式剪影、满版花卉交叠、正面平视群像、木桥横向行进引导线）。\n5. **光影（Lighting）**：匹配该风格的光线物理（弱化立体阴影的平面感 vs 柔和自然侧光+真实接触阴影 vs 极光/生物光局部透射）。\n\n### 第 3 步：组装「可直出关键帧提示词」\n采用经过验证的三段式结构输出完整生图提示词：\n1. **风格基因段**（直接复用所选画风的 `可复用风格提示词`，含全部 `禁止` 项）\n2. **场景故事段**（标题 + 角色造型与动态 + 核心道具/动物互动 + 环境与配色 + 镜头构图与材质焦点）\n3. **成片规格护栏**（默认 `单张16:9横屏原创动画关键帧，无文字、无水印、无拼图。`；复古欧洲雕塑感肖像风格 09 默认 `4:3`，竖屏需求按用户要求调整）\n\n### 第 4 步：输出「图生视频（I2V）动态与防漂移提示词」\n- **先对关键帧，再做视频**：提醒用户先抽到造型、材质、比例都满意的关键帧，再进入图生视频。\n- **动态极克制、锚定核心动作**：优先安排局部微动（发丝/衣摆/花瓣轻摆、动物呼吸与眨眼、蒸汽/水流/极光缓动、定格顿帧节奏、分层视差），避免大幅剧烈运镜导致结构崩坏。\n- **必带材质与画风防漂移锁**：结尾必须明确锁定画风底线（如`保持二维手绘质感`、`保持纤维稳定`、`避免变脸和3D化`、`禁止纸张材质变成3D`、`保持五官、服饰和人数一致`）。\n\n---\n\n## 三、按需查阅的参考资料与样片索引\n\n- **组一图鉴（风格 01 / 06 / 07 / 08 / 13，含 5 张高清样片与 15 组完整提示词）**：[01-style-catalog-2d-illustration.md](references/01-style-catalog-2d-illustration.md)\n- **组二图鉴（风格 02 / 03 / 11，含 3 张高清样片与 9 组完整提示词）**：[02-style-catalog-stopmotion-craft.md](references/02-style-catalog-stopmotion-craft.md)\n- **组三图鉴（风格 04 / 05 / 09 / 10 / 12，含 5 张高清样片与 15 组完整提示词）**：[03-style-catalog-cinema-fantasy-3d.md](references/03-style-catalog-cinema-fantasy-3d.md)\n- **五维审美拆解、新故事迁移模板与 I2V 防漂移手册**：[04-five-dimension-prompt-engineering.md](references/04-five-dimension-prompt-engineering.md)\n- **样片来源与归档说明**：[MEDIA_NOTICE.md](assets/MEDIA_NOTICE.md)\n",
+      "markdown": "# AI 视频审美武器库（第一弹 + 第二弹合并完全版）：32 种画风 × 116 组提示词 × Frame Atlas\n\n> 源头出处：[第一弹（13 种画风）](https://x.com/HaileyAILabs/status/2131305004455846239) · [第二弹（19 种画风 + 在线图鉴）](https://x.com/HaileyAILabs/status/2132289200863199469) · 在线交互图鉴：[FRAME ATLAS · 画风志](https://lhlgithub.github.io/frame-atlas/)（[GitHub 仓库](https://github.com/lhlGitHub/frame-atlas)）\n\n| 第一弹 Vol.01 封面（13 种） | 第二弹 Vol.02 封面（19 种） |\n|---|---|\n| ![Vol.01 封面](assets/images/cover.jpg) | ![Vol.02 封面](assets/images/part2_cover.jpg) |\n\n> **核心理念**：AI 视频的下一个竞争壁垒是**审美**。不要对 AI 喊“高级一点”，而要把画面拆成 **造型 · 色彩 · 材质 · 构图 · 光影** 五个可调参数；坚持 **先锁风格基因 + 6 色 HEX 色板 → 再按五维填新故事 → 对齐关键帧后再转图生视频（配防漂移锁与负面限制词）**。\n\n---\n\n## 一、32 种顶级画风全景索引（Vol. 01 `101–113` + Vol. 02 `201–219`）\n\n### Vol. 01（13 种经典画风 · 39 组提示词）\n\n| 编号 | 画风名称 | 核心关键词 / 媒介分类 | 适用题材 | 直达手册 |\n|---|---|---|---|---|\n| **101** | 现代艺术水粉插画风 | 纯净撞色 · 个性造型 · 非对称留白 (`绘画插画`) | 都市轻喜剧、独立绘本 | [Vol.01 组一：2D 手绘与先锋](references/01-style-catalog-2d-illustration.md#01现代艺术水粉插画风) |\n| **102** | 手工织物布偶定格动画风 | 针毡纤维 · 织物反差 · 微缩实景 (`手工定格`) | 温暖童话、手工品牌短片 | [Vol.01 组二：实物手工定格](references/02-style-catalog-stopmotion-craft.md#02手工织物布偶定格动画风) |\n| **103** | 手工雕塑黏土定格动画风 | 几何五官 · 哑光手捏 · 冷暖撞色 (`手工定格`) | 荒诞喜剧、脑洞短剧 | [Vol.01 组二：实物手工定格](references/02-style-catalog-stopmotion-craft.md#03手工雕塑黏土定格动画风) |\n| **104** | 超现实自然主义电影摄影风 | 真实摄影 · 巨物尺度 · 35mm 自然日光 (`奇幻影像`) | 诗意奇观、公路旅行 | [Vol.01 组三：电影幻想三维](references/03-style-catalog-cinema-fantasy-3d.md#04超现实自然主义电影摄影风) |\n| **105** | 有机生物发光奇幻电影风 | 透明羽翼 · 内部生物光 · 湿润生态 (`奇幻影像`) | 奇幻生态探险、神兽邂逅 | [Vol.01 组三：电影幻想三维](references/03-style-catalog-cinema-fantasy-3d.md#05有机生物发光奇幻电影风) |\n| **106** | 先锋图形艺术动画风 | 极端比例 · 几何剪影 · 强烈撞色 (`二维动画`) | 暗黑童话、动画节风格 | [Vol.01 组一：2D 手绘与先锋](references/01-style-catalog-2d-illustration.md#06先锋图形艺术动画风) |\n| **107** | 梦幻繁花艺术插画风 | 柔润瓷肌 · 精细笔触 · 繁花满版 (`绘画插画`) | 唯美梦境、美妆/香氛美学 | [Vol.01 组一：2D 手绘与先锋](references/01-style-catalog-2d-illustration.md#07梦幻繁花艺术插画风) |\n| **108** | 暗夜荧光森林手绘幻想风 | 深蓝夜色 · 极光透光 · 剪影框景 (`奇幻影像`) | 氛围空镜、夜林世界观 | [Vol.01 组一：2D 手绘与先锋](references/01-style-catalog-2d-illustration.md#08暗夜荧光森林手绘幻想风) |\n| **109** | 复古欧洲雕塑感手绘动画风 | 冷感正脸 · 菱格纹样 · 哑光蛋彩 (`二维动画`) | 4:3 复古肖像、文艺寓言 | [Vol.01 组三：电影幻想三维](references/03-style-catalog-cinema-fantasy-3d.md#09复古欧洲雕塑感手绘动画风) |\n| **110** | 东方清透三维艺术动画风 | 清透三维 · 正面群像 · 月白交领 (`风格化 3D`) | 国风仙侠、志怪群像设定 | [Vol.01 组三：电影幻想三维](references/03-style-catalog-cinema-fantasy-3d.md#10东方清透三维艺术动画风) |\n| **111** | 手工剪纸拼贴动画风 | 彩纸撕边 · 几何纸偶 · 分层阴影 (`手工定格`) | 诗意童话、视差剪纸动画 | [Vol.01 组二：实物手工定格](references/02-style-catalog-stopmotion-craft.md#11手工剪纸拼贴动画风) |\n| **112** | 欧洲民间雕塑绘画风 | 几何圆弧 · 冷蓝湿地 × 暖橙灯笼 (`绘画插画`) | 民间寓言、冬日群像 | [Vol.01 组三：电影幻想三维](references/03-style-catalog-cinema-fantasy-3d.md#12欧洲民间雕塑绘画风) |\n| **113** | 复古手绘赛璐璐动画风 | 深棕勾线 · 暖色平涂 · 舞台幽默 (`二维动画`) | 日常轻喜剧、打工人日常 | [Vol.01 组一：2D 手绘与先锋](references/01-style-catalog-2d-illustration.md#13复古手绘赛璐璐动画风) |\n\n### Vol. 02（19 种新增画风 · 77 组提示词 + 6 色 HEX + 负面词）\n\n| 编号 | 画风名称 | 核心媒介分类 | 适用题材 | 直达手册 |\n|---|---|---|---|---|\n| **201–210** | 孔版撞色动画 / 欧式手绘电影(双图变体) / 东方几何史诗 / 都市浪漫 3D / 哥特瓷偶动画 / 超现实艺术拼贴 / 金箔岩彩装饰画 / 情绪潮玩 3D / 凯尔特神话动画 / 复古几何水粉 | 二维 · 3D · 混合媒介 · 绘画插画 | 创意广告、治愈叙事、暗黑童话、原创潮玩 IP、神话史诗 | [Vol.02 上册（201–210）](references/05-vol2-styles-201-210.md) |\n| **211–219** | 微缩雕塑偶电影 / 东方雅致手绘 / 波斯细密画动画 / 东方复古赛璐璐 / 东方青蓝工笔幻想 / 逆光绘本奇幻 / 高彩植物童话水粉 / 欧美复古赛璐璐 / 高精材质童话 3D(含女巫猫变体) | 手工定格 · 绘画插画 · 二维 · 3D | 微缩定格、古风诗词、异域史诗、1950s 时尚、商业奇幻大电影 | [Vol.02 下册（211–219）](references/06-vol2-styles-211-219.md) |\n\n---\n\n## 二、四步标准工作流 + Frame Atlas 五层提示词结构\n\n1. **定画风（从 32 套中选择 1 套，严禁混搭）**：通过 [scripts/frame_atlas_cli.py](scripts/frame_atlas_cli.py) 按媒介或关键词（`二维动画`/`风格化 3D`/`手工定格`/`水粉`/`金箔`）筛选，锁定对应的 **通用风格基因 + 6 色 HEX 色板**。\n2. **填故事（五维审美迁移）**：参照 [五维审美拆解与迁移手册](references/04-five-dimension-prompt-engineering.md)，在不改动第 1 段 Style DNA 的前提下，替换角色比例、服装廓形、动作互动与构图。\n3. **带全防呆护栏生成关键帧**：Vol.02 每套风格均额外配备独立 **高保真画面复现词** 与 **负面限制词（Negative Prompt）**，必须整段保留。\n4. **先过关键帧，再转图生视频（I2V）**：遵循每套画风指定的**视频动态提示词**，严格控制微动幅度并在末尾加注材质防 3D 化锁。\n\n---\n\n## 三、CLI 工具与多媒体资产总览\n\n- **本地 32 画风检索与提示词组装 CLI**：[scripts/frame_atlas_cli.py](scripts/frame_atlas_cli.py)（基于完整离线数据 [references/atlas.json](references/atlas.json)）\n  - `list`：按辑数（`--vol 1|2`）或 6 大媒介分类（`--category`）浏览全部 32 种画风\n  - `search`：按材质、色系、关键词全文检索 32 画风\n  - `show`：导出任意 ID（`--id 101..219`）的 6 色 HEX 色板、style、scenes、video 与 negative 全套提示词（支持 `--json`）\n  - `compose`：指定画风 `--id`、新故事 `--story` 与画幅 `--aspect 16:9|9:16|4:3`，直接拼装可复制生图+I2V 提示词\n- **图文视频全量存档**：\n  - 视觉样本（共 **37 张** JPG：Vol.01/02 双封面 + Frame Atlas Tour 封面 + 全部 32 种画风代表图 + `202b` 欧式手绘双图变体 + `219b` 女巫猫高精 3D 变体）：`assets/images/`\n  - 在线图鉴交互演示视频（17s 录屏）：[frame_atlas_tour_17s.mp4](assets/videos/frame_atlas_tour_17s.mp4)\n  - 媒体来源与归档明细：[MEDIA_NOTICE.md](assets/MEDIA_NOTICE.md)\n",
       "frontmatter": {
         "name": "ai-video-aesthetic-styles",
-        "description": "High-distinction visual style library and 3-layer prompt architect for AI image keyframes and image-to-video (I2V) creation, featuring 13 festival-grade aesthetic styles, 13 original keyframe references, and 39 tested prompts (Style DNA + Full Keyframe + I2V Motion Lock) from Hailey (@HaileyAILabs). Trigger when the user wants to pick a unique AI video art style, escape generic plastic 3D/AI-slop visuals, decompose visual aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transfer an art style onto a new story or character, or write keyframe and I2V anti-drift prompts (水粉插画/羊毛毡布偶/黏土定格/剪纸拼贴/超现实电影/生物发光/先锋图形/梦幻繁花/暗夜荧光森林/复古欧洲雕塑/东方清透三维/欧洲民间绘画/复古赛璐璐)."
+        "description": "High-distinction visual style library and 3-layer prompt architect for AI image keyframes and image-to-video (I2V) creation, merging Hailey (@HaileyAILabs) Vol.01 (13 styles, 39 prompts) and Vol.02 (19 styles, 77 prompts) plus the online Frame Atlas (https://lhlgithub.github.io/frame-atlas/) into a unified 32-style, 116-prompt, 33-reference aesthetic system with HEX palettes, reproduction prompts, I2V motion locks, and explicit negative prompts. Trigger when choosing a distinct AI video art style, escaping plastic AI-slop, mapping aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transferring style DNA to new stories, or generating anti-drift I2V prompts."
       },
-      "searchable": "ai-video-aesthetic-styles ai 视频审美武器库：13 种顶级画风与 39 组三段式提示词系统 high-distinction visual style library and 3-layer prompt architect for ai image keyframes and image-to-video (i2v) creation, featuring 13 festival-grade aesthetic styles, 13 original keyframe references, and 39 tested prompts (style dna + full keyframe + i2v motion lock) from hailey (@haileyailabs). trigger when the user wants to pick a unique ai video art style, escape generic plastic 3d/ai-slop visuals, decompose visual aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transfer an art style onto a new story or character, or write keyframe and i2v anti-drift prompts (水粉插画/羊毛毡布偶/黏土定格/剪纸拼贴/超现实电影/生物发光/先锋图形/梦幻繁花/暗夜荧光森林/复古欧洲雕塑/东方清透三维/欧洲民间绘画/复古赛璐璐). 风格库 运镜词汇 色彩配方  references/01-style-catalog-2d-illustration.md references/02-style-catalog-stopmotion-craft.md references/03-style-catalog-cinema-fantasy-3d.md references/04-five-dimension-prompt-engineering.md "
+      "searchable": "ai-video-aesthetic-styles ai 视频审美武器库（第一弹 + 第二弹合并完全版）：32 种画风 × 116 组提示词 × frame atlas high-distinction visual style library and 3-layer prompt architect for ai image keyframes and image-to-video (i2v) creation, merging hailey (@haileyailabs) vol.01 (13 styles, 39 prompts) and vol.02 (19 styles, 77 prompts) plus the online frame atlas (https://lhlgithub.github.io/frame-atlas/) into a unified 32-style, 116-prompt, 33-reference aesthetic system with hex palettes, reproduction prompts, i2v motion locks, and explicit negative prompts. trigger when choosing a distinct ai video art style, escaping plastic ai-slop, mapping aesthetics across form/color/material/composition/lighting (造型/色彩/材质/构图/光影), transferring style dna to new stories, or generating anti-drift i2v prompts. 32种画风 116组提示词 hex色板 frame atlas  references/01-style-catalog-2d-illustration.md references/02-style-catalog-stopmotion-craft.md references/03-style-catalog-cinema-fantasy-3d.md references/04-five-dimension-prompt-engineering.md references/05-vol2-styles-201-210.md references/06-vol2-styles-211-219.md references/atlas.json scripts/frame_atlas_cli.py"
     },
     {
       "index": 5,
