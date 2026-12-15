@@ -1,6 +1,6 @@
 # AI Skills Workbench · 统一技能仓库与可视化寻址工作台
 
-集中收录并统一编目本系列沉淀的 **39 个核心 Skill**（含 **25 个套件内嵌子技能**、**212 份参考文档**、**43 个可执行脚本**、**520 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
+集中收录并统一编目本系列沉淀的 **40 个核心 Skill**（含 **25 个套件内嵌子技能**、**215 份参考文档**、**44 个可执行脚本**、**534 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
 
 ## 一键启动可视化工作台
 
@@ -33,7 +33,7 @@ ai-skills-workbench/
 - **AI 视频与短剧**（`18` 个）：漫剧工业化管线、Seedance 制片、卡点配乐、分镜脚本与数字人直播
 - **视觉风格与角色生成**（`7` 个）：3D 角色卡、90 年代文艺胶片提示词、国风建筑、微信贴图与 NotebookLM 视觉引擎
 - **爆款写作与内容增长**（`7` 个）：公众号日更体系、X 长文爆款、创作者叙事框架、跨平台选题蒸馏与带货钩子
-- **工程效率与界面设计**（`6` 个）：Vibecode 重构审计、工程纪律套装、交互式课件、AI UI 审美与抖音兴趣卡开发
+- **工程效率与界面设计**（`7` 个）：Vibecode 重构审计、工程纪律套装、交互式课件、AI UI 审美与抖音兴趣卡开发
 - **认知方法与家庭教育**（`1` 个）：神经科学与自驱力育儿第一性原理、ABC 行为模型与顾问型沟通框架
 
 ## 全量 Skill 快速寻址目录（30 个）
@@ -73,12 +73,13 @@ ai-skills-workbench/
 | `SK-31` | [`skills/sliced-digital-human-live/SKILL.md`](skills/sliced-digital-human-live/SKILL.md) | 视频制片 | 切片式 AI 数字人直播架构与落地指南 | 3 / 0 / 6 | [`sliced-digital-human-live.zip` (488.9 KB)](dist/sliced-digital-human-live.zip) |
 | `SK-32` | [`skills/story-studio-video-commerce/SKILL.md`](skills/story-studio-video-commerce/SKILL.md) | 视频制片 | Story Studio 视频号故事短视频全自动带货工作流 | 3 / 0 / 19 | [`story-studio-video-commerce.zip` (2.08 MB)](dist/story-studio-video-commerce.zip) |
 | `SK-33` | [`skills/taiwanese-youth-cinema-prompts/SKILL.md`](skills/taiwanese-youth-cinema-prompts/SKILL.md) | 视觉角色 | 台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0） | 2 / 1 / 21 | [`taiwanese-youth-cinema-prompts.zip` (3.15 MB)](dist/taiwanese-youth-cinema-prompts.zip) |
-| `SK-34` | [`skills/urban-female-character-card/SKILL.md`](skills/urban-female-character-card/SKILL.md) | 视觉角色 | 都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0） | 6 / 0 / 14 | [`urban-female-character-card.zip` (3.43 MB)](dist/urban-female-character-card.zip) |
-| `SK-35` | [`skills/vibecode-v2-master-audit/SKILL.md`](skills/vibecode-v2-master-audit/SKILL.md) | 工程与 UI | Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow） | 2 / 1 / 0 | [`vibecode-v2-master-audit.zip` (19.5 KB)](dist/vibecode-v2-master-audit.zip) |
-| `SK-36` | [`skills/viral-topic-distill/SKILL.md`](skills/viral-topic-distill/SKILL.md) | 内容增长 | 爆款选题蒸馏（Viral Topic Distill） | 3 / 3 / 11 | [`viral-topic-distill.zip` (2.46 MB)](dist/viral-topic-distill.zip) |
-| `SK-37` | [`skills/wechat-sticker-autopilot/SKILL.md`](skills/wechat-sticker-autopilot/SKILL.md) | 视觉角色 | 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） | 3 / 0 / 9 | [`wechat-sticker-autopilot.zip` (574.7 KB)](dist/wechat-sticker-autopilot.zip) |
-| `SK-38` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
-| `SK-39` | [`skills/zero-cost-google-digital-human/SKILL.md`](skills/zero-cost-google-digital-human/SKILL.md) | 视频制片 | GPT-6.3 / Antigravity + Google Pro 零成本做数字人 | 2 / 1 / 7 | [`zero-cost-google-digital-human.zip` (448.2 KB)](dist/zero-cost-google-digital-human.zip) |
+| `SK-34` | [`skills/ui-layout-vocabulary-prompts/SKILL.md`](skills/ui-layout-vocabulary-prompts/SKILL.md) | 工程与 UI | AI 网页精准布局术语与提示词指南（12 组图解词库） | 3 / 1 / 14 | [`ui-layout-vocabulary-prompts.zip` (3.83 MB)](dist/ui-layout-vocabulary-prompts.zip) |
+| `SK-35` | [`skills/urban-female-character-card/SKILL.md`](skills/urban-female-character-card/SKILL.md) | 视觉角色 | 都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0） | 6 / 0 / 14 | [`urban-female-character-card.zip` (3.43 MB)](dist/urban-female-character-card.zip) |
+| `SK-36` | [`skills/vibecode-v2-master-audit/SKILL.md`](skills/vibecode-v2-master-audit/SKILL.md) | 工程与 UI | Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow） | 2 / 1 / 0 | [`vibecode-v2-master-audit.zip` (19.5 KB)](dist/vibecode-v2-master-audit.zip) |
+| `SK-37` | [`skills/viral-topic-distill/SKILL.md`](skills/viral-topic-distill/SKILL.md) | 内容增长 | 爆款选题蒸馏（Viral Topic Distill） | 3 / 3 / 11 | [`viral-topic-distill.zip` (2.46 MB)](dist/viral-topic-distill.zip) |
+| `SK-38` | [`skills/wechat-sticker-autopilot/SKILL.md`](skills/wechat-sticker-autopilot/SKILL.md) | 视觉角色 | 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） | 3 / 0 / 9 | [`wechat-sticker-autopilot.zip` (574.7 KB)](dist/wechat-sticker-autopilot.zip) |
+| `SK-39` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
+| `SK-40` | [`skills/zero-cost-google-digital-human/SKILL.md`](skills/zero-cost-google-digital-human/SKILL.md) | 视频制片 | GPT-6.3 / Antigravity + Google Pro 零成本做数字人 | 2 / 1 / 7 | [`zero-cost-google-digital-human.zip` (448.2 KB)](dist/zero-cost-google-digital-human.zip) |
 
 ## 安装单个 Skill 到本地 Agent
 

@@ -1,0 +1,194 @@
+[
+  {
+    "num": 1,
+    "batch": "components",
+    "en": "Card Grid",
+    "zh": "卡片网格",
+    "analogy": "一张张一样大的卡片排成格子，像超市货架，一格一件商品，一眼扫完。",
+    "use_cases": [
+      "商品列表",
+      "作品集",
+      "案例陈列"
+    ],
+    "image": "assets/images/01_card_grid.jpg",
+    "css_pattern": "display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px;",
+    "prompt_phrase": "用 Card Grid 卡片网格（桌面 3 列/移动端 1 列、等高卡片、统一封面比例与间距）展示",
+    "source_tweet": "https://x.com/awe0_io/status/2132132439334265085"
+  },
+  {
+    "num": 2,
+    "batch": "components",
+    "en": "Sticky Header",
+    "zh": "吸顶导航",
+    "analogy": "往下滑，顶部导航一直贴在最上面，像公交车上的线路牌，随时知道自己在哪。",
+    "use_cases": [
+      "长页面",
+      "商品详情页",
+      "文档站"
+    ],
+    "image": "assets/images/02_sticky_header.jpg",
+    "css_pattern": "position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px);",
+    "prompt_phrase": "顶部采用 Sticky Header 吸顶导航（固定高度、半透明毛玻璃背景与锚点高亮）",
+    "source_tweet": "https://x.com/awe0_io/status/2132132439334265085"
+  },
+  {
+    "num": 3,
+    "batch": "components",
+    "en": "Carousel",
+    "zh": "轮播",
+    "analogy": "同一个位置，几张图轮流换着放，像商场门口的滚动广告屏。",
+    "use_cases": [
+      "首页海报",
+      "活动推荐",
+      "用户案例区"
+    ],
+    "image": "assets/images/03_carousel.jpg",
+    "css_pattern": "overflow: hidden; scroll-snap-type: x mandatory; + prev/next controls + dot indicators",
+    "prompt_phrase": "用 Carousel 轮播展示（带左右切换箭头、底部圆点指示器与滑动阻尼）",
+    "source_tweet": "https://x.com/awe0_io/status/2132132439334265085"
+  },
+  {
+    "num": 4,
+    "batch": "components",
+    "en": "Tabs",
+    "zh": "标签页",
+    "analogy": "几块内容叠在一起，点上面的标签切换，像文件夹的分隔页，一次只看一页。",
+    "use_cases": [
+      "设置页",
+      "商品详情",
+      "多视图切换"
+    ],
+    "image": "assets/images/04_tabs.jpg",
+    "css_pattern": "role=\"tablist\" + active underline/pill indicator + single visible role=\"tabpanel\"",
+    "prompt_phrase": "用 Tabs 标签页切换不同内容分组（激活态明确高亮，切换零页面跳转）",
+    "source_tweet": "https://x.com/awe0_io/status/2132132439334265085"
+  },
+  {
+    "num": 5,
+    "batch": "components",
+    "en": "Timeline",
+    "zh": "时间线",
+    "analogy": "一条竖线往下走，事情按时间挂在线上，像地铁线路图，一站接一站。",
+    "use_cases": [
+      "更新日志",
+      "公司历程",
+      "订单物流节点"
+    ],
+    "image": "assets/images/05_timeline.jpg",
+    "css_pattern": "vertical rail border-left/center pseudo-element + circular milestone nodes",
+    "prompt_phrase": "用 Timeline 垂直时间线呈现发展历程（中轴线与节点徽章交错或左线右卡对齐）",
+    "source_tweet": "https://x.com/awe0_io/status/2132132439334265085"
+  },
+  {
+    "num": 6,
+    "batch": "components",
+    "en": "Pricing Table",
+    "zh": "价格表",
+    "analogy": "几个套餐并排成几列，写清价格和功能，中间那列最显眼，像菜单上的「推荐套餐」。",
+    "use_cases": [
+      "会员订阅",
+      "软件定价页",
+      "SaaS 方案对比"
+    ],
+    "image": "assets/images/06_pricing_table.jpg",
+    "css_pattern": "3-column comparison grid + middle Recommended tier elevated border & accent CTA",
+    "prompt_phrase": "套餐区采用 3 列 Pricing Table 价格表（中间列置顶推荐徽章并视觉突出，功能点逐行对比）",
+    "source_tweet": "https://x.com/awe0_io/status/2132132439334265085"
+  },
+  {
+    "num": 7,
+    "batch": "page_layouts",
+    "en": "Z-Pattern",
+    "zh": "Z 型布局",
+    "analogy": "眼睛像写字母 Z 一样走：左上看 logo，右上看按钮，斜着往下，最后落在右下的按钮上。",
+    "use_cases": [
+      "落地页",
+      "活动页",
+      "简洁品牌首屏"
+    ],
+    "image": "assets/images/07_z_pattern.jpg",
+    "css_pattern": "Top bar (Logo L -> CTA R) -> diagonal visual/copy sweep -> bottom-right primary CTA",
+    "prompt_phrase": "落地页采用 Z-Pattern Z 型布局（左上品牌标识 → 右上入口按钮 → 中部配图与核心卖点 → 右下主行动号召按钮）",
+    "source_tweet": "https://x.com/awe0_io/status/2132497707084194155"
+  },
+  {
+    "num": 8,
+    "batch": "page_layouts",
+    "en": "F-Pattern",
+    "zh": "F 型布局",
+    "analogy": "像看报纸，先横着扫上面两行，再顺着左边一路往下看，重点都放在左边和上面。",
+    "use_cases": [
+      "新闻",
+      "博客",
+      "搜索结果"
+    ],
+    "image": "assets/images/08_f_pattern.jpg",
+    "css_pattern": "Top headline banner + secondary filter row + left-anchored scannable feed list",
+    "prompt_phrase": "列表区采用 F-Pattern F 型布局（顶部双行通栏摘要 + 左侧强视觉锚点与垂直内容流）",
+    "source_tweet": "https://x.com/awe0_io/status/2132497707084194155"
+  },
+  {
+    "num": 9,
+    "batch": "page_layouts",
+    "en": "Holy Grail Layout",
+    "zh": "圣杯布局",
+    "analogy": "上面页头，下面页脚，中间夹三栏：左边导航、中间正文、右边侧栏，像一个三明治。",
+    "use_cases": [
+      "门户网站",
+      "论坛",
+      "三栏文档/后台应用"
+    ],
+    "image": "assets/images/09_holy_grail_layout.jpg",
+    "css_pattern": "grid-template-rows: auto 1fr auto; grid-template-columns: 240px 1fr 280px;",
+    "prompt_phrase": "整站结构采用 Holy Grail Layout 圣杯布局（页头 + 页脚 + 中间三栏：左固定导航、中弹性正文、右辅助侧栏）",
+    "source_tweet": "https://x.com/awe0_io/status/2132497707084194155"
+  },
+  {
+    "num": 10,
+    "batch": "page_layouts",
+    "en": "Single Column",
+    "zh": "单栏布局",
+    "analogy": "所有内容排成一条，从上往下一路看到底，不分左右，像在读一张长长的纸条。",
+    "use_cases": [
+      "文章详情",
+      "手机页面",
+      "极简阅读长文"
+    ],
+    "image": "assets/images/10_single_column.jpg",
+    "css_pattern": "max-width: 720px; margin: 0 auto; padding-inline: 24px;",
+    "prompt_phrase": "阅读区采用 Single Column 单栏居中布局（最大阅读宽度 680–760px，充足留白，自上而下线性阅读）",
+    "source_tweet": "https://x.com/awe0_io/status/2132497707084194155"
+  },
+  {
+    "num": 11,
+    "batch": "page_layouts",
+    "en": "Accordion",
+    "zh": "手风琴折叠",
+    "analogy": "一排标题叠在一起，点开一个，下面的内容展开，其他的收起来，像拉手风琴。",
+    "use_cases": [
+      "常见问题",
+      "设置项",
+      "多层级筛选面板"
+    ],
+    "image": "assets/images/11_accordion.jpg",
+    "css_pattern": "stacked <details>/<summary> or aria-expanded items with single-active collapse",
+    "prompt_phrase": "常见问题/设置区域采用 Accordion 手风琴折叠（标题行整齐堆叠，支持单击展开当前并互斥收起其余项）",
+    "source_tweet": "https://x.com/awe0_io/status/2132497707084194155"
+  },
+  {
+    "num": 12,
+    "batch": "page_layouts",
+    "en": "Dashboard",
+    "zh": "仪表盘",
+    "analogy": "一屏放满数字卡片和图表，关键数据一眼看完，像汽车仪表盘。",
+    "use_cases": [
+      "数据后台",
+      "运营看板",
+      "监控总览"
+    ],
+    "image": "assets/images/12_dashboard.jpg",
+    "css_pattern": "top KPI stat row (3-4 metric cards) + 2-column chart panels inside 100vh viewport",
+    "prompt_phrase": "概览首屏采用 Dashboard 仪表盘布局（顶部 4 格核心 KPI 数字卡 + 下方双栏趋势折线图与柱状图，一屏呈现重点指标）",
+    "source_tweet": "https://x.com/awe0_io/status/2132497707084194155"
+  }
+]

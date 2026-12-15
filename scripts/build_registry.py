@@ -98,6 +98,7 @@ SKILL_CATEGORY_MAP = {
     "gpt63-astra-community-builds": "engineering-ui",
     "openmaic-courseware": "engineering-ui",
     "pstack-craft-suite": "engineering-ui",
+    "ui-layout-vocabulary-prompts": "engineering-ui",
     "vibecode-v2-master-audit": "engineering-ui",
     "parenting-first-principles": "cognition-parenting",
 }
@@ -140,6 +141,7 @@ SKILL_TAGS_MAP = {
     "gpt63-astra-community-builds": ["GPT-6.3 Astra", "21个社区案例", "3D/CAD/PCB", "具身与科研"],
     "openmaic-courseware": ["OpenMAIC", "互动课件", "2K录制"],
     "pstack-craft-suite": ["工程纪律", "架构与UI"],
+    "ui-layout-vocabulary-prompts": ["UI布局词库", "网页设计", "前端提示词", "线框图谱"],
     "vibecode-v2-master-audit": ["Vibecode审计", "10倍简化", "防烂尾"],
     "parenting-first-principles": ["育儿第一性", "自驱力", "ABC矫正"],
 }

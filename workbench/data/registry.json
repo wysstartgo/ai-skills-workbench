@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T07:59:14Z",
+  "generated_at": "2026-12-15T09:15:40Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 39,
+    "total_skills": 40,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 212,
-    "total_scripts": 43,
-    "total_images": 520,
-    "total_zip_bytes": 116122393,
-    "total_zip_human": "110.74 MB"
+    "total_refs": 215,
+    "total_scripts": 44,
+    "total_images": 534,
+    "total_zip_bytes": 120139197,
+    "total_zip_human": "114.57 MB"
   },
   "categories": [
     {
@@ -9129,6 +9129,239 @@
     {
       "index": 34,
       "code": "SK-34",
+      "id": "ui-layout-vocabulary-prompts",
+      "name": "ui-layout-vocabulary-prompts",
+      "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
+      "description": "用精准前端设计术语消灭 AI 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 UI 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 Prompt 词组）。涵盖第 2 期 6 个高频组件（Card Grid 卡片网格、Sticky Header 吸顶导航、Carousel 轮播、Tabs 标签页、Timeline 时间线、Pricing Table 价格表）和第 3 期 6 个宏观与结构布局（Z-Pattern Z型布局、F-Pattern F型布局、Holy Grail Layout 圣杯布局、Single Column 单栏布局、Accordion 手风琴折叠、Dashboard 仪表盘）。当用户嫌弃“AI排出来的页面总乱/重点不突出/组件长歪”，或在写前端 UI Prompt 前需要精准指定界面骨架与组件名称时触发。",
+      "category": "engineering-ui",
+      "tags": [
+        "UI布局词库",
+        "网页设计",
+        "前端提示词",
+        "线框图谱"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/ui-layout-vocabulary-prompts",
+        "skill_md": "skills/ui-layout-vocabulary-prompts/SKILL.md",
+        "zip": "dist/ui-layout-vocabulary-prompts.zip"
+      },
+      "stats": {
+        "total_files": 21,
+        "refs": 3,
+        "scripts": 1,
+        "images": 14,
+        "zip_bytes": 4016804,
+        "zip_human": "3.83 MB"
+      },
+      "cover_image": "assets/images/00_overview_batch2_components_6.jpg",
+      "images": [
+        "assets/images/00_overview_batch2_components_6.jpg",
+        "assets/images/00_overview_batch3_layouts_6.jpg",
+        "assets/images/01_card_grid.jpg",
+        "assets/images/02_sticky_header.jpg",
+        "assets/images/03_carousel.jpg",
+        "assets/images/04_tabs.jpg",
+        "assets/images/05_timeline.jpg",
+        "assets/images/06_pricing_table.jpg",
+        "assets/images/07_z_pattern.jpg",
+        "assets/images/08_f_pattern.jpg",
+        "assets/images/09_holy_grail_layout.jpg",
+        "assets/images/10_single_column.jpg",
+        "assets/images/11_accordion.jpg",
+        "assets/images/12_dashboard.jpg"
+      ],
+      "refs": [
+        "references/catalog.json",
+        "references/components-and-modules.md",
+        "references/page-layouts-and-containers.md"
+      ],
+      "scripts": [
+        "scripts/ui_layout_vocab.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/SKILL.md",
+          "kind": "doc",
+          "size": 5878,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_overview_batch2_components_6.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/00_overview_batch2_components_6.jpg",
+          "kind": "image",
+          "size": 79902,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_overview_batch3_layouts_6.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/00_overview_batch3_layouts_6.jpg",
+          "kind": "image",
+          "size": 83801,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_card_grid.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/01_card_grid.jpg",
+          "kind": "image",
+          "size": 67858,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_sticky_header.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/02_sticky_header.jpg",
+          "kind": "image",
+          "size": 71317,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_carousel.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/03_carousel.jpg",
+          "kind": "image",
+          "size": 54988,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_tabs.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/04_tabs.jpg",
+          "kind": "image",
+          "size": 60544,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_timeline.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/05_timeline.jpg",
+          "kind": "image",
+          "size": 57945,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_pricing_table.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/06_pricing_table.jpg",
+          "kind": "image",
+          "size": 70522,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_z_pattern.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/07_z_pattern.jpg",
+          "kind": "image",
+          "size": 68167,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_f_pattern.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/08_f_pattern.jpg",
+          "kind": "image",
+          "size": 65492,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_holy_grail_layout.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/09_holy_grail_layout.jpg",
+          "kind": "image",
+          "size": 72089,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/10_single_column.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/10_single_column.jpg",
+          "kind": "image",
+          "size": 60862,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/11_accordion.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/11_accordion.jpg",
+          "kind": "image",
+          "size": 66573,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/12_dashboard.jpg",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/images/12_dashboard.jpg",
+          "kind": "image",
+          "size": 64143,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/01_batch2_components_demo_720p.mp4",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/videos/01_batch2_components_demo_720p.mp4",
+          "kind": "doc",
+          "size": 1635478,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/02_batch3_layouts_demo_720p.mp4",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/assets/videos/02_batch3_layouts_demo_720p.mp4",
+          "kind": "doc",
+          "size": 1638629,
+          "previewable": false
+        },
+        {
+          "rel_path": "references/catalog.json",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/references/catalog.json",
+          "kind": "doc",
+          "size": 8115,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/components-and-modules.md",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/references/components-and-modules.md",
+          "kind": "doc",
+          "size": 3784,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/page-layouts-and-containers.md",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/references/page-layouts-and-containers.md",
+          "kind": "doc",
+          "size": 4061,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/ui_layout_vocab.py",
+          "repo_path": "skills/ui-layout-vocabulary-prompts/scripts/ui_layout_vocab.py",
+          "kind": "script",
+          "size": 5099,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "核心原则：说名字，别说感觉"
+        },
+        {
+          "level": 2,
+          "text": "12 组标准 UI 术语速查矩阵"
+        },
+        {
+          "level": 3,
+          "text": "第一组｜6 个页面局部与功能组件（第二期）"
+        },
+        {
+          "level": 3,
+          "text": "第二组｜6 个整页架构与视觉流布局（第三期）"
+        },
+        {
+          "level": 2,
+          "text": "配套组装 CLI 与多媒体资料"
+        }
+      ],
+      "markdown": "# AI 网页精准布局术语与提示词指南（12 组图解词库）\n\n> 源头出处：[阿零 (@awe0_io) 第二期（6 组件）](https://x.com/awe0_io/status/2132132439334265085) · [阿零 (@awe0_io) 第三期（6 布局）](https://x.com/awe0_io/status/2132497707084194155)\n\n| 高频组件 6 组（第二期） | 页面骨架布局 6 组（第三期） |\n|---|---|\n| ![高频组件 6 组总览](assets/images/00_overview_batch2_components_6.jpg) | ![页面结构 6 组总览](assets/images/00_overview_batch3_layouts_6.jpg) |\n\n## 核心原则：说名字，别说感觉\n\n> **“整齐”“突出”“好看一点”都不是布局；标准英文/中文术语才是 AI 唯一不会猜错的指令。**\n\n当你跟 AI 说“做个价格页 / 加个轮播 / 重点突出一点”时，同一需求对应多种实现结构，模型只能盲猜。用以下结构化口令直接指定**宏观页面骨架 + 局部功能组件**：\n\n```plaintext\n# 组合式零歧义 Prompt 示例：\n- 官网组合：「落地页用 Z-Pattern，顶部用 Sticky Header，案例区用 Carousel，套餐区用 Pricing Table。」\n- 资讯/社区：「整体用 Holy Grail Layout 圣杯布局，信息列表区遵循 F-Pattern，文章详情用 Single Column，常见问题用 Accordion。」\n- 数据产品：「登录后主视口用 Dashboard（顶部 4 卡 + 双图表），配置页用 Tabs 切换，版本说明用 Timeline。」\n```\n\n---\n\n## 12 组标准 UI 术语速查矩阵\n\n### 第一组｜6 个页面局部与功能组件（第二期）\n\n| 编号 | 精准术语 | 生活化比喻（秒懂结构） | 最常用场景 | 详图与 CSS 规范 |\n|---|---|---|---|---|\n| **01** | `Card Grid` 卡片网格 | 超市货架，一格一物尺寸统一 | 商品列表、作品集 | [组件手册](references/components-and-modules.md#01-card-grid) |\n| **02** | `Sticky Header` 吸顶导航 | 公交车线路牌，向下滚动始终贴顶 | 长页面、商品详情页 | [组件手册](references/components-and-modules.md#02-sticky-header) |\n| **03** | `Carousel` 轮播 | 商场门口滚动屏，同位多图切换 | 首页海报、活动推荐 | [组件手册](references/components-and-modules.md#03-carousel) |\n| **04** | `Tabs` 标签页 | 文件夹分隔页，点选即切不跳转 | 设置页、商品详情 | [组件手册](references/components-and-modules.md#04-tabs) |\n| **05** | `Timeline` 时间线 | 地铁线路图，按时间顺序挂节点 | 更新日志、公司历程 | [组件手册](references/components-and-modules.md#05-timeline) |\n| **06** | `Pricing Table` 价格表 | 菜单“推荐套餐”，并排多列突出中间 | 会员订阅、SaaS 定价页 | [组件手册](references/components-and-modules.md#06-pricing-table) |\n\n### 第二组｜6 个整页架构与视觉流布局（第三期）\n\n| 编号 | 精准术语 | 视觉动线 / 结构比喻 | 最常用场景 | 详图与 CSS 规范 |\n|---|---|---|---|---|\n| **07** | `Z-Pattern` Z 型布局 | 左上 Logo → 右上按钮 → 斜扫 → 右下 CTA | 落地页、活动页 | [页面布局手册](references/page-layouts-and-containers.md#07-z-pattern) |\n| **08** | `F-Pattern` F 型布局 | 看报纸般先扫顶部两行再顺左侧下行 | 新闻、博客、搜索结果 | [页面布局手册](references/page-layouts-and-containers.md#08-f-pattern) |\n| **09** | `Holy Grail Layout` 圣杯布局 | 页头页脚上下夹三栏（左导/中正/右侧） | 门户网站、论坛 | [页面布局手册](references/page-layouts-and-containers.md#09-holy-grail-layout) |\n| **10** | `Single Column` 单栏布局 | 长纸条居中从上看到底，不分左右 | 文章详情、手机页面 | [页面布局手册](references/page-layouts-and-containers.md#10-single-column) |\n| **11** | `Accordion` 手风琴折叠 | 标题叠放，点开其一其余自动收起 | 常见问题、设置项 | [页面布局手册](references/page-layouts-and-containers.md#11-accordion) |\n| **12** | `Dashboard` 仪表盘 | 汽车仪表盘，一屏放满关键指标与图表 | 数据后台、运营看板 | [页面布局手册](references/page-layouts-and-containers.md#12-dashboard) |\n\n---\n\n## 配套组装 CLI 与多媒体资料\n\n- **零依赖 Prompt 组装与查询 CLI**：[scripts/ui_layout_vocab.py](scripts/ui_layout_vocab.py)\n  - `list` / `search` / `show`：查看任意术语的原理、使用场景、CSS 布局骨架与标准描述短句\n  - `compose-prompt`：按目标页面场景（`landing` / `pricing` / `portal` / `article` / `dashboard`）或自定义术语编号组合（如 `--terms 2,7,1,6,11`），自动生成附带精确 CSS 骨架的零歧义 AI 编程 Prompt\n- **图文视频全量存档**：\n  - 线框图图鉴（**14 张高清图**：2 张六格总览 + 12 张单术语线框注解卡）：`assets/images/`\n  - 原帖动画演示视频（2 条 720p HD MP4，各 28.1 秒，共约 3.2 MB）：\n    - [第二期 6 组件动画演示](assets/videos/01_batch2_components_demo_720p.mp4)\n    - [第三期 6 布局动画演示](assets/videos/02_batch3_layouts_demo_720p.mp4)\n",
+      "frontmatter": {
+        "name": "ui-layout-vocabulary-prompts",
+        "description": "用精准前端设计术语消灭 AI 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 UI 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 Prompt 词组）。涵盖第 2 期 6 个高频组件（Card Grid 卡片网格、Sticky Header 吸顶导航、Carousel 轮播、Tabs 标签页、Timeline 时间线、Pricing Table 价格表）和第 3 期 6 个宏观与结构布局（Z-Pattern Z型布局、F-Pattern F型布局、Holy Grail Layout 圣杯布局、Single Column 单栏布局、Accordion 手风琴折叠、Dashboard 仪表盘）。当用户嫌弃“AI排出来的页面总乱/重点不突出/组件长歪”，或在写前端 UI Prompt 前需要精准指定界面骨架与组件名称时触发。"
+      },
+      "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
+    },
+    {
+      "index": 35,
+      "code": "SK-35",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -9390,8 +9623,8 @@
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -9490,8 +9723,8 @@
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -9770,8 +10003,8 @@
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -9935,8 +10168,8 @@
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -10096,8 +10329,8 @@
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 39,
-      "code": "SK-39",
+      "index": 40,
+      "code": "SK-40",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
