@@ -1,0 +1,1552 @@
+[
+  {
+    "index": 1,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "FFmpeg 命令（FFmpeg Pro）",
+    "url": "https://matheusceltic.com/muse/skills/ffmpeg-com-ia/",
+    "stars": "",
+    "description": "不用背 FFmpeg 参数：Muse 帮你写转换、压缩、裁剪和加字幕的命令。"
+  },
+  {
+    "index": 2,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "专业视频（Vídeo profissional）",
+    "url": "https://matheusceltic.com/muse/skills/comprimir-video-com-ia/",
+    "stars": "",
+    "description": "让视频更轻、更符合各平台要求：Muse 帮你压缩，并设对格式、编码和画幅比例。"
+  },
+  {
+    "index": 3,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "屏幕录制（Gravador de tela）",
+    "url": "https://matheusceltic.com/muse/skills/como-gravar-a-tela/",
+    "stars": "",
+    "description": "用 Muse 规划录屏：准备、旁白脚本、录制和剪辑，适合课程、教程或演示。"
+  },
+  {
+    "index": 4,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "视频剪辑（Editor de vídeo）",
+    "url": "https://matheusceltic.com/muse/skills/como-editar-video-com-ia/",
+    "stars": "",
+    "description": "该剪什么、按什么顺序剪：Muse 按钩子、节奏、声音和色彩，带你剪 YouTube、Reels 或 TikTok 视频。"
+  },
+  {
+    "index": 5,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "内容引擎（Motor de conteúdo）",
+    "url": "https://matheusceltic.com/muse/skills/ideias-de-conteudo-com-ia/",
+    "stars": "",
+    "description": "把文章、视频或笔记变成适合各平台的多条内容点子，同时保留你的语气。"
+  },
+  {
+    "index": 6,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "社交媒体管理（Gestor de redes sociais）",
+    "url": "https://matheusceltic.com/muse/skills/calendario-de-postagens-com-ia/",
+    "stars": "",
+    "description": "制定发帖日历：目标、内容支柱和报告，Muse 帮品牌规划社交账号。"
+  },
+  {
+    "index": 7,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI 视频提示词（Prompt para vídeo com IA）",
+    "url": "https://matheusceltic.com/muse/skills/prompt-para-video-com-ia/",
+    "stars": "",
+    "description": "学写 AI 视频提示词：把运动、镜头和画幅定义清楚。Muse 按你的主题和格式调整方法。"
+  },
+  {
+    "index": 8,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI 动画提示词（Prompt para animação com IA）",
+    "url": "https://matheusceltic.com/muse/skills/prompt-para-animacao-com-ia/",
+    "stars": "",
+    "description": "写 AI 动画提示词：人设、参考、短迭代。Muse 按方法写，让草稿不再千篇一律。"
+  },
+  {
+    "index": 9,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI 生图提示词（Prompt para gerar imagem com IA）",
+    "url": "https://matheusceltic.com/muse/skills/prompt-para-gerar-imagem/",
+    "stars": "",
+    "description": "分层写 AI 生图提示词，一次只调一个变量。Muse 按方法帮你做更一致的艺术和品牌视觉。"
+  },
+  {
+    "index": 10,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "缩略图制作（Fazedor de thumbnail）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-thumbnail-com-ia/",
+    "stars": "",
+    "description": "用 AI 做缩略图：聚焦、情绪、短文字。Muse 用这套方法制作并测试封面，争取点击但不做标题党。"
+  },
+  {
+    "index": 11,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "视频营销（Marketing em vídeo）",
+    "url": "https://matheusceltic.com/muse/skills/estrategia-youtube-com-ia/",
+    "stars": "",
+    "description": "为 YouTube、Reels 和广告定策略：钩子、脚本和视频复用。Muse 一步步带你走。"
+  },
+  {
+    "index": 12,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "视频字幕（Legendas para vídeo）",
+    "url": "https://matheusceltic.com/muse/skills/legenda-em-video-com-ia/",
+    "stars": "",
+    "description": "用 AI 加字幕：Muse 转写、打时间轴并生成 SRT，交给你检查。适用于 Reels、TikTok、YouTube。"
+  },
+  {
+    "index": 13,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "分镜（Storyboard）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-storyboard-com-ia/",
+    "stars": "",
+    "description": "用 AI 做分镜：Muse 把脚本拆成镜头，写明角度、运镜和节奏，并在拍摄前解释每个选择。"
+  },
+  {
+    "index": 14,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "动态设计（Motion design）",
+    "url": "https://matheusceltic.com/muse/skills/motion-design-com-ia/",
+    "stars": "",
+    "description": "用 AI 做动态设计：定好每个动画的时序、缓动和顺序。Muse 交出开发一看就懂的规格。"
+  },
+  {
+    "index": 15,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "专业音频（Áudio profissional）",
+    "url": "https://matheusceltic.com/muse/skills/melhorar-audio-com-ia/",
+    "stars": "",
+    "description": "用 AI 改音频：降噪、平衡人声、调好音量，用于 YouTube、播客和 Reels。Muse 解释每步调整。"
+  },
+  {
+    "index": 16,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "视频精剪（Cortes de vídeo）",
+    "url": "https://matheusceltic.com/muse/skills/cortes-de-video-com-ia/",
+    "stars": "",
+    "description": "用 AI 剪口播视频：Muse 指出口癖、停顿和重复段落，排好终剪顺序，让节奏更紧。"
+  },
+  {
+    "index": 17,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "社媒视觉设计（Designer de redes sociais）",
+    "url": "https://matheusceltic.com/muse/skills/carrossel-instagram-com-ia/",
+    "stars": "",
+    "description": "用 AI 做 Instagram 轮播：Muse 给钩子、页序、尺寸和文案；它做规划，出图归你。"
+  },
+  {
+    "index": 18,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "播客分发（Distribuição de podcast）",
+    "url": "https://matheusceltic.com/muse/skills/distribuir-podcast-com-ia/",
+    "stars": "",
+    "description": "让每期播客被更多人听到：Muse 帮处理 RSS、音频平台、可被搜到的简介和切片。"
+  },
+  {
+    "index": 19,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "openai",
+    "title": "sora",
+    "url": "https://github.com/openai/skills/tree/aac2078f9f293e5335f5efe33148f40d75b56389/skills/.curated/sora",
+    "stars": "",
+    "description": "一句话生成短视频、画面延展、素材混剪（OpenAI）"
+  },
+  {
+    "index": 20,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "openai",
+    "title": "transcribe",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/transcribe",
+    "stars": "",
+    "description": "音视频转带时间轴的逐字稿（OpenAI）"
+  },
+  {
+    "index": 21,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "openai",
+    "title": "speech",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/speech",
+    "stars": "",
+    "description": "口播拟人配音，文案转真人级旁白（OpenAI）"
+  },
+  {
+    "index": 22,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "github",
+    "title": "muse-video-prompt-skill",
+    "url": "https://github.com/masonmosen/muse-video-prompt-skill",
+    "stars": "840",
+    "description": "视频提示词技能：长视频不换脸、不崩坏。（★840）"
+  },
+  {
+    "index": 23,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "github",
+    "title": "muse-video-skill",
+    "url": "https://github.com/LuoJiangYong/muse-video-skill",
+    "stars": "482",
+    "description": "拍之前先理清：剧本、分镜、美术一次搞定。（★482）"
+  },
+  {
+    "index": 24,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "github",
+    "title": "Muse-animated-short-film",
+    "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film",
+    "stars": "336",
+    "description": "从一个念头做到完整动画短片。（★336）"
+  },
+  {
+    "index": 25,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "github",
+    "title": "motion-design-skill",
+    "url": "https://github.com/lottiefiles/motion-design-skill",
+    "stars": "4603",
+    "description": "迪士尼 12 项动画法则，讲缓动和节奏。（★4603）"
+  },
+  {
+    "index": 26,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "github",
+    "title": "Remotion Skills",
+    "url": "https://github.com/remotion-dev/skills",
+    "stars": "9482",
+    "description": "Remotion 官方技能库，专做视频。（★9482）"
+  },
+  {
+    "index": 27,
+    "category": "视频与内容",
+    "kind": "skill",
+    "source": "github",
+    "title": "anatomy-reveal",
+    "url": "https://github.com/annnguyentt/anatomy-reveal-skill",
+    "stars": "220",
+    "description": "产品 3D 爆炸拆解视频。（★220）"
+  },
+  {
+    "index": 28,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Concat",
+    "url": "https://github.com/jub0t/Concat",
+    "stars": "2.8万",
+    "description": "全自动剪辑，开源剪映平替；约 50 个剪辑工具，一句话出片，最高 4K。（★2.8万）"
+  },
+  {
+    "index": 29,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Lottie",
+    "url": "https://github.com/airbnb/lottie-web",
+    "stars": "3.3万",
+    "description": "轻量矢量动画，体积小还稳。（★3.3万）"
+  },
+  {
+    "index": 30,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Motion",
+    "url": "https://github.com/motiondivision/motion",
+    "stars": "3.7万",
+    "description": "弹簧物理那套，转场动效都顺滑。（★3.7万）"
+  },
+  {
+    "index": 31,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Blender",
+    "url": "https://github.com/blender/blender",
+    "stars": "2.4万",
+    "description": "3D 骨骼绑定、角色动画。（★2.4万）"
+  },
+  {
+    "index": 32,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "GSAP",
+    "url": "https://github.com/greensock/GSAP",
+    "stars": "3.2万",
+    "description": "排专业动画时间轴，复杂动效靠它。（★3.2万）"
+  },
+  {
+    "index": 33,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "hairline",
+    "url": "https://github.com/lucasmarkes/hairline",
+    "stars": "4989",
+    "description": "把 SVG 玩成可交互动态线。（★4989）"
+  },
+  {
+    "index": 34,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "react-postprocessing",
+    "url": "https://github.com/pmndrs/react-postprocessing",
+    "stars": "1971",
+    "description": "加光晕、景深，做后期质感。（★1971）"
+  },
+  {
+    "index": 35,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Three.js",
+    "url": "https://github.com/mrdoob/three.js",
+    "stars": "12.1万",
+    "description": "3D 场景和电影感运镜。（★12.1万）"
+  },
+  {
+    "index": 36,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "anatomy",
+    "url": "https://github.com/wheresryan22/anatomy",
+    "stars": "3.2万",
+    "description": "把机械结构做成 3D 剖面。（★3.2万）"
+  },
+  {
+    "index": 37,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "three.quarks",
+    "url": "https://github.com/Alchemist0823/three.quarks",
+    "stars": "1483",
+    "description": "粒子特效和视觉特效库。（★1483）"
+  },
+  {
+    "index": 38,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "react-three-rapier",
+    "url": "https://github.com/pmndrs/react-three-rapier",
+    "stars": "2312",
+    "description": "3D 物理引擎，碰撞掉落都能模拟。（★2312）"
+  },
+  {
+    "index": 39,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Tweakpane",
+    "url": "https://github.com/cocopon/tweakpane",
+    "stars": "4876",
+    "description": "跑起来随时调参数，调完即时看效果。（★4876）"
+  },
+  {
+    "index": 40,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Openverse",
+    "url": "https://github.com/WordPress/openverse",
+    "stars": "1194",
+    "description": "找免费音效和音乐。（★1194）"
+  },
+  {
+    "index": 41,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "FFmpeg",
+    "url": "https://github.com/FFmpeg/FFmpeg",
+    "stars": "7万",
+    "description": "转格式、拼接、导出，最后靠它收尾。（★7万）"
+  },
+  {
+    "index": 42,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Manim",
+    "url": "https://github.com/ManimCommunity/manim",
+    "stars": "4.4万",
+    "description": "公式几何动画，科普视频用它。（★4.4万）"
+  },
+  {
+    "index": 43,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "WhisperX",
+    "url": "https://github.com/m-bain/whisperX",
+    "stars": "2.7万",
+    "description": "自动打字幕轴，连日语都支持。（★2.7万）"
+  },
+  {
+    "index": 44,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "stars": "8万",
+    "description": "拿 React 写视频，程序化出片。（★8万）"
+  },
+  {
+    "index": 45,
+    "category": "视频与内容",
+    "kind": "plugin",
+    "source": "github",
+    "title": "librosa",
+    "url": "https://github.com/librosa/librosa",
+    "stars": "1万",
+    "description": "抓歌曲鼓点，做卡点动画。（★1万）"
+  },
+  {
+    "index": 46,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "文字校对（Corretor de texto）",
+    "url": "https://matheusceltic.com/muse/skills/corretor-de-texto-com-ia/",
+    "stars": "",
+    "description": "用 Muse 改拼写、一致性和标点，解释每处改动，并保留你的写法。"
+  },
+  {
+    "index": 47,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI 文本去味（Humanizador de texto de IA）",
+    "url": "https://matheusceltic.com/muse/skills/texto-de-ia-mais-humano/",
+    "stars": "",
+    "description": "去掉机器人味：Muse 检查并改写 AI 文本，删掉通用开场和填充句。"
+  },
+  {
+    "index": 48,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "品牌语气（Tom de voz da marca）",
+    "url": "https://matheusceltic.com/muse/skills/tom-de-voz-da-marca-com-ia/",
+    "stars": "",
+    "description": "从真实文本提炼品牌语气，用在帖子、邮件和消息里。Muse 帮你保持一致。"
+  },
+  {
+    "index": 49,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "写作助手（Assistente de escrita）",
+    "url": "https://matheusceltic.com/muse/skills/ia-para-escrever-textos/",
+    "stars": "",
+    "description": "更快写邮件、帖子、作业，还保持自己的声音。Muse 帮你提要求、起草和修改。"
+  },
+  {
+    "index": 50,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI 文案（Copywriter com IA）",
+    "url": "https://matheusceltic.com/muse/skills/copy-com-ia/",
+    "stars": "",
+    "description": "学写广告、邮件和落地页文案：Muse 调研客户、测试标题，套用 AIDA 和 PAS，直到行动号召清楚。"
+  },
+  {
+    "index": 51,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "文本人性化（Humanizador de texto）",
+    "url": "https://matheusceltic.com/muse/skills/humanizar-texto-com-ia/",
+    "stars": "",
+    "description": "用 AI 把草稿改得更像人写：去掉 AI 腔、变换节奏、找回你的声音。不承诺能骗过检测器。"
+  },
+  {
+    "index": 52,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI 写文章（Escrever artigo com IA）",
+    "url": "https://matheusceltic.com/muse/skills/escrever-artigo-com-ia/",
+    "stars": "",
+    "description": "学用 AI 写文章并保住自己的声音：Muse 组织结构、帖子、Newsletter，从具体事写起，删掉废话。"
+  },
+  {
+    "index": 53,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "AI SEO 文案（Texto para SEO com IA）",
+    "url": "https://matheusceltic.com/muse/skills/texto-para-seo-com-ia/",
+    "stars": "",
+    "description": "按 brief 写 SEO 文本，盯读者，调整标题、meta 描述和内链。Muse 从用户搜索什么出发。"
+  },
+  {
+    "index": 54,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "专业 Newsletter（Newsletter profissional）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-newsletter-com-ia/",
+    "stars": "",
+    "description": "学做 Newsletter：承诺、每期固定格式、增长名单和变现。Muse 负责邮件投递。"
+  },
+  {
+    "index": 55,
+    "category": "写作",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "微文案与界面文本（Microcopy e textos de interface）",
+    "url": "https://matheusceltic.com/muse/skills/microcopy-com-ia/",
+    "stars": "",
+    "description": "写人人看得懂的按钮、报错和空状态。Muse 给几种微文案，并解释各自的语气。"
+  },
+  {
+    "index": 56,
+    "category": "写作",
+    "kind": "skill",
+    "source": "openai",
+    "title": "pdf",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/pdf",
+    "stars": "",
+    "description": "商业报告级 PDF 排版与视觉质检（OpenAI）"
+  },
+  {
+    "index": 57,
+    "category": "写作",
+    "kind": "skill",
+    "source": "openai",
+    "title": "notion-research-documentation",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
+    "stars": "",
+    "description": "Notion 知识库交叉检索、汇总深度调研（OpenAI）"
+  },
+  {
+    "index": 58,
+    "category": "写作",
+    "kind": "skill",
+    "source": "openai",
+    "title": "doc",
+    "url": "https://github.com/openai/skills/tree/aac2078f9f293e5335f5efe33148f40d75b56389/skills/.curated/doc",
+    "stars": "",
+    "description": "Word 文档精修：标题、表格、分页（OpenAI）"
+  },
+  {
+    "index": 59,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "增长黑客（Growth hacker）",
+    "url": "https://matheusceltic.com/muse/skills/growth-hacking-com-ia/",
+    "stars": "",
+    "description": "测试快而省的增长点子，只重复有效的。Muse 按方法带你做增长黑客。"
+  },
+  {
+    "index": 60,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "销售教练（Treinador de vendas）",
+    "url": "https://matheusceltic.com/muse/skills/tecnicas-de-vendas-com-ia/",
+    "stars": "",
+    "description": "找出你在哪儿丢单，再练着改正。Muse 当你的销售技巧教练。"
+  },
+  {
+    "index": 61,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "联盟营销管理（Gestor de afiliados）",
+    "url": "https://matheusceltic.com/muse/skills/programa-de-afiliados-com-ia/",
+    "stars": "",
+    "description": "搭联盟计划：佣金、规则、招募、防作弊。Muse 带你走每步。"
+  },
+  {
+    "index": 62,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "内容策略（Estratégia de conteúdo）",
+    "url": "https://matheusceltic.com/muse/skills/estrategia-de-conteudo-com-ia/",
+    "stars": "",
+    "description": "定内容策略：受众、支柱、漏斗、编辑日历，再用 Muse 选对衡量指标。"
+  },
+  {
+    "index": 63,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "邮件营销（E-mail marketing）",
+    "url": "https://matheusceltic.com/muse/skills/email-marketing-com-ia/",
+    "stars": "",
+    "description": "用 AI 做邮件营销：建名单、写活动、做自动化，同时顾及收件箱和 LGPD。"
+  },
+  {
+    "index": 64,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "Instagram 与 Facebook 广告（Anúncios no Instagram e Facebook）",
+    "url": "https://matheusceltic.com/muse/skills/anunciar-no-instagram-com-ia/",
+    "stars": "",
+    "description": "学在 Instagram 和 Facebook 投广告：搭活动、测素材、看单客成本，别瞎点推广。"
+  },
+  {
+    "index": 65,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "转化优化（Otimizador de conversão）",
+    "url": "https://matheusceltic.com/muse/skills/aumentar-as-vendas-com-ia/",
+    "stars": "",
+    "description": "提升网站销量：Muse 列假设、做 A/B 测试，记下转化率学到的东西。"
+  },
+  {
+    "index": 66,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "落地页设计（Designer de landing page）",
+    "url": "https://matheusceltic.com/muse/skills/landing-page-com-ia/",
+    "stars": "",
+    "description": "用 AI 规划落地页：一个目标、清晰标题、社会证明、按钮顺序。Muse 写每段并给测试建议。"
+  },
+  {
+    "index": 67,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "达人合作（Parceria com influenciador）",
+    "url": "https://matheusceltic.com/muse/skills/parceria-com-influenciador/",
+    "stars": "",
+    "description": "谈达人合作：找对人、写会收到回复的消息、定带 [#publi](https://x.com/hashtag/publi) 的推广。Muse 帮忙写。"
+  },
+  {
+    "index": 68,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "社群管理（Gestor de comunidade）",
+    "url": "https://matheusceltic.com/muse/skills/como-criar-comunidade-com-ia/",
+    "stars": "",
+    "description": "在 Discord 或 WhatsApp 建社区：Muse 帮定宗旨、规则、日常仪式和 moderation，让群不冷。"
+  },
+  {
+    "index": 69,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "营销计划生成器（Gerador de plano de marketing）",
+    "url": "https://matheusceltic.com/muse/skills/plano-de-marketing-com-ia/",
+    "stars": "",
+    "description": "做团队能用的 AI 营销计划：Muse 从你的数字整理分析、目标、策略、预算和衡量。"
+  },
+  {
+    "index": 70,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "活动策划（Plano de campanha）",
+    "url": "https://matheusceltic.com/muse/skills/planejamento-de-campanha-com-ia/",
+    "stars": "",
+    "description": "用 Muse 从 brief 到计划：目标、受众、渠道、日历和指标。"
+  },
+  {
+    "index": 71,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "产品营销与定位（Marketing de produto e posicionamento）",
+    "url": "https://matheusceltic.com/muse/skills/posicionamento-de-marca-com-ia/",
+    "stars": "",
+    "description": "说清产品给谁、凭什么不同、怎么说。Muse 帮上新。"
+  },
+  {
+    "index": 72,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "定价策略（Estratégia de preços）",
+    "url": "https://matheusceltic.com/muse/skills/como-precificar-com-ia/",
+    "stars": "",
+    "description": "别拍脑袋定价：Muse 从客户价值出发，设计套餐并在调价前测试。"
+  },
+  {
+    "index": 73,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "直播与网络研讨会制作（Produtor de lives e webinários）",
+    "url": "https://matheusceltic.com/muse/skills/live-de-vendas-com-ia/",
+    "stars": "",
+    "description": "用 Muse 规划主题、宣传、直播脚本和跟进，让直播有章法地带货。"
+  },
+  {
+    "index": 74,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "评价管理（Gestor de avaliações）",
+    "url": "https://matheusceltic.com/muse/skills/responder-avaliacao-negativa/",
+    "stars": "",
+    "description": "冷静回复差评、争取更多评价、用客户反馈改进。Muse 帮做。"
+  },
+  {
+    "index": 75,
+    "category": "营销与销售",
+    "kind": "skill",
+    "source": "github",
+    "title": "社媒调研技能包",
+    "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+    "stars": "9566",
+    "description": "13 个技能成套：爆款拆解、评论区、竞品广告全扒。（★9566）"
+  },
+  {
+    "index": 76,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "本地 SEO 专家（Especialista em SEO local）",
+    "url": "https://matheusceltic.com/muse/skills/google-meu-negocio-com-ia/",
+    "stars": "",
+    "description": "让附近搜索的人找到你：Muse 帮打理 Google 商家和门店或诊所的本地 SEO。"
+  },
+  {
+    "index": 77,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "SEO 专家（Especialista em SEO）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-seo-com-ia/",
+    "stars": "",
+    "description": "用 Muse 做 SEO 计划：审计、关键词、页面、月度例行。不承诺奇迹。"
+  },
+  {
+    "index": 78,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "Google Analytics（Google Analytics）",
+    "url": "https://matheusceltic.com/muse/skills/google-analytics-com-ia/",
+    "stars": "",
+    "description": "用 Muse 帮规划事件、转化和 UTM，读懂 GA4 报告。"
+  },
+  {
+    "index": 79,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "网站 SEO（SEO para site）",
+    "url": "https://matheusceltic.com/muse/skills/seo-para-site-com-ia/",
+    "stars": "",
+    "description": "用 Muse 按优先级清单查标题、描述、站点地图、图片和结构化数据。"
+  },
+  {
+    "index": 80,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "SEO 审计（Auditoria de SEO）",
+    "url": "https://matheusceltic.com/muse/skills/auditoria-de-seo-com-ia/",
+    "stars": "",
+    "description": "看网站哪里要改：Muse 帮分析页面、找关键词和内容缺口，做行动计划。"
+  },
+  {
+    "index": 81,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "SEO 与 AI 可见度（SEO e visibilidade nas IAs）",
+    "url": "https://matheusceltic.com/muse/skills/como-aparecer-no-chatgpt/",
+    "stars": "",
+    "description": "让网站对 Google 和 AI 爬虫可读：Muse 审访问、内容和事实。不承诺结果。"
+  },
+  {
+    "index": 82,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "github",
+    "title": "last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "stars": "8.5万",
+    "description": "翻遍近 30 天 Reddit、X、YouTube 的讨论，出带出处的报告，免 Key。（★8.5万）"
+  },
+  {
+    "index": 83,
+    "category": "SEO 与 AI 搜索",
+    "kind": "skill",
+    "source": "github",
+    "title": "X 实时搜索",
+    "url": "https://github.com/kgmkm/muse-grok-x-search",
+    "stars": "701",
+    "description": "按关键词全网搜实时热点讨论串。（★701）"
+  },
+  {
+    "index": 84,
+    "category": "SEO 与 AI 搜索",
+    "kind": "plugin",
+    "source": "github",
+    "title": "Scrapling",
+    "url": "https://github.com/D4Vinci/Scrapling",
+    "stars": "11万",
+    "description": "抓数据神器，动态页也能抓，抓完输出 Markdown + 表格。（★11万）"
+  },
+  {
+    "index": 85,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "品牌识别（Identidade de marca）",
+    "url": "https://matheusceltic.com/muse/skills/identidade-visual-com-ia/",
+    "stars": "",
+    "description": "从品牌策略到语气和用法规范：Muse 带你做完整、一致的视觉识别。"
+  },
+  {
+    "index": 86,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "商业计划书撰写（Redator de plano de negócios）",
+    "url": "https://matheusceltic.com/muse/skills/plano-de-negocios-com-ia/",
+    "stars": "",
+    "description": "用 Muse 写执行摘要、市场和预测，给银行、投资人、招标或合伙人。"
+  },
+  {
+    "index": 87,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "创业顾问（Conselheiro de startups）",
+    "url": "https://matheusceltic.com/muse/skills/validar-ideia-de-negocio-com-ia/",
+    "stars": "",
+    "description": "花钱前先验想法：Muse 帮找风险、定 MVP，决定继续、转向还是停。"
+  },
+  {
+    "index": 88,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "市场调研（Pesquisa de mercado）",
+    "url": "https://matheusceltic.com/muse/skills/pesquisa-de-mercado-com-ia/",
+    "stars": "",
+    "description": "用 Muse 量市场规模、切分客户、对比竞品，用证据做决定。"
+  },
+  {
+    "index": 89,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "现金流与财务模型（Fluxo de caixa e modelo financeiro）",
+    "url": "https://matheusceltic.com/muse/skills/fluxo-de-caixa-com-ia/",
+    "stars": "",
+    "description": "看钱从哪来、到哪去、何时紧：Muse 用你的数字搭表和情景。"
+  },
+  {
+    "index": 90,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "Pitch Deck 制作（Criador de pitch deck）",
+    "url": "https://matheusceltic.com/muse/skills/pitch-deck-com-ia/",
+    "stars": "",
+    "description": "几页讲清生意故事：Muse 帮写每页文字和融资诉求。"
+  },
+  {
+    "index": 91,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "自由职业者指南（Guia do freelancer）",
+    "url": "https://matheusceltic.com/muse/skills/como-ser-freelancer-com-ia/",
+    "stars": "",
+    "description": "选领域、算报价、签合同、拿第一批客户。Muse 陪你走。"
+  },
+  {
+    "index": 92,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "品牌手册（Manual da marca）",
+    "url": "https://matheusceltic.com/muse/skills/manual-da-marca-com-ia/",
+    "stars": "",
+    "description": "让品牌处处一致：Muse 帮写定位、语气、颜色和用法规范。"
+  },
+  {
+    "index": 93,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "客户成功（Sucesso do cliente）",
+    "url": "https://matheusceltic.com/muse/skills/atendimento-ao-cliente-com-ia/",
+    "stars": "",
+    "description": "接好新客户、盯流失信号、减少取消。Muse 帮做计划。"
+  },
+  {
+    "index": 94,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "WhatsApp Business 与 AI（WhatsApp Business com IA）",
+    "url": "https://matheusceltic.com/muse/skills/whatsapp-business-com-ia/",
+    "stars": "",
+    "description": "用 Muse 规划 WhatsApp 客服流程、群发和合规消息。先看平台规则。"
+  },
+  {
+    "index": 95,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "小企业内容策略（Estratégia de conteúdo para pequena empresa）",
+    "url": "https://matheusceltic.com/muse/skills/marketing-pequenas-empresas-com-ia/",
+    "stars": "",
+    "description": "不知道发什么？Muse 读你店里卖什么，做未来 30 天的内容 brief。"
+  },
+  {
+    "index": 96,
+    "category": "商业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "商业提案制作（Montador de proposta comercial）",
+    "url": "https://matheusceltic.com/muse/skills/proposta-comercial-com-ia/",
+    "stars": "",
+    "description": "把客户聊天记录变成范围、价格、期限和条款。Muse 帮你省下算报价的时间。"
+  },
+  {
+    "index": 97,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "照片编辑（Editor de fotos）",
+    "url": "https://matheusceltic.com/muse/skills/como-editar-foto-com-ia/",
+    "stars": "",
+    "description": "Muse 按顺序带你修图：光、色、精修和导出，用于 Instagram、店铺或打印。"
+  },
+  {
+    "index": 98,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "幻灯片制作（Criador de slides）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-slides-com-ia/",
+    "stars": "",
+    "description": "别交一堵字：Muse 帮做一页一个观点、字少的幻灯片故事。"
+  },
+  {
+    "index": 99,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "网站设计（Designer de sites）",
+    "url": "https://matheusceltic.com/muse/skills/como-criar-um-site-com-ia/",
+    "stars": "",
+    "description": "先规划再设计：Muse 帮定目标、页面和手机、电脑版式。"
+  },
+  {
+    "index": 100,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "Logo 设计（Designer de logo）",
+    "url": "https://matheusceltic.com/muse/skills/como-criar-logo-com-ia/",
+    "stars": "",
+    "description": "调研、想点子、测试并拿到用法规范：Muse 带你做简单、独特、各种尺寸都能用的 logo。"
+  },
+  {
+    "index": 101,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "平面设计（Designer gráfico）",
+    "url": "https://matheusceltic.com/muse/skills/design-grafico-com-ia/",
+    "stars": "",
+    "description": "让帖子、海报、banner、演示更清楚：Muse 指导构图、层级和字体。拼版你来做。"
+  },
+  {
+    "index": 102,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "色彩理论（Teoria das cores）",
+    "url": "https://matheusceltic.com/muse/skills/paleta-de-cores-com-ia/",
+    "stars": "",
+    "description": "用 Muse 选品牌、网站、帖子颜色：调和、对比，给出并审校色板。"
+  },
+  {
+    "index": 103,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "字体专家（Especialista em tipografia）",
+    "url": "https://matheusceltic.com/muse/skills/combinacao-de-fontes-com-ia/",
+    "stars": "",
+    "description": "定好品牌、logo、网站和帖子字体：Muse 建议搭配、字号、字距，让阅读轻松。"
+  },
+  {
+    "index": 104,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "信息图设计（Designer de infográficos）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-infografico-com-ia/",
+    "stars": "",
+    "description": "找数据里的故事、选对图表，用 Muse 检查清晰度。"
+  },
+  {
+    "index": 105,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "UI/UX 设计（Designer de UI/UX）",
+    "url": "https://matheusceltic.com/muse/skills/ui-ux-com-ia/",
+    "stars": "",
+    "description": "有章法地定界面与流程：用 Muse 做 UI/UX 调研、画线框图、组可用性测试。"
+  },
+  {
+    "index": 106,
+    "category": "设计",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "设计评审伙伴（Parceiro de crítica de design）",
+    "url": "https://matheusceltic.com/muse/skills/feedback-de-design-com-ia/",
+    "stars": "",
+    "description": "能落地的设计反馈：Muse 按目标评审，分清问题还是口味，说先改哪。"
+  },
+  {
+    "index": 107,
+    "category": "设计",
+    "kind": "skill",
+    "source": "openai",
+    "title": "figma-implement-design",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design",
+    "stars": "",
+    "description": "设计稿秒变可运行代码，像素级还原（OpenAI）"
+  },
+  {
+    "index": 108,
+    "category": "设计",
+    "kind": "skill",
+    "source": "openai",
+    "title": "figma",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/figma",
+    "stars": "",
+    "description": "提取设计资产：色值、字号、间距、SVG 切图（OpenAI）"
+  },
+  {
+    "index": 109,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "番茄钟教练（Treinador de Pomodoro）",
+    "url": "https://matheusceltic.com/muse/skills/tecnica-pomodoro-com-ia/",
+    "stars": "",
+    "description": "Muse 教 Pomodoro：排专注时段、应对打扰，按工作调时长。"
+  },
+  {
+    "index": 110,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "会议优化（Otimizador de reuniões）",
+    "url": "https://matheusceltic.com/muse/skills/pauta-de-reuniao-com-ia/",
+    "stars": "",
+    "description": "更短更有用的会议：Muse 帮定议程、按规则主持、记下决定。"
+  },
+  {
+    "index": 111,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "每周回顾（Revisão semanal）",
+    "url": "https://matheusceltic.com/muse/skills/planejamento-semanal-com-ia/",
+    "stars": "",
+    "description": "清空脑袋、带方向进一周：Muse 带你做周计划，从日程到项目。"
+  },
+  {
+    "index": 112,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "思维导图（Mapa mental）",
+    "url": "https://matheusceltic.com/muse/skills/mapa-mental-com-ia/",
+    "stars": "",
+    "description": "把散乱想法整理成思维导图，一枝一个关键词，用于头脑风暴、学习或规划。"
+  },
+  {
+    "index": 113,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "第二大脑（Segundo cérebro）",
+    "url": "https://matheusceltic.com/muse/skills/segundo-cerebro-com-ia/",
+    "stars": "",
+    "description": "别丢想法：在 Muse 里搭 AI 第二大脑，随时捕获、整理、找回笔记。"
+  },
+  {
+    "index": 114,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "任务管理（Gerenciador de tarefas）",
+    "url": "https://matheusceltic.com/muse/skills/lista-de-tarefas-com-ia/",
+    "stars": "",
+    "description": "五步理清任务清单：捕获、澄清、组织、回顾。"
+  },
+  {
+    "index": 115,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "专注工作计划（Planejador de trabalho focado）",
+    "url": "https://matheusceltic.com/muse/skills/como-ter-foco-com-ia/",
+    "stars": "",
+    "description": "少分心多产出：Muse 排深度工作块，守住你的时间。"
+  },
+  {
+    "index": 116,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "Notion 进阶（Notion avançado）",
+    "url": "https://matheusceltic.com/muse/skills/notion-com-ia/",
+    "stars": "",
+    "description": "用 Muse 让 Notion 上 AI：设计数据库、关系和公式，管项目任务。"
+  },
+  {
+    "index": 117,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "Google Workspace 进阶（Google Workspace avançado）",
+    "url": "https://matheusceltic.com/muse/skills/google-docs-com-ia/",
+    "stars": "",
+    "description": "工作学习提速：Muse 的 Google Docs、Sheets 公式、模板、Gmail 过滤和 Drive 整理。"
+  },
+  {
+    "index": 118,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "邮件分拣（Triagem de e-mail）",
+    "url": "https://matheusceltic.com/muse/skills/organizar-email-com-ia/",
+    "stars": "",
+    "description": "清空收件箱：Muse 用 4D 法、过滤器、时间块和现成回复帮你处理邮件。"
+  },
+  {
+    "index": 119,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "有效笔记（Anotações que funcionam）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-anotacoes-com-ia/",
+    "stars": "",
+    "description": "会议、课堂、阅读时做真能用的笔记：Muse 帮写摘要、决定和待办。"
+  },
+  {
+    "index": 120,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "目标设定（Definir metas）",
+    "url": "https://matheusceltic.com/muse/skills/como-definir-metas-com-ia/",
+    "stars": "",
+    "description": "把计划落到纸上：Muse 用 SMART、OKR、本周行动和复盘节奏定目标。"
+  },
+  {
+    "index": 121,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "PARA 方法（Método PARA）",
+    "url": "https://matheusceltic.com/muse/skills/metodo-para-organizacao/",
+    "stars": "",
+    "description": "文件夹、笔记、任务各归其位：Muse 用 PARA 分项目、领域、资源、归档。"
+  },
+  {
+    "index": 122,
+    "category": "效率",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "时间记录（Controle de horas）",
+    "url": "https://matheusceltic.com/muse/skills/controle-de-horas-com-ia/",
+    "stars": "",
+    "description": "看时间花哪了：用 Muse 记时、找漏洞、按数据调日程。"
+  },
+  {
+    "index": 123,
+    "category": "效率",
+    "kind": "skill",
+    "source": "openai",
+    "title": "spreadsheet",
+    "url": "https://github.com/openai/skills/tree/aac2078f9f293e5335f5efe33148f40d75b56389/skills/.curated/spreadsheet",
+    "stars": "",
+    "description": "Excel 表格清洗、公式、透视（OpenAI）"
+  },
+  {
+    "index": 124,
+    "category": "效率",
+    "kind": "skill",
+    "source": "openai",
+    "title": "linear",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/linear",
+    "stars": "",
+    "description": "研发排期，把想法拆成规范 Issue（OpenAI）"
+  },
+  {
+    "index": 125,
+    "category": "效率",
+    "kind": "skill",
+    "source": "openai",
+    "title": "notion-meeting-intelligence",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
+    "stars": "",
+    "description": "会议纪要，提炼决策与待办（OpenAI）"
+  },
+  {
+    "index": 126,
+    "category": "效率",
+    "kind": "skill",
+    "source": "openai",
+    "title": "notion-spec-to-implementation",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+    "stars": "",
+    "description": "PRD 到开发蓝图、任务清单（OpenAI）"
+  },
+  {
+    "index": 127,
+    "category": "效率",
+    "kind": "skill",
+    "source": "github",
+    "title": "女娲",
+    "url": "https://github.com/alchaincyf/nuwa-skill",
+    "stars": "4.1万",
+    "description": "谁的思维方式都能蒸馏成技能。（★4.1万）"
+  },
+  {
+    "index": 128,
+    "category": "效率",
+    "kind": "skill",
+    "source": "github",
+    "title": "内置技能全集",
+    "url": "https://github.com/win4r/MuseAI-Skills",
+    "stars": "955",
+    "description": "Muse 自带 68 个技能原文全扒下来存好了。（★955）"
+  },
+  {
+    "index": 129,
+    "category": "效率",
+    "kind": "skill",
+    "source": "spec",
+    "title": "AGENTS.md 获取规则",
+    "url": "https://agents.md/",
+    "stars": "",
+    "description": "读 X 走 FxTwitter，抓取走 Firecrawl，网页转文本加 Jina Reader 前缀。"
+  },
+  {
+    "index": 130,
+    "category": "效率",
+    "kind": "plugin",
+    "source": "github",
+    "title": "gemini-api-cli",
+    "url": "https://github.com/google-gemini/gemini-api-cli",
+    "stars": "5196",
+    "description": "把 Gemini 接进同一条工作流。（★5196）"
+  },
+  {
+    "index": 131,
+    "category": "效率",
+    "kind": "plugin",
+    "source": "github",
+    "title": "MuseLink",
+    "url": "https://github.com/Aenvo/MuseLink",
+    "stars": "752",
+    "description": "授权过的本机文件，Muse 能直接打开读写。（★752）"
+  },
+  {
+    "index": 132,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "职业转型规划（Planejador de transição de carreira）",
+    "url": "https://matheusceltic.com/muse/skills/transicao-de-carreira-com-ia/",
+    "stars": "",
+    "description": "用 Muse 做转型：差距分析、跳板岗位和时间表，迈出第一步。"
+  },
+  {
+    "index": 133,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "简历撰写（Redator de currículo）",
+    "url": "https://matheusceltic.com/muse/skills/como-fazer-curriculo-com-ia/",
+    "stars": "",
+    "description": "写结果导向的简历：Muse 按岗位改，并考虑 Gupy 这类招聘系统。"
+  },
+  {
+    "index": 134,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "LinkedIn 优化（Otimizador de LinkedIn）",
+    "url": "https://matheusceltic.com/muse/skills/perfil-do-linkedin-com-ia/",
+    "stars": "",
+    "description": "让招聘者找到你：Muse 帮改 LinkedIn 的标题、About 和经历。"
+  },
+  {
+    "index": 135,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "面试训练（Treino de entrevista）",
+    "url": "https://matheusceltic.com/muse/skills/entrevista-de-emprego-com-ia/",
+    "stars": "",
+    "description": "面试前练：Muse 用 AI 逐题模拟，逐答调整。"
+  },
+  {
+    "index": 136,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "求职策略（Estrategista de busca de emprego）",
+    "url": "https://matheusceltic.com/muse/skills/como-conseguir-emprego-com-ia/",
+    "stars": "",
+    "description": "有章法地找岗位：Muse 给公司名单、联系消息和每周节奏。"
+  },
+  {
+    "index": 137,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "薪资谈判（Negociador de salário）",
+    "url": "https://matheusceltic.com/muse/skills/como-negociar-salario-com-ia/",
+    "stars": "",
+    "description": "谈薪前准备好：Muse 帮调研、算三个数字、写还价。"
+  },
+  {
+    "index": 138,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "个人品牌（Marca pessoal）",
+    "url": "https://matheusceltic.com/muse/skills/marca-pessoal-com-ia/",
+    "stars": "",
+    "description": "在行业里被记住：Muse 帮做定位、内容支柱和一个主平台。"
+  },
+  {
+    "index": 139,
+    "category": "职业",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "作品集制作（Montador de portfólio）",
+    "url": "https://matheusceltic.com/muse/skills/como-montar-portfolio-com-ia/",
+    "stars": "",
+    "description": "向岗位和客户展示作品：Muse 帮选项目、写案例。"
+  },
+  {
+    "index": 140,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "英语老师（Professor de inglês）",
+    "url": "https://matheusceltic.com/muse/skills/professor-de-ingles-com-ia/",
+    "stars": "",
+    "description": "用 Muse 免费学英语：测水平、做 30 天 × 30 分钟计划、改错，用外交官的方法。"
+  },
+  {
+    "index": 141,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "习惯教练（Treinador de hábitos）",
+    "url": "https://matheusceltic.com/muse/skills/como-criar-habitos-com-ia/",
+    "stars": "",
+    "description": "从小处开始，把习惯嵌入日常，每天快记：Muse 教怎么养成持久的习惯。"
+  },
+  {
+    "index": 142,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "月度预算复盘（Revisão mensal do orçamento）",
+    "url": "https://matheusceltic.com/muse/skills/organizar-as-financas-com-ia/",
+    "stars": "",
+    "description": "不评判，也不用复杂表格：Muse 带你做约 30 分钟的每月 AI 财务复盘。"
+  },
+  {
+    "index": 143,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "每周菜单（Cardápio semanal）",
+    "url": "https://matheusceltic.com/muse/skills/cardapio-semanal-com-ia/",
+    "stars": "",
+    "description": "少花菜钱：向 Muse 要每周菜单、购物清单、提前备料和剩菜利用。"
+  },
+  {
+    "index": 144,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "学习冲刺（Sprint de estudos）",
+    "url": "https://matheusceltic.com/muse/skills/como-estudar-sozinho-com-ia/",
+    "stars": "",
+    "description": "有期限有目标：Muse 帮用 2–4 周冲刺、每日时段和测验自学。"
+  },
+  {
+    "index": 145,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "研究助手（Assistente de pesquisa）",
+    "url": "https://matheusceltic.com/muse/skills/como-pesquisar-com-ia/",
+    "stars": "",
+    "description": "别信第一个答案：用 Muse 比较选项、要带日期的来源、标出疑问。"
+  },
+  {
+    "index": 146,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "matheusceltic",
+    "title": "一日游规划（Planejador de dia de viagem）",
+    "url": "https://matheusceltic.com/muse/skills/roteiro-de-viagem-com-ia/",
+    "stars": "",
+    "description": "不赶地玩一天：Muse 做 AI 行程，含停靠、交通、午餐、预算和雨天备选。"
+  },
+  {
+    "index": 147,
+    "category": "日常生活",
+    "kind": "skill",
+    "source": "github",
+    "title": "国内生活技能包",
+    "url": "https://github.com/jasonbitsmith/muse-skills",
+    "stars": "1467",
+    "description": "300 个中文技能：京东保价、12306 候补、支付宝账单分类全接管。（★1467）"
+  },
+  {
+    "index": 148,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "cloudflare-deploy",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy",
+    "stars": "",
+    "description": "Workers、Pages、KV/R2 一键上云（OpenAI）"
+  },
+  {
+    "index": 149,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "gh-fix-ci",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
+    "stars": "",
+    "description": "扒 CI 日志、定位死因、写修复补丁（OpenAI）"
+  },
+  {
+    "index": 150,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "build-web-apps",
+    "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
+    "stars": "",
+    "description": "全栈 Web 应用、在线工具站（OpenAI）"
+  },
+  {
+    "index": 151,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "sentry",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/sentry",
+    "stars": "",
+    "description": "线上崩溃：报错堆栈直接分析到文件行（OpenAI）"
+  },
+  {
+    "index": 152,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "vercel-deploy",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy",
+    "stars": "",
+    "description": "前端项目光速上线，公网链接（OpenAI）"
+  },
+  {
+    "index": 153,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "gh-address-comments",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments",
+    "stars": "",
+    "description": "按代码评审意见逐条改完并提交（OpenAI）"
+  },
+  {
+    "index": 154,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "render-deploy",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/render-deploy",
+    "stars": "",
+    "description": "全栈后台与数据库一键托管（OpenAI）"
+  },
+  {
+    "index": 155,
+    "category": "开发与部署",
+    "kind": "skill",
+    "source": "openai",
+    "title": "netlify-deploy",
+    "url": "https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy",
+    "stars": "",
+    "description": "个人主页与工具站发布（OpenAI）"
+  }
+]

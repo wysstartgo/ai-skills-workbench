@@ -102,6 +102,7 @@ SKILL_CATEGORY_MAP = {
     "vibecode-v2-master-audit": "engineering-ui",
     "parenting-first-principles": "cognition-parenting",
     "first-principles-problem-solving": "cognition-parenting",
+    "muse-skills-atlas": "engineering-ui",
 }
 
 SKILL_TAGS_MAP = {
@@ -146,6 +147,7 @@ SKILL_TAGS_MAP = {
     "vibecode-v2-master-audit": ["Vibecode审计", "10倍简化", "防烂尾"],
     "parenting-first-principles": ["育儿第一性", "自驱力", "ABC矫正"],
     "first-principles-problem-solving": ["第一性原理", "破除假设", "问题拆解", "从零重建"],
+    "muse-skills-atlas": ["Muse大全", "155项工具", "192G短剧", "自动分发"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
