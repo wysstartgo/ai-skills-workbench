@@ -1,6 +1,6 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T13:21:07Z",
+  "generated_at": "2026-12-17T13:29:15Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
     "total_skills": 41,
@@ -9,8 +9,8 @@ window.SKILLS_REGISTRY = {
     "total_refs": 219,
     "total_scripts": 45,
     "total_images": 550,
-    "total_zip_bytes": 120139197,
-    "total_zip_human": "114.57 MB"
+    "total_zip_bytes": 128585213,
+    "total_zip_human": "122.63 MB"
   },
   "categories": [
     {
@@ -2817,15 +2817,15 @@ window.SKILLS_REGISTRY = {
       "paths": {
         "dir": "skills/first-principles-problem-solving",
         "skill_md": "skills/first-principles-problem-solving/SKILL.md",
-        "zip": null
+        "zip": "dist/first-principles-problem-solving.zip"
       },
       "stats": {
         "total_files": 22,
         "refs": 4,
         "scripts": 1,
         "images": 16,
-        "zip_bytes": 0,
-        "zip_human": "—"
+        "zip_bytes": 8446016,
+        "zip_human": "8.05 MB"
       },
       "cover_image": "assets/images/en_01.jpg",
       "images": [
