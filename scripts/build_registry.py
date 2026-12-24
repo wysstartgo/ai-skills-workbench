@@ -103,6 +103,7 @@ SKILL_CATEGORY_MAP = {
     "parenting-first-principles": "cognition-parenting",
     "first-principles-problem-solving": "cognition-parenting",
     "muse-skills-atlas": "engineering-ui",
+    "interdisciplinary-mental-models-50": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -148,6 +149,7 @@ SKILL_TAGS_MAP = {
     "parenting-first-principles": ["育儿第一性", "自驱力", "ABC矫正"],
     "first-principles-problem-solving": ["第一性原理", "破除假设", "问题拆解", "从零重建"],
     "muse-skills-atlas": ["Muse大全", "155项工具", "192G短剧", "自动分发"],
+    "interdisciplinary-mental-models-50": ["思维模型50", "跨学科", "反脆弱", "贝叶斯"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}

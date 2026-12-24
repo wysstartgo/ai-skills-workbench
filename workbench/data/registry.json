@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T13:39:24Z",
+  "generated_at": "2026-12-24T01:33:49Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 42,
+    "total_skills": 43,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 223,
-    "total_scripts": 46,
-    "total_images": 551,
-    "total_zip_bytes": 128677948,
-    "total_zip_human": "122.72 MB"
+    "total_refs": 227,
+    "total_scripts": 47,
+    "total_images": 561,
+    "total_zip_bytes": 132432952,
+    "total_zip_human": "126.30 MB"
   },
   "categories": [
     {
@@ -5585,6 +5585,201 @@
     {
       "index": 21,
       "code": "SK-21",
+      "id": "interdisciplinary-mental-models-50",
+      "name": "interdisciplinary-mental-models-50",
+      "title": "大跨学科思维模型 · 50 条破局武器 (Interdisciplinary Mental Models)",
+      "description": "大跨学科思维模型 · 50 条破局武器（Interdisciplinary Mental Models: 50 Weapons）。 基于 @Stanleysobest 10 张高密度典藏信息图（SET 02，1680×3120）完整转录与算法化构建： 横跨物理学、棋手博弈论、逆向数学、复利金融、塔勒布反脆弱、奥卡姆极简主义、微观经济学、 贝叶斯概率论、无许可杠杆与系统动力学 10 大跨学科底层模型，凝练为 50 条可执行破局心法。 适用场景：商业定位与职业重大抉择、复杂系统排障、防止先甜后苦决策反噬、资产与时间杠铃配置、 打破信息滞后导致的盲从，以及用量化计算器进行 72 法则、贝叶斯胜率更新与机会成本审校。",
+      "category": "cognition-parenting",
+      "tags": [
+        "思维模型50",
+        "跨学科",
+        "反脆弱",
+        "贝叶斯"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/interdisciplinary-mental-models-50",
+        "skill_md": "skills/interdisciplinary-mental-models-50/SKILL.md",
+        "zip": "dist/interdisciplinary-mental-models-50.zip"
+      },
+      "stats": {
+        "total_files": 16,
+        "refs": 4,
+        "scripts": 1,
+        "images": 10,
+        "zip_bytes": 3755004,
+        "zip_human": "3.58 MB"
+      },
+      "cover_image": "assets/images/slide_01.jpg",
+      "images": [
+        "assets/images/slide_01.jpg",
+        "assets/images/slide_02.jpg",
+        "assets/images/slide_03.jpg",
+        "assets/images/slide_04.jpg",
+        "assets/images/slide_05.jpg",
+        "assets/images/slide_06.jpg",
+        "assets/images/slide_07.jpg",
+        "assets/images/slide_08.jpg",
+        "assets/images/slide_09.jpg",
+        "assets/images/slide_10.jpg"
+      ],
+      "refs": [
+        "references/50-lessons-complete-handbook.md",
+        "references/decision-workbench-templates.md",
+        "references/mental-models-50.json",
+        "references/source-tweet.md"
+      ],
+      "scripts": [
+        "scripts/mental_models_cli.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/interdisciplinary-mental-models-50/SKILL.md",
+          "kind": "doc",
+          "size": 7281,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_01.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_01.jpg",
+          "kind": "image",
+          "size": 401353,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_02.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_02.jpg",
+          "kind": "image",
+          "size": 417326,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_03.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_03.jpg",
+          "kind": "image",
+          "size": 416067,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_04.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_04.jpg",
+          "kind": "image",
+          "size": 420475,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_05.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_05.jpg",
+          "kind": "image",
+          "size": 414155,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_06.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_06.jpg",
+          "kind": "image",
+          "size": 428058,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_07.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_07.jpg",
+          "kind": "image",
+          "size": 420758,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_08.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_08.jpg",
+          "kind": "image",
+          "size": 445937,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_09.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_09.jpg",
+          "kind": "image",
+          "size": 421796,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/slide_10.jpg",
+          "repo_path": "skills/interdisciplinary-mental-models-50/assets/images/slide_10.jpg",
+          "kind": "image",
+          "size": 438262,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/50-lessons-complete-handbook.md",
+          "repo_path": "skills/interdisciplinary-mental-models-50/references/50-lessons-complete-handbook.md",
+          "kind": "doc",
+          "size": 23545,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/decision-workbench-templates.md",
+          "repo_path": "skills/interdisciplinary-mental-models-50/references/decision-workbench-templates.md",
+          "kind": "doc",
+          "size": 2935,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/mental-models-50.json",
+          "repo_path": "skills/interdisciplinary-mental-models-50/references/mental-models-50.json",
+          "kind": "doc",
+          "size": 27423,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/source-tweet.md",
+          "repo_path": "skills/interdisciplinary-mental-models-50/references/source-tweet.md",
+          "kind": "doc",
+          "size": 473,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/mental_models_cli.py",
+          "repo_path": "skills/interdisciplinary-mental-models-50/scripts/mental_models_cli.py",
+          "kind": "script",
+          "size": 8349,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、10 大跨学科元模型导航矩阵（50 条全览）"
+        },
+        {
+          "level": 2,
+          "text": "二、联合破局 SOP：重大决策「十模型联动审校流程」"
+        },
+        {
+          "level": 2,
+          "text": "三、本地量化工具与参考导航"
+        },
+        {
+          "level": 3,
+          "text": "配套 Python 思维模型计算器与决策工具（纯标准库，支持 `--json`）"
+        },
+        {
+          "level": 3,
+          "text": "深度参考文档与高清图库"
+        }
+      ],
+      "markdown": "# 大跨学科思维模型 · 50 条破局武器 (Interdisciplinary Mental Models)\n\n> **定位**：把人类在**物理、策略博弈、数学、经济、概率与系统工程**中经久验证的 10 个核心元模型（Mental Models）拆解为 **50 条可直接下场打仗的操作心法**。日常小事靠经验省电；遇到决定长期走向的关键 20% 破局点时，调取本模型库完成跨学科交叉校验。\n\n![01 第一性原理典藏图谱](assets/images/slide_01.jpg)\n\n---\n\n## 一、10 大跨学科元模型导航矩阵（50 条全览）\n\n| 编号 | 模型名称（中 / EN） | 学科源流 | 核心一句谚 | 实用度 | 原图直达 |\n| :---: | :--- | :--- | :--- | :---: | :--- |\n| **01** | **第一性原理** (`First Principles`) | PHYSICS · 物理学 | 剥掉一切假前提，回到事物原点 | 5/5 | [slide_01.jpg](assets/images/slide_01.jpg) |\n| **02** | **二阶思维** (`Second-Order`) | STRATEGY · 棋手思维 | 多看两步，看清后果的后果（然后呢？） | 5/5 | [slide_02.jpg](assets/images/slide_02.jpg) |\n| **03** | **逆向思维** (`Inversion`) | INVERSION · 芒格最爱 | 反过来想，总是反过来想（先锁死输局） | 5/5 | [slide_03.jpg](assets/images/slide_03.jpg) |\n| **04** | **复利效应** (`Compounding`) | COMPOUNDING · 第八奇迹 | 熬过冰块期不中断，绝不乘以 0 | 5/5 | [slide_04.jpg](assets/images/slide_04.jpg) |\n| **05** | **反脆弱** (`Antifragile`) | ANTIFRAGILE · 塔勒布 | 85/15 杠铃 + 20% 冗余，越折腾越强壮 | 5/5 | [slide_05.jpg](assets/images/slide_05.jpg) |\n| **06** | **奥卡姆剃刀** (`Occam's Razor`) | SIMPLICITY · 哲学极简 | 剃掉多余假设，能 1 步绝不 5 步 | 5/5 | [slide_06.jpg](assets/images/slide_06.jpg) |\n| **07** | **机会成本** (`Opportunity Cost`) | ECONOMICS · 隐形账单 | 真正代价是放弃的 95 分最优替代项 | 5/5 | [slide_07.jpg](assets/images/slide_07.jpg) |\n| **08** | **贝叶斯更新** (`Bayesian Updating`) | PROBABILITY · 动态修正 | 给判断标概率，按反面证据动态调仓 | 4/5 | [slide_08.jpg](assets/images/slide_08.jpg) |\n| **09** | **杠杆原理** (`Leverage`) | LEVERAGE · 撬动财富 | 先磨稀缺专长支点，再加代码/内容/AI 杠杆 | 5/5 | [slide_09.jpg](assets/images/slide_09.jpg) |\n| **10** | **系统反馈环** (`Feedback Loops`) | SYSTEMS · 宏观洞察 | 分清增强/调节回路与延迟，改结构胜拼意志 | 5/5 | [slide_10.jpg](assets/images/slide_10.jpg) |\n\n---\n\n## 二、联合破局 SOP：重大决策「十模型联动审校流程」\n\n面临创业立项、职业转型、重资产投资或长期习惯重构时，按下列 6 关依次过筛：\n\n1. **关 1 · 剥前提与砍九成（Model #01 + #06）**\n   - 写下所有脑中「默认前提」（如必须租大铺、流程必须 8 步）；追问如果预算和时间砍掉 **90%**、只能留 **1 步**，核心灵魂是什么？用一句话讲清谁付钱。\n2. **关 2 · 事前验尸与锁底线（Model #03 + #04）**\n   - 做 **Pre-Mortem（事前验尸）**：假设一年后彻底失败，列出 5 个死因提前排雷；确认**没有任何一条「乘以 0」的清零风险**（高息债、违法、作弊、健康透支）。\n3. **关 3 · 二阶反噬与 10-10-10 扫描（Model #02）**\n   - 连问两次「然后呢？」并排查眼镜蛇激励反噬；对照 **10 分钟情绪 / 10 个月结果 / 10 年复利**，剔除「眼前 +1 爽、后续 -10 痛」的隐形高利贷选项。\n4. **关 4 · 机会成本横向比价（Model #07）**\n   - 给自己 1 小时明码标价（目标时薪 vs 外包成本）；拿该选择和「同等资源下能干的 95 分最好替代项」比对，果断砍掉 70 分鸡肋项目。\n5. **关 5 · 杠铃配置与贝叶斯实测（Model #05 + #08）**\n   - 保持 **85% 绝对安全垫 + 20% 时间/现金流冗余**，只用 **15% 非对称凸性仓位**下场；先查行业基础概率（大盘存活率），**花 500 元发广告或做极简 Demo** 换真点击率证据，并主动搜集反对声音校准胜率。\n6. **关 6 · 加无许可杠杆并改系统规则（Model #09 + #10）**\n   - 把一次性交付变成「可叠加」的代码/内容/AI 智能体资产（一人成军）；同时识别时间延迟以免急躁乱拧水龙头，直接改环境与规则而非靠意志力硬扛。\n\n---\n\n## 三、本地量化工具与参考导航\n\n### 配套 Python 思维模型计算器与决策工具（纯标准库，支持 `--json`）\n脚本路径：[scripts/mental_models_cli.py](scripts/mental_models_cli.py)\n\n```bash\n# 1. 按模型编号或关键词检索 50 条破局心法\npython3 scripts/mental_models_cli.py catalog --model 5 --json\npython3 scripts/mental_models_cli.py search --query \"眼镜蛇\" --json\n\n# 2. 用「72 法则」秒算翻倍时间与 10/20/30 年复利倍数（Model #04）\npython3 scripts/mental_models_cli.py rule72 --rate 12 --json\n\n# 3. 测算「85/15 杠铃策略 + 20% 安全冗余」（Model #05）\npython3 scripts/mental_models_cli.py barbell --total-capital 100000 --weekly-hours 50 --json\n\n# 4. 贝叶斯胜率更新计算器：基础概率 + 新证据似然比（Model #08）\npython3 scripts/mental_models_cli.py bayesian --prior 0.30 --likelihood-ratio 2.5 --label \"新餐饮首年存活评估\" --json\n\n# 5. 一键生成「跨学科综合决策审校单」（机会成本 + 10-10-10 + 事前验尸 + 杠杆评估）\npython3 scripts/mental_models_cli.py decide \\\n  --decision \"每周花6小时拍教程并做成开源工具\" \\\n  --hourly-rate 200 --outsource-cost 50 \\\n  --worst-loss \"仅损失几个周末时间，零负债清零风险\" \\\n  --second-order-10m \"起草大纲略累\" \\\n  --second-order-10mo \"沉淀一批精准粉丝与代码复利资产\" \\\n  --second-order-10y \"形成无需许可的内容+代码双杠杆护城河\" \\\n  --leverage-type \"code+content\" --json\n```\n\n### 深度参考文档与高清图库\n- **10 大模型 × 50 条破局武器完整精编手册（含全部图解原理）**：[references/50-lessons-complete-handbook.md](references/50-lessons-complete-handbook.md)\n- **可复制实战决策模板集（Pre-Mortem / 10-10-10 / 杠铃 / 贝叶斯）**：[references/decision-workbench-templates.md](references/decision-workbench-templates.md)\n- **机器可读全量 JSON 数据集**：[references/mental-models-50.json](references/mental-models-50.json)\n- **原推文与 10 张高清图谱清单**：[references/source-tweet.md](references/source-tweet.md)\n",
+      "frontmatter": {
+        "name": "interdisciplinary-mental-models-50",
+        "description": "大跨学科思维模型 · 50 条破局武器（Interdisciplinary Mental Models: 50 Weapons）。 基于 @Stanleysobest 10 张高密度典藏信息图（SET 02，1680×3120）完整转录与算法化构建： 横跨物理学、棋手博弈论、逆向数学、复利金融、塔勒布反脆弱、奥卡姆极简主义、微观经济学、 贝叶斯概率论、无许可杠杆与系统动力学 10 大跨学科底层模型，凝练为 50 条可执行破局心法。 适用场景：商业定位与职业重大抉择、复杂系统排障、防止先甜后苦决策反噬、资产与时间杠铃配置、 打破信息滞后导致的盲从，以及用量化计算器进行 72 法则、贝叶斯胜率更新与机会成本审校。"
+      },
+      "searchable": "interdisciplinary-mental-models-50 大跨学科思维模型 · 50 条破局武器 (interdisciplinary mental models) 大跨学科思维模型 · 50 条破局武器（interdisciplinary mental models: 50 weapons）。 基于 @stanleysobest 10 张高密度典藏信息图（set 02，1680×3120）完整转录与算法化构建： 横跨物理学、棋手博弈论、逆向数学、复利金融、塔勒布反脆弱、奥卡姆极简主义、微观经济学、 贝叶斯概率论、无许可杠杆与系统动力学 10 大跨学科底层模型，凝练为 50 条可执行破局心法。 适用场景：商业定位与职业重大抉择、复杂系统排障、防止先甜后苦决策反噬、资产与时间杠铃配置、 打破信息滞后导致的盲从，以及用量化计算器进行 72 法则、贝叶斯胜率更新与机会成本审校。 思维模型50 跨学科 反脆弱 贝叶斯  references/50-lessons-complete-handbook.md references/decision-workbench-templates.md references/mental-models-50.json references/source-tweet.md scripts/mental_models_cli.py"
+    },
+    {
+      "index": 22,
+      "code": "SK-22",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -5756,8 +5951,8 @@
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 22,
-      "code": "SK-22",
+      "index": 23,
+      "code": "SK-23",
       "id": "muse-beat-cut-anthology",
       "name": "muse-beat-cut-anthology",
       "title": "Muse 百集音乐卡点大合集工作流",
@@ -6009,8 +6204,8 @@
       "searchable": "muse-beat-cut-anthology muse 百集音乐卡点大合集工作流 用对话式编程环境（muse + python + ffmpeg）把多季多集系列 ai 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（bpm/首拍/逐拍 rms）、高潮锚点反推切片起点、十朝代双语 ass 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 ai 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 ffmpeg 批渲染流水线时触发。 百集合集 音乐卡点 ffmpeg muse  references/ass-grading-intro-spec.md references/beat-and-slice-engine.md references/source-prompts-and-cases.md scripts/anthology_beat_planner.py"
     },
     {
-      "index": 23,
-      "code": "SK-23",
+      "index": 24,
+      "code": "SK-24",
       "id": "muse-skills-atlas",
       "name": "muse-skills-atlas",
       "title": "Muse 技能与玩法大全 (134 Skills + 21 Plugins Atlas)",
@@ -6132,8 +6327,8 @@
       "searchable": "muse-skills-atlas muse 技能与玩法大全 (134 skills + 21 plugins atlas) muse 技能与玩法大全（muse skills & playbooks atlas）：基于 @jasperdai999 整理并核验的 134 条开源 skill + 21 个开源插件（合计 155 项，横跨视频与内容、写作、营销与销售、seo 与 ai 搜索、商业、设计、效率、职业、 日常生活、开发与部署 10 大分类）构建的离线检索库与进阶部署手册。 同时涵盖 4 套高价值实战玩法：192g 显存 mi300x（魔搭/amd）手机端跑 comfyui+wan2.2 短剧、 cloudflare r2 中转 + postflow 住宅网络错峰分发自动化矩阵、museconnect/muse-cli 聊天与终端接入安全规范， 以及 5 天从入门到自动化的渐进路线。 muse大全 155项工具 192g短剧 自动分发  references/advanced-playbooks-192g-and-distribution.md references/catalog-134-skills-and-21-plugins.md references/muse-skills-index.json references/source-article.md scripts/muse_atlas_cli.py"
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -6306,8 +6501,8 @@
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -6456,8 +6651,8 @@
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -6745,8 +6940,8 @@
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -7345,8 +7540,8 @@
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -7582,8 +7777,8 @@
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -7859,8 +8054,8 @@
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -8294,8 +8489,8 @@
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -8546,8 +8741,8 @@
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -8810,8 +9005,8 @@
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -8971,8 +9166,8 @@
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -9236,8 +9431,8 @@
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -9501,8 +9696,8 @@
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -9734,8 +9929,8 @@
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -9997,8 +10192,8 @@
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -10097,8 +10292,8 @@
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 39,
-      "code": "SK-39",
+      "index": 40,
+      "code": "SK-40",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -10377,8 +10572,8 @@
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 40,
-      "code": "SK-40",
+      "index": 41,
+      "code": "SK-41",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -10542,8 +10737,8 @@
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 41,
-      "code": "SK-41",
+      "index": 42,
+      "code": "SK-42",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -10703,8 +10898,8 @@
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 42,
-      "code": "SK-42",
+      "index": 43,
+      "code": "SK-43",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
