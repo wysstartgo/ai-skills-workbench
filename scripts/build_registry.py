@@ -106,6 +106,7 @@ SKILL_CATEGORY_MAP = {
     "interdisciplinary-mental-models-50": "cognition-parenting",
     "douyin-ai-commerce-skill": "writing-growth",
     "executive-articulation-90s": "cognition-parenting",
+    "flova-visual-music-signature": "video-cinema",
 }
 
 SKILL_TAGS_MAP = {
@@ -154,6 +155,7 @@ SKILL_TAGS_MAP = {
     "interdisciplinary-mental-models-50": ["思维模型50", "跨学科", "反脆弱", "贝叶斯"],
     "douyin-ai-commerce-skill": ["抖音带货", "AI短视频", "ROI测算", "8套爆量模板"],
     "executive-articulation-90s": ["90秒表达", "去黑话", "金字塔原理", "刻意沉默"],
+    "flova-visual-music-signature": ["视觉音乐号", "Flova Koda", "动态签名", "闲鱼接单"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
