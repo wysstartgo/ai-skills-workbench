@@ -107,6 +107,7 @@ SKILL_CATEGORY_MAP = {
     "douyin-ai-commerce-skill": "writing-growth",
     "executive-articulation-90s": "cognition-parenting",
     "flova-visual-music-signature": "video-cinema",
+    "chinese-aesthetics-video-craft": "video-cinema",
 }
 
 SKILL_TAGS_MAP = {
@@ -156,6 +157,7 @@ SKILL_TAGS_MAP = {
     "douyin-ai-commerce-skill": ["抖音带货", "AI短视频", "ROI测算", "8套爆量模板"],
     "executive-articulation-90s": ["90秒表达", "去黑话", "金字塔原理", "刻意沉默"],
     "flova-visual-music-signature": ["视觉音乐号", "Flova Koda", "动态签名", "闲鱼接单"],
+    "chinese-aesthetics-video-craft": ["中式美学", "水墨淡彩", "宋画青绿", "无痕转场"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
