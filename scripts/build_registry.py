@@ -109,6 +109,7 @@ SKILL_CATEGORY_MAP = {
     "flova-visual-music-signature": "video-cinema",
     "chinese-aesthetics-video-craft": "video-cinema",
     "muse-image-prompt-debugging": "visual-character",
+    "painterly-3d-oneshot-animation": "video-cinema",
 }
 
 SKILL_TAGS_MAP = {
@@ -160,6 +161,7 @@ SKILL_TAGS_MAP = {
     "flova-visual-music-signature": ["视觉音乐号", "Flova Koda", "动态签名", "闲鱼接单"],
     "chinese-aesthetics-video-craft": ["中式美学", "水墨淡彩", "宋画青绿", "无痕转场"],
     "muse-image-prompt-debugging": ["Muse生图", "过审规律", "控制变量", "提示词调试"],
+    "painterly-3d-oneshot-animation": ["三渲二厚涂", "Kling 4.5", "九宫格分镜板", "一镜到底"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
