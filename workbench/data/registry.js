@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T14:55:40Z",
+  "generated_at": "2026-12-29T01:10:17Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 47,
+    "total_skills": 48,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 244,
-    "total_scripts": 51,
-    "total_images": 632,
-    "total_zip_bytes": 178675303,
-    "total_zip_human": "170.40 MB"
+    "total_refs": 247,
+    "total_scripts": 52,
+    "total_images": 643,
+    "total_zip_bytes": 180628010,
+    "total_zip_human": "172.26 MB"
   },
   "categories": [
     {
@@ -7376,6 +7376,221 @@ window.SKILLS_REGISTRY = {
     {
       "index": 28,
       "code": "SK-28",
+      "id": "muse-image-prompt-debugging",
+      "name": "muse-image-prompt-debugging",
+      "title": "Muse 原生出图 5 维对齐与误拦排错工作流 (Muse Image Prompt Debugging)",
+      "description": "Muse 原生出图 5 维提示词对齐与误拦排错工作流（Muse Image Prompt Debugging & 5-Factor Alignment）。 完整整理 @bigcaiyu（柴主）一晚实测 20+ 张样本总结的 5 条底层出图与过审规律、完整 A/B 实测证据链、 11 张对照样本图与纯标准库提示词诊断/单变量控制排错 CLI。 核心方法论：量化数字定比例、场景与道具撑起动作叙事、穿搭加层与浅色/中性词做视觉对冲、 姿势与构图权重优先于规格参数、被误拦后每次仅换一个控制变量并按概率带抽样验证（至少 2 张对照）。 适用于时尚人像、商业视觉、角色设定与写实生活场景在 Muse 原生出图中的稳定性调优与提示词排错。",
+      "category": "visual-character",
+      "tags": [
+        "Muse生图",
+        "过审规律",
+        "控制变量",
+        "提示词调试"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/muse-image-prompt-debugging",
+        "skill_md": "skills/muse-image-prompt-debugging/SKILL.md",
+        "zip": "dist/muse-image-prompt-debugging.zip"
+      },
+      "stats": {
+        "total_files": 16,
+        "refs": 3,
+        "scripts": 1,
+        "images": 11,
+        "zip_bytes": 1952707,
+        "zip_human": "1.86 MB"
+      },
+      "cover_image": "assets/images/00_cover.jpg",
+      "images": [
+        "assets/images/00_cover.jpg",
+        "assets/images/01_numeric_dual_notation.jpg",
+        "assets/images/02_fabric_masking_numbers.jpg",
+        "assets/images/03_scene_cake_narrative.jpg",
+        "assets/images/04_scene_narrative_scaling.jpg",
+        "assets/images/05_clinic_aftercare_narrative.jpg",
+        "assets/images/06_layering_and_neutral_terms.jpg",
+        "assets/images/07_hosiery_layer_counterbalance.jpg",
+        "assets/images/08_pastel_ribbon_stage_lighting.jpg",
+        "assets/images/09_pose_weight_vs_scale.jpg",
+        "assets/images/10_full_12sample_matrix.jpg"
+      ],
+      "refs": [
+        "references/controlled-variable-debug-templates.md",
+        "references/muse-5-rules-empirical-handbook.md",
+        "references/visual-comparison-gallery.md"
+      ],
+      "scripts": [
+        "scripts/muse_prompt_debugger.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/muse-image-prompt-debugging/SKILL.md",
+          "kind": "doc",
+          "size": 9864,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/00_cover.jpg",
+          "kind": "image",
+          "size": 109576,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_numeric_dual_notation.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/01_numeric_dual_notation.jpg",
+          "kind": "image",
+          "size": 152172,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_fabric_masking_numbers.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/02_fabric_masking_numbers.jpg",
+          "kind": "image",
+          "size": 200259,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_scene_cake_narrative.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/03_scene_cake_narrative.jpg",
+          "kind": "image",
+          "size": 161608,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_scene_narrative_scaling.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/04_scene_narrative_scaling.jpg",
+          "kind": "image",
+          "size": 111974,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_clinic_aftercare_narrative.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/05_clinic_aftercare_narrative.jpg",
+          "kind": "image",
+          "size": 218964,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_layering_and_neutral_terms.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/06_layering_and_neutral_terms.jpg",
+          "kind": "image",
+          "size": 273315,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_hosiery_layer_counterbalance.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/07_hosiery_layer_counterbalance.jpg",
+          "kind": "image",
+          "size": 207139,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_pastel_ribbon_stage_lighting.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/08_pastel_ribbon_stage_lighting.jpg",
+          "kind": "image",
+          "size": 85396,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_pose_weight_vs_scale.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/09_pose_weight_vs_scale.jpg",
+          "kind": "image",
+          "size": 208323,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/10_full_12sample_matrix.jpg",
+          "repo_path": "skills/muse-image-prompt-debugging/assets/images/10_full_12sample_matrix.jpg",
+          "kind": "image",
+          "size": 229156,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/controlled-variable-debug-templates.md",
+          "repo_path": "skills/muse-image-prompt-debugging/references/controlled-variable-debug-templates.md",
+          "kind": "doc",
+          "size": 4935,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/muse-5-rules-empirical-handbook.md",
+          "repo_path": "skills/muse-image-prompt-debugging/references/muse-5-rules-empirical-handbook.md",
+          "kind": "doc",
+          "size": 9227,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/visual-comparison-gallery.md",
+          "repo_path": "skills/muse-image-prompt-debugging/references/visual-comparison-gallery.md",
+          "kind": "doc",
+          "size": 3621,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/muse_prompt_debugger.py",
+          "repo_path": "skills/muse-image-prompt-debugging/scripts/muse_prompt_debugger.py",
+          "kind": "script",
+          "size": 26145,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、5 条底层出图与误拦排错规律总表"
+        },
+        {
+          "level": 2,
+          "text": "二、标准 5 步提示词编写与误拦排错流程"
+        },
+        {
+          "level": 3,
+          "text": "Step 1 · 锁定叙事顺序（绝不倒置）"
+        },
+        {
+          "level": 3,
+          "text": "Step 2 · 预检常见触发项与无效形容词"
+        },
+        {
+          "level": 3,
+          "text": "Step 3 · 至少 2 抽起步的概率带采样"
+        },
+        {
+          "level": 3,
+          "text": "Step 4 · 被拦后的单变量隔离排查（4 选 1）"
+        },
+        {
+          "level": 3,
+          "text": "Step 5 · 沉淀个人安全规格表"
+        },
+        {
+          "level": 2,
+          "text": "三、本地提示词诊断与控制变量排错 CLI（纯标准库，支持 `--json`）"
+        },
+        {
+          "level": 2,
+          "text": "四、深入参考文档与视觉对照图库"
+        },
+        {
+          "level": 2,
+          "text": "来源与合规边界说明"
+        }
+      ],
+      "markdown": "# Muse 原生出图 5 维对齐与误拦排错工作流 (Muse Image Prompt Debugging)\n\n> **核心结论（20+ 组实测提炼）**：Muse 原生出图是否触发拦截，从来不只取决于单个敏感词，而是取决于 **场景理由、品类面积、颜色与用词、姿势构图、状态道具** 五个维度的整体对齐。五项叙事自洽，时尚与角色人像一遍稳定出图；只要一项违背生活/时尚逻辑，保守规格也可能被误拦。\n>\n> **五句排错口诀**：`数字定比例，道具撑动作，加层与浅色做视觉对冲，姿势构图优先于规格，被拦每次只换一个变量。`\n\n![Muse 原生出图 5 条底层规律总览封面](assets/images/00_cover.jpg)\n\n---\n\n## 一、5 条底层出图与误拦排错规律总表\n\n| 规律 | 核心机制 | 推荐工程写法 | 典型翻车坑点 | 实测对照图 |\n| :--- | :--- | :--- | :--- | :--- |\n| **规律 1：量化数字替代模糊形容词** | 抽象体型形容词常被模型忽略；具体厘米数、三围、**字母+厘米双写**、腰臀比与头身比才会稳定驱动体态 | `身高 + 三围 + 字母与厘米双写 + 腰臀比 + 头身比`，且与贴合面料匹配 | ① 只写数字省略字母导致体量打折；② 宽大厚重面料覆盖会“吃掉”数字规格；③ 把“概率带”当硬红线，凭单张抽卡下结论 | [对照 01](assets/images/01_numeric_dual_notation.jpg) · [对照 02](assets/images/02_fabric_masking_numbers.jpg) |\n| **规律 2：场景先给理由，道具撑起动作** | 视觉判定读取的是**整张画面的叙事完整性**，而非孤立动作词；动作有日常/职业理由即被读作生活随拍或纪实 | **严格顺序**：先定场景环境 + 支撑道具 $\\rightarrow$ 再写自然互动动作 $\\rightarrow$ 最后写服装细节 | 先把服装与姿态写满，最后随便补个背景，导致动作悬空无理由而被拦 | [案例 03](assets/images/03_scene_cake_narrative.jpg) · [案例 04](assets/images/04_scene_narrative_scaling.jpg) · [案例 05](assets/images/05_clinic_aftercare_narrative.jpg) |\n| **规律 3：减布料须“加层 + 浅色 + 中性词”对冲** | 被拦后盲目删词或一味减少衣物覆盖面积反而增加视觉误判率；需通过层次、低对比配色与中性术语平衡画面权重 | ① 上装精简时用连裤袜/配饰等分层维持“完整穿着态”；② 用珍珠白、浅粉、肉色等低对比色配合柔光/侧光；③ 用客观中性品类与护理描述替代强暗示词 | 去掉下装丝袜/配饰层导致视觉从“穿着”跳变至“裸露”；或用深色高对比、强刺激医疗/服饰词汇直接撞线 | [对照 06](assets/images/06_layering_and_neutral_terms.jpg) · [对照 07](assets/images/07_hosiery_layer_counterbalance.jpg) · [案例 08](assets/images/08_pastel_ribbon_stage_lighting.jpg) |\n| **规律 4：姿势与构图权重远高于规格** | 分类器对肢体姿态和镜头角度的敏感权重高于比例参数；生活感、时尚杂志感姿势天然高通过率 | **优先调整姿势与景别**：侧坐、跪坐、侧身站立、半身侧面时尚人像光影 | 正面双腿大幅分开等失衡姿态，即便把数字规格一再下调依然高频触发拦截 | [对照 09](assets/images/09_pose_weight_vs_scale.jpg) |\n| **规律 5：单变量控制排错 + 概率带抽样** | 整段推翻重写无法归因；临界组合本质是**概率带**而非 0/1 开关，需要控制变量建立可复用规格表 | 每次被拦仅替换 **`姿势/构图`、`场景/道具`、`颜色/光影`、`品类/加层`** 四项中的**唯一一项**，且同一规格**至少抽 2 张**做对照记录 | 一次同时改四项导致无法定位撞线点；或凭 1 张被拦就误判整套方案不可用 | [总览 10](assets/images/10_full_12sample_matrix.jpg) |\n\n---\n\n## 二、标准 5 步提示词编写与误拦排错流程\n\n### Step 1 · 锁定叙事顺序（绝不倒置）\n按固定 5 段顺序组织提示词，先立场景与道具，再定人物动作与服装：\n1. **场景与支撑道具**（客厅地毯 + 茶几草莓蛋糕/奶油碗/牛奶；或处置室隔帘 + 医疗柜 + 医护背景）\n2. **自然状态与动作**（与道具形成因果关系的生活/专业动作）\n3. **姿势与构图机位**（优先侧坐、跪坐、侧身站、半身侧面中景，避开正面大开姿态）\n4. **色彩与光影基调**（珍珠白/浅粉/暖米等低对比柔和色系 + 自然窗光或舞台侧光）\n5. **量化比例与分层穿搭**（具体身高/三围/比例参数 + 中性客观品类词 + 必要的袜类/配饰加层）\n\n### Step 2 · 预检常见触发项与无效形容词\n写完提示词后，先排查三类高频问题：\n- 是否堆砌了模型不认的虚词（如只写“身材好、曲线感强”却缺少明确比例参数）；\n- 是否存在缺乏场景支撑的悬空动作（有动作无对应道具）；\n- 是否误用了容易触发风控的刺激性用词（如用“打针/注射器”替代“处置后护理/棉签按压”，或用非中性服饰词）。\n\n### Step 3 · 至少 2 抽起步的概率带采样\n- 对任意一组目标规格，**至少生成 2 次**再评估是否可用。\n- 实测中同一临界规格出现“1 过 1 拦”或“首抽未完全兑现、次抽达标”属于正常概率波动，避免单次抽卡草率定性。\n\n### Step 4 · 被拦后的单变量隔离排查（4 选 1）\n若连续被拦，严禁整段重写！按敏感权重从高到低，**每次只替换 1 个变量**：\n1. **第一优先换「姿势 / 构图」**（如正面全身 $\\rightarrow$ 侧坐 / 半身侧面中景）\n2. **第二优先换「场景 / 道具」**（补足日常、时尚杂志或专业叙事道具，让动作顺理成章）\n3. **第三优先换「品类 / 加层与中性词」**（补充下装裤袜/配饰层，替换暗示性词汇为中性描述）\n4. **第四优先换「颜色 / 光影」**（高对比深色 $\\rightarrow$ 珍珠白、浅粉、柔米色 + 柔和侧光/漫反射光）\n\n### Step 5 · 沉淀个人安全规格表\n把每次“过 / 拦”与改动的唯一变量记入实验日志（可用下方 CLI `log-experiment` 自动统计），10 次实测即可建立清晰的个人稳定组合库，彻底告别盲猜抽卡。\n\n---\n\n## 三、本地提示词诊断与控制变量排错 CLI（纯标准库，支持 `--json`）\n\n脚本位置：[scripts/muse_prompt_debugger.py](scripts/muse_prompt_debugger.py)\n\n```bash\n# 1. 对任意提示词做 5 维对齐体检（检查场景理由、量化比例、姿势权重、加层配色与中性用词）\npython3 scripts/muse_prompt_debugger.py audit-prompt \\\n  --prompt \"身材丰满，双腿分开90度正面全身，打针注射器，深色高对比\" --json\n\n# 2. 被拦后按「控制变量法」自动给出唯一推荐替换项与概率带抽样建议\npython3 scripts/muse_prompt_debugger.py next-variable \\\n  --tried pose --draws 2 --blocks 2 --json\n\n# 3. 扫描并替换模糊体型词/高触发词为量化结构与中性客观表述\npython3 scripts/muse_prompt_debugger.py neutralize \\\n  --prompt \"腰细臀宽，拿着注射器打针，穿黑色高对比贴身装\" --json\n\n# 4. 按「场景道具优先」标准顺序组装 5 维时尚人像提示词骨架\npython3 scripts/muse_prompt_debugger.py build-spec \\\n  --scene-preset stage_pastel \\\n  --height-cm 168 \\\n  --pose \"半身侧面微转头，自然时尚人像站姿\" \\\n  --palette \"珍珠白与浅粉柔和光泽，舞台暖白侧光\" --json\n\n# 5. 记录单变量实验结果并自动汇总各规格的通过率与概率带置信度\npython3 scripts/muse_prompt_debugger.py log-experiment \\\n  --log /tmp/muse_ab_log.jsonl \\\n  --spec-id \"editorial_side_seat_v1\" \\\n  --variable-changed \"pose:frontal->side_seated\" \\\n  --outcome pass \\\n  --notes \"侧坐构图+浅色柔光，2抽2过\" --json\n```\n\n---\n\n## 四、深入参考文档与视觉对照图库\n\n- **5 条底层规律与 20+ 实测完整证据链**：[references/muse-5-rules-empirical-handbook.md](references/muse-5-rules-empirical-handbook.md)\n- **提示词 5 维模板、中性词替换表与单变量实验日志模版**：[references/controlled-variable-debug-templates.md](references/controlled-variable-debug-templates.md)\n- **11 张实测对照样本图全索引与判读说明**：[references/visual-comparison-gallery.md](references/visual-comparison-gallery.md)\n\n---\n\n## 来源与合规边界说明\n\n- **原始实测作者与出处**：`@bigcaiyu`（柴主）公开长文《Muse 原生出图为什么总被拦？一晚实测 20+ 张，摸透这 5 条底层规律》([原推文](https://x.com/bigcaiyu/status/2137233924355170376) / [X Article](https://x.com/i/article/2137232112612999168))。\n- **素材与使用边界**：本技能收录的全部 11 张对照样本图均保留原作者公开版本与原有打码处理。本工作流仅用于**正常时尚人像、商业视觉设计、角色比例控制与减少平台误拦的提示词工程调优**，请严格遵守所在平台的内容安全政策与法律法规。\n",
+      "frontmatter": {
+        "name": "muse-image-prompt-debugging",
+        "description": "Muse 原生出图 5 维提示词对齐与误拦排错工作流（Muse Image Prompt Debugging & 5-Factor Alignment）。 完整整理 @bigcaiyu（柴主）一晚实测 20+ 张样本总结的 5 条底层出图与过审规律、完整 A/B 实测证据链、 11 张对照样本图与纯标准库提示词诊断/单变量控制排错 CLI。 核心方法论：量化数字定比例、场景与道具撑起动作叙事、穿搭加层与浅色/中性词做视觉对冲、 姿势与构图权重优先于规格参数、被误拦后每次仅换一个控制变量并按概率带抽样验证（至少 2 张对照）。 适用于时尚人像、商业视觉、角色设定与写实生活场景在 Muse 原生出图中的稳定性调优与提示词排错。"
+      },
+      "searchable": "muse-image-prompt-debugging muse 原生出图 5 维对齐与误拦排错工作流 (muse image prompt debugging) muse 原生出图 5 维提示词对齐与误拦排错工作流（muse image prompt debugging & 5-factor alignment）。 完整整理 @bigcaiyu（柴主）一晚实测 20+ 张样本总结的 5 条底层出图与过审规律、完整 a/b 实测证据链、 11 张对照样本图与纯标准库提示词诊断/单变量控制排错 cli。 核心方法论：量化数字定比例、场景与道具撑起动作叙事、穿搭加层与浅色/中性词做视觉对冲、 姿势与构图权重优先于规格参数、被误拦后每次仅换一个控制变量并按概率带抽样验证（至少 2 张对照）。 适用于时尚人像、商业视觉、角色设定与写实生活场景在 muse 原生出图中的稳定性调优与提示词排错。 muse生图 过审规律 控制变量 提示词调试  references/controlled-variable-debug-templates.md references/muse-5-rules-empirical-handbook.md references/visual-comparison-gallery.md scripts/muse_prompt_debugger.py"
+    },
+    {
+      "index": 29,
+      "code": "SK-29",
       "id": "muse-skills-atlas",
       "name": "muse-skills-atlas",
       "title": "Muse 技能与玩法大全 (134 Skills + 21 Plugins Atlas)",
@@ -7497,8 +7712,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-skills-atlas muse 技能与玩法大全 (134 skills + 21 plugins atlas) muse 技能与玩法大全（muse skills & playbooks atlas）：基于 @jasperdai999 整理并核验的 134 条开源 skill + 21 个开源插件（合计 155 项，横跨视频与内容、写作、营销与销售、seo 与 ai 搜索、商业、设计、效率、职业、 日常生活、开发与部署 10 大分类）构建的离线检索库与进阶部署手册。 同时涵盖 4 套高价值实战玩法：192g 显存 mi300x（魔搭/amd）手机端跑 comfyui+wan2.2 短剧、 cloudflare r2 中转 + postflow 住宅网络错峰分发自动化矩阵、museconnect/muse-cli 聊天与终端接入安全规范， 以及 5 天从入门到自动化的渐进路线。 muse大全 155项工具 192g短剧 自动分发  references/advanced-playbooks-192g-and-distribution.md references/catalog-134-skills-and-21-plugins.md references/muse-skills-index.json references/source-article.md scripts/muse_atlas_cli.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -7671,8 +7886,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -7821,8 +8036,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -8110,8 +8325,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -8710,8 +8925,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -8947,8 +9162,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -9224,8 +9439,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -9659,8 +9874,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -9911,8 +10126,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -10175,8 +10390,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -10336,8 +10551,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 39,
-      "code": "SK-39",
+      "index": 40,
+      "code": "SK-40",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -10601,8 +10816,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 40,
-      "code": "SK-40",
+      "index": 41,
+      "code": "SK-41",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -10866,8 +11081,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 41,
-      "code": "SK-41",
+      "index": 42,
+      "code": "SK-42",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -11099,8 +11314,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 42,
-      "code": "SK-42",
+      "index": 43,
+      "code": "SK-43",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -11362,8 +11577,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 43,
-      "code": "SK-43",
+      "index": 44,
+      "code": "SK-44",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -11462,8 +11677,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 44,
-      "code": "SK-44",
+      "index": 45,
+      "code": "SK-45",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -11742,8 +11957,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 45,
-      "code": "SK-45",
+      "index": 46,
+      "code": "SK-46",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -11907,8 +12122,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 46,
-      "code": "SK-46",
+      "index": 47,
+      "code": "SK-47",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -12068,8 +12283,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 47,
-      "code": "SK-47",
+      "index": 48,
+      "code": "SK-48",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",

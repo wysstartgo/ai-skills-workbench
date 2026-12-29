@@ -108,6 +108,7 @@ SKILL_CATEGORY_MAP = {
     "executive-articulation-90s": "cognition-parenting",
     "flova-visual-music-signature": "video-cinema",
     "chinese-aesthetics-video-craft": "video-cinema",
+    "muse-image-prompt-debugging": "visual-character",
 }
 
 SKILL_TAGS_MAP = {
@@ -158,6 +159,7 @@ SKILL_TAGS_MAP = {
     "executive-articulation-90s": ["90秒表达", "去黑话", "金字塔原理", "刻意沉默"],
     "flova-visual-music-signature": ["视觉音乐号", "Flova Koda", "动态签名", "闲鱼接单"],
     "chinese-aesthetics-video-craft": ["中式美学", "水墨淡彩", "宋画青绿", "无痕转场"],
+    "muse-image-prompt-debugging": ["Muse生图", "过审规律", "控制变量", "提示词调试"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
