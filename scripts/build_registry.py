@@ -110,6 +110,7 @@ SKILL_CATEGORY_MAP = {
     "chinese-aesthetics-video-craft": "video-cinema",
     "muse-image-prompt-debugging": "visual-character",
     "painterly-3d-oneshot-animation": "video-cinema",
+    "how-to-learn-anything-15": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -162,6 +163,7 @@ SKILL_TAGS_MAP = {
     "chinese-aesthetics-video-craft": ["中式美学", "水墨淡彩", "宋画青绿", "无痕转场"],
     "muse-image-prompt-debugging": ["Muse生图", "过审规律", "控制变量", "提示词调试"],
     "painterly-3d-oneshot-animation": ["三渲二厚涂", "Kling 4.5", "九宫格分镜板", "一镜到底"],
+    "how-to-learn-anything-15": ["学习科学15条", "主动回忆", "间隔重复", "交叉练习"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}

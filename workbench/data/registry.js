@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T01:26:36Z",
+  "generated_at": "2026-12-29T01:34:01Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 49,
+    "total_skills": 50,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 250,
-    "total_scripts": 53,
-    "total_images": 653,
-    "total_zip_bytes": 197004443,
-    "total_zip_human": "187.88 MB"
+    "total_refs": 253,
+    "total_scripts": 54,
+    "total_images": 677,
+    "total_zip_bytes": 201023363,
+    "total_zip_human": "191.71 MB"
   },
   "categories": [
     {
@@ -6603,6 +6603,309 @@ window.SKILLS_REGISTRY = {
     {
       "index": 24,
       "code": "SK-24",
+      "id": "how-to-learn-anything-15",
+      "name": "how-to-learn-anything-15",
+      "title": "怎样学会任何东西：15 条认知科学高效学习法则 (How to Learn Anything in 15 Rules)",
+      "description": "《怎样学会任何东西》15 条认知科学高效学习法则（How to Learn Anything in 15 Rules）。 完整整合 @zhang_baoqing（鸡毛哥）16 页中文精编知识卡与原推文 @Kamalkkp20《Reading it again is not studying — How to learn anything in 8 pages》8 页英文原版图卡（共 24 张高清双语卡片）、实证研究数据 （Roediger & Karpicke 2006 检索效应、Rohrer 等 2014 交叉练习效应）与纯标准库学习诊断/排期 CLI。 用「主动回忆、间隔复习、交叉练习、费曼精讲、组块记忆、合意难度、即时反馈、范例渐退、两周微项目、睡眠巩固、 单任务专注、破除学习迷思、少量多次与第一周 7 天启动法」彻底替代低效的重读、划线与考前突击。",
+      "category": "cognition-parenting",
+      "tags": [
+        "学习科学15条",
+        "主动回忆",
+        "间隔重复",
+        "交叉练习"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/how-to-learn-anything-15",
+        "skill_md": "skills/how-to-learn-anything-15/SKILL.md",
+        "zip": "dist/how-to-learn-anything-15.zip"
+      },
+      "stats": {
+        "total_files": 29,
+        "refs": 3,
+        "scripts": 1,
+        "images": 24,
+        "zip_bytes": 4018920,
+        "zip_human": "3.83 MB"
+      },
+      "cover_image": "assets/images/00_cover.jpg",
+      "images": [
+        "assets/images/00_cover.jpg",
+        "assets/images/en_01_intro_and_rule01.jpg",
+        "assets/images/en_02_rule02_and_rule03.jpg",
+        "assets/images/en_03_rule04_and_rule05.jpg",
+        "assets/images/en_04_rule06_and_rule07.jpg",
+        "assets/images/en_05_rule08_and_rule09.jpg",
+        "assets/images/en_06_rule10_and_rule11.jpg",
+        "assets/images/en_07_rule12_and_rule13.jpg",
+        "assets/images/en_08_rule14_and_rule15.jpg",
+        "assets/images/zh_02_rule01_easy_is_a_trap.jpg",
+        "assets/images/zh_03_rule02_test_yourself.jpg",
+        "assets/images/zh_04_rule03_space_it_out.jpg",
+        "assets/images/zh_05_rule04_mix_it_up.jpg",
+        "assets/images/zh_06_rule05_explain_it_simply.jpg",
+        "assets/images/zh_07_rule06_make_chunks.jpg",
+        "assets/images/zh_08_rule07_hard_enough.jpg",
+        "assets/images/zh_09_rule08_get_feedback.jpg",
+        "assets/images/zh_10_rule09_use_examples.jpg",
+        "assets/images/zh_11_rule10_pick_a_project.jpg",
+        "assets/images/zh_12_rule11_sleep_on_it.jpg",
+        "assets/images/zh_13_rule12_one_thing.jpg",
+        "assets/images/zh_14_rule13_drop_the_myths.jpg",
+        "assets/images/zh_15_rule14_little_and_often.jpg",
+        "assets/images/zh_16_rule15_your_first_week.jpg"
+      ],
+      "refs": [
+        "references/15-rules-complete-playbook.md",
+        "references/bilingual-cards-gallery.md",
+        "references/study-plan-and-diagnostic-templates.md"
+      ],
+      "scripts": [
+        "scripts/learn_anything_cli.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/how-to-learn-anything-15/SKILL.md",
+          "kind": "doc",
+          "size": 10657,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/00_cover.jpg",
+          "kind": "image",
+          "size": 124351,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_01_intro_and_rule01.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_01_intro_and_rule01.jpg",
+          "kind": "image",
+          "size": 359841,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_02_rule02_and_rule03.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_02_rule02_and_rule03.jpg",
+          "kind": "image",
+          "size": 328516,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_03_rule04_and_rule05.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_03_rule04_and_rule05.jpg",
+          "kind": "image",
+          "size": 323556,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_04_rule06_and_rule07.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_04_rule06_and_rule07.jpg",
+          "kind": "image",
+          "size": 329300,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_05_rule08_and_rule09.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_05_rule08_and_rule09.jpg",
+          "kind": "image",
+          "size": 337650,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_06_rule10_and_rule11.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_06_rule10_and_rule11.jpg",
+          "kind": "image",
+          "size": 311888,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_07_rule12_and_rule13.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_07_rule12_and_rule13.jpg",
+          "kind": "image",
+          "size": 341748,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/en_08_rule14_and_rule15.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/en_08_rule14_and_rule15.jpg",
+          "kind": "image",
+          "size": 293155,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_02_rule01_easy_is_a_trap.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_02_rule01_easy_is_a_trap.jpg",
+          "kind": "image",
+          "size": 118780,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_03_rule02_test_yourself.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_03_rule02_test_yourself.jpg",
+          "kind": "image",
+          "size": 109170,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_04_rule03_space_it_out.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_04_rule03_space_it_out.jpg",
+          "kind": "image",
+          "size": 110312,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_05_rule04_mix_it_up.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_05_rule04_mix_it_up.jpg",
+          "kind": "image",
+          "size": 125651,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_06_rule05_explain_it_simply.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_06_rule05_explain_it_simply.jpg",
+          "kind": "image",
+          "size": 121640,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_07_rule06_make_chunks.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_07_rule06_make_chunks.jpg",
+          "kind": "image",
+          "size": 120753,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_08_rule07_hard_enough.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_08_rule07_hard_enough.jpg",
+          "kind": "image",
+          "size": 111528,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_09_rule08_get_feedback.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_09_rule08_get_feedback.jpg",
+          "kind": "image",
+          "size": 128696,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_10_rule09_use_examples.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_10_rule09_use_examples.jpg",
+          "kind": "image",
+          "size": 112480,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_11_rule10_pick_a_project.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_11_rule10_pick_a_project.jpg",
+          "kind": "image",
+          "size": 112622,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_12_rule11_sleep_on_it.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_12_rule11_sleep_on_it.jpg",
+          "kind": "image",
+          "size": 103619,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_13_rule12_one_thing.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_13_rule12_one_thing.jpg",
+          "kind": "image",
+          "size": 118690,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_14_rule13_drop_the_myths.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_14_rule13_drop_the_myths.jpg",
+          "kind": "image",
+          "size": 124054,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_15_rule14_little_and_often.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_15_rule14_little_and_often.jpg",
+          "kind": "image",
+          "size": 102577,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/zh_16_rule15_your_first_week.jpg",
+          "repo_path": "skills/how-to-learn-anything-15/assets/images/zh_16_rule15_your_first_week.jpg",
+          "kind": "image",
+          "size": 122398,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/15-rules-complete-playbook.md",
+          "repo_path": "skills/how-to-learn-anything-15/references/15-rules-complete-playbook.md",
+          "kind": "doc",
+          "size": 12400,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/bilingual-cards-gallery.md",
+          "repo_path": "skills/how-to-learn-anything-15/references/bilingual-cards-gallery.md",
+          "kind": "doc",
+          "size": 5417,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/study-plan-and-diagnostic-templates.md",
+          "repo_path": "skills/how-to-learn-anything-15/references/study-plan-and-diagnostic-templates.md",
+          "kind": "doc",
+          "size": 3542,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/learn_anything_cli.py",
+          "repo_path": "skills/how-to-learn-anything-15/scripts/learn_anything_cli.py",
+          "kind": "script",
+          "size": 16320,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、5 句贴在书桌上的行为替换表（Save This）"
+        },
+        {
+          "level": 2,
+          "text": "二、15 条高效学习法则全景速查表"
+        },
+        {
+          "level": 2,
+          "text": "三、如何用本 Skill 快速开启任意新技能学习（4 步执行流）"
+        },
+        {
+          "level": 2,
+          "text": "四、本地学习诊断与排期 CLI（纯标准库，支持 `--json`）"
+        },
+        {
+          "level": 2,
+          "text": "五、深入参考手册与 24 张双语高清图卡索引"
+        },
+        {
+          "level": 2,
+          "text": "原始出处"
+        }
+      ],
+      "markdown": "# 怎样学会任何东西：15 条认知科学高效学习法则 (How to Learn Anything in 15 Rules)\n\n> **核心破局认知**：研究者对比过 10 种最常用的学习方法，**重读（re-reading）与拿笔划线（highlighting）双双排在用处最小的那一档**。学得顺不等于记住了——真正高效的学习往往感觉慢一点、费劲一点，那正是大脑在重写神经回路的手感。\n\n![怎样学会任何东西：15 条经验与间隔检索记忆曲线总览封面](assets/images/00_cover.jpg)\n\n---\n\n## 一、5 句贴在书桌上的行为替换表（Save This）\n\n| 别再这样（低效假努力） | 换成这样（实证高效动作） | 对应法则 |\n| :--- | :--- | :---: |\n| **再读一遍** (`Re-read`) | **考考自己** (`Test yourself`) — 合上书白纸默写再核对 | 第 1、2 条 |\n| **一晚上突击** (`Cram`) | **分几天学** (`Space it out`) — 快忘掉时再捡起来复习 | 第 3 条 |\n| **一种题刷到底** (`Repeat`) | **几种混着练** (`Mix it up`) — 先判断属于哪种题再动手 | 第 4 条 |\n| **拿笔划线** (`Highlight`) | **讲给别人听** (`Explain it`) — 用大白话讲，标出卡壳漏洞 | 第 5 条 |\n| **等有状态** (`Wait`) | **先学一点点** (`Start small`) — 小到无法拒绝的 10 分钟 | 第 14、15 条 |\n\n---\n\n## 二、15 条高效学习法则全景速查表\n\n| 编号 | 法则（中 / 英） | 一句话铁律 | 关键实证 / 核心操作 | 图卡 |\n| :---: | :--- | :--- | :--- | :---: |\n| **01** | **轻松是个陷阱** (`Easy Is a Trap`) | 学得太轻松，就先考自己一下。 | 看着歌词都会唱、关掉歌词第二段就卡住；**认得出 $\\neq$ 想得起**。 | [图 02](assets/images/zh_02_rule01_easy_is_a_trap.jpg) |\n| **02** | **考考自己** (`Test Yourself`) | 没有试着想起来，就不算学过。 | **Roediger & Karpicke (2006)**：5 分钟后重读胜（81%/83% vs 75%/71%），**1 周后彻底反转**（重读跌至 **40%**，自测稳在 **61%**）。 | [图 03](assets/images/zh_03_rule02_test_yourself.jpg) |\n| **03** | **间隔复习** (`Space It Out`) | 快要忘掉的时候，再复习。 | 同样 4 小时，挤一晚远不如分在 **第 1、3、7、15 天**；4 周后要用，学完过 **5–6 天**回头自测。 | [图 04](assets/images/zh_04_rule03_space_it_out.jpg) |\n| **04** | **混着练** (`Mix It Up`) | 要练的是怎么选办法，不只是照着做。 | **Rohrer 等 (2014)**：两周后数学突击考，单题型连刷仅 **38%**，多种题型打乱混练高达 **72%**。 | [图 05](assets/images/zh_05_rule04_mix_it_up.jpg) |\n| **05** | **讲给别人听** (`Explain It Simply`) | 哪里说了“不知怎么”，下一步就学哪里。 | 不用术语讲给朋友/孩子/墙听，停在“反正/不知怎么”（somehow）的卡壳处只补这一处再重讲。 | [图 06](assets/images/zh_06_rule05_explain_it_simply.jpg) |\n| **06** | **捆成大块** (`Make Chunks`) | 学着学着晕了，就是一次塞了太多新东西。 | 把 11 个零散数字 `19491001365` 捆成 `1949 + 1001 + 365`（3 块）；一次只学 3–4 样新知识并挂钩旧知。 | [图 07](assets/images/zh_07_rule06_make_chunks.jpg) |\n| **07** | **难度刚刚好** (`Hard Enough`) | 这一周都没做错过，就该加难度了。 | 走“大部分能对、但不是全对”的中间斜带；做顺后挑一项升级：**加快 / 去提示 / 换更难**。 | [图 08](assets/images/zh_08_rule07_hard_enough.jpg) |\n| **08** | **马上知道对错** (`Get Feedback`) | 早点知道错，进步快；晚知道，成坏习惯。 | 练习只会把动作练成永久习惯（含错误）；做完一道就对答案、录音录像复盘、找工具或说实话的朋友。 | [图 09](assets/images/zh_09_rule08_get_feedback.jpg) |\n| **09** | **先看范例** (`Use Examples`) | 先照抄，再改动，最后做自己的。 | 三步渐退脚手架：**看完整范例（逐句问为什么） $\\rightarrow$ 遮一半自己补 $\\rightarrow$ 独立做**；上手后再反转“先试后看”。 | [图 10](assets/images/zh_10_rule09_use_examples.jpg) |\n| **10** | **挑个小项目** (`Pick a Project`) | 项目用到什么，当天就学什么。 | 用“两周内可交付”的小项目裁剪范围（如“做球队网页”：今天学文字颜色，接着学按钮，先不学数据库），最好有人等着验收。 | [图 11](assets/images/zh_11_rule10_pick_a_project.jpg) |\n| **11** | **好好睡觉** (`Sleep On It`) | 最后熬的那一小时，不如拿去睡觉。 | 熬夜硬背亏两次（记得少 + 次日脑慢）；执行**睡前学 30 分钟 $\\rightarrow$ 睡觉整理 $\\rightarrow$ 早上刷牙时考自己**；白天散步胜过刷手机。 | [图 12](assets/images/zh_12_rule11_sleep_on_it.jpg) |\n| **12** | **一次一件事** (`One Thing`) | 别跟手机较劲，把它拿走。 | 40 分钟被打断 6 次不是 40 分钟；**手机放别的屋**，从 25 分钟起步，冒出杂念先写纸上学完再办。 | [图 13](assets/images/zh_13_rule12_one_thing.jpg) |\n| **13** | **丢掉老说法** (`Drop the Myths`) | “我不会”，多半是“我还不会”。 | 扔掉 3 个迷思：① 视觉/听觉学习风格（由**内容**决定学法：地图画图、唱歌用耳、做菜下厨）；② 一万小时论（**怎么练**更重要）；③ 天赋论（常只是漏了一步）。 | [图 14](assets/images/zh_14_rule13_drop_the_myths.jpg) |\n| **14** | **少量多次** (`Little and Often`) | 可以漏一次，别连着漏两次。 | 同样每周 1–2 小时，每天 10 分钟碾压周日突击；**接在既有习惯后（喝完咖啡） + 同时间同椅子**，学满 10 分钟就不算欠账。 | [图 15](assets/images/zh_15_rule14_little_and_often.jpg) |\n| **15** | **第一周怎么过** (`Your First Week`) | 今天就开始，先学一小块。 | 只挑 1 样想学的，按 **Day 1（学小块+闭书默写） $\\rightarrow$ Day 2（先考旧再学新） $\\rightarrow$ Day 4（再考+大声讲） $\\rightarrow$ Day 7（新旧混练+真事落地）** 跑完首周。 | [图 16](assets/images/zh_16_rule15_your_first_week.jpg) |\n\n---\n\n## 三、如何用本 Skill 快速开启任意新技能学习（4 步执行流）\n\n1. **Step 1 · 诊断并砍掉假努力**：先排查当前学法是否陷入“重读、划线、熬夜突击、单题连刷、手机放手边”五大陷阱（可用 CLI `audit-habits` 一键打分并输出替代方案）。\n2. **Step 2 · 用两周微项目框定边界**：把宏大目标缩成 14 天内能做完且有人验收的小产出，拆成「今天学 / 接着学 / 先不学」三列（CLI `scope-project`）。\n3. **Step 3 · 跑通第 1 周 4 个核心节点 + 30 天间隔检索日历**：直接锁定 `Day 1 / Day 2 / Day 4 / Day 7` 行动与 `Day 1 / 3 / 8 / 20 / 30` 回忆节点（CLI `first-week-plan` 与 `spaced-schedule`）。\n4. **Step 4 · 每日 10 分钟闭环 + 混练自测**：挂钩固定日常习惯，学完即闭书默写或费曼口述找“不知怎么”漏洞，用打乱题型（CLI `interleave-mix`）检验真实迁移能力。\n\n---\n\n## 四、本地学习诊断与排期 CLI（纯标准库，支持 `--json`）\n\n脚本路径：[scripts/learn_anything_cli.py](scripts/learn_anything_cli.py)\n\n```bash\n# 1. 体检当前学习习惯（自动识别重读/划线/熬夜突击/手机干扰等陷阱并给出替换动作）\npython3 scripts/learn_anything_cli.py audit-habits \\\n  --habits \"晚上熬夜突击看书三遍，用荧光笔划重点，同一种题连刷20道，手机放旁边回消息\" --json\n\n# 2. 为任意想学的新技能一键生成「第一周 7 天启动计划」（Day 1 / 2 / 4 / 7 + 睡前次晨巩固环）\npython3 scripts/learn_anything_cli.py first-week-plan \\\n  --topic \"用英语在国外餐厅点菜\" \\\n  --start-date 2026-12-29 \\\n  --habit-anchor \"早上喝完咖啡后\" --json\n\n# 3. 生成基于忘记曲线的间隔检索复习日历（支持 30 天标准 / 15 天 4 次拆分 / 指定目标天数）\npython3 scripts/learn_anything_cli.py spaced-schedule \\\n  --topic \"Python 装饰器与异步编程\" \\\n  --start-date 2026-12-29 \\\n  --target-days 30 --json\n\n# 4. 生成「混着练」交叉练习题单（强制打乱同题型，附带做前识别题型检查提示）\npython3 scripts/learn_anything_cli.py interleave-mix \\\n  --types \"分数除法,一元一次方程,几何面积\" \\\n  --per-type 4 --seed 42 --json\n\n# 5. 将宏大目标裁剪成「两周可交付微项目」与三步范例渐退路径（今天学 / 接着学 / 先不学）\npython3 scripts/learn_anything_cli.py scope-project \\\n  --vague-goal \"学前端编程\" \\\n  --project \"给球队做一个比赛赛程网页\" \\\n  --learn-today \"HTML文字排版,CSS颜色样式\" \\\n  --learn-next \"交互按钮与赛程卡片\" \\\n  --ignore-now \"后端数据库,用户登录系统\" --json\n```\n\n---\n\n## 五、深入参考手册与 24 张双语高清图卡索引\n\n- **15 条学习法则完整中英详解与实证数据手册**：[references/15-rules-complete-playbook.md](references/15-rules-complete-playbook.md)\n- **7 天启动表、30 天间隔检索日历、两周微项目与费曼漏洞排查模板**：[references/study-plan-and-diagnostic-templates.md](references/study-plan-and-diagnostic-templates.md)\n- **24 张中英文原版图卡完整索引与画廊（16 中文 + 8 英文原版）**：[references/bilingual-cards-gallery.md](references/bilingual-cards-gallery.md)\n\n---\n\n## 原始出处\n\n- **中文 16 页精编图卡**：`@zhang_baoqing`（鸡毛哥）《怎样学会任何东西》([原推文](https://x.com/zhang_baoqing/status/2137393212423868849))\n- **英文 8 页原版图卡**：`@Kamalkkp20` *Reading it again is not studying — How to Learn Anything in 8 pages* ([引用原推文](https://x.com/Kamalkkp20/status/2137318415325180316))\n",
+      "frontmatter": {
+        "name": "how-to-learn-anything-15",
+        "description": "《怎样学会任何东西》15 条认知科学高效学习法则（How to Learn Anything in 15 Rules）。 完整整合 @zhang_baoqing（鸡毛哥）16 页中文精编知识卡与原推文 @Kamalkkp20《Reading it again is not studying — How to learn anything in 8 pages》8 页英文原版图卡（共 24 张高清双语卡片）、实证研究数据 （Roediger & Karpicke 2006 检索效应、Rohrer 等 2014 交叉练习效应）与纯标准库学习诊断/排期 CLI。 用「主动回忆、间隔复习、交叉练习、费曼精讲、组块记忆、合意难度、即时反馈、范例渐退、两周微项目、睡眠巩固、 单任务专注、破除学习迷思、少量多次与第一周 7 天启动法」彻底替代低效的重读、划线与考前突击。"
+      },
+      "searchable": "how-to-learn-anything-15 怎样学会任何东西：15 条认知科学高效学习法则 (how to learn anything in 15 rules) 《怎样学会任何东西》15 条认知科学高效学习法则（how to learn anything in 15 rules）。 完整整合 @zhang_baoqing（鸡毛哥）16 页中文精编知识卡与原推文 @kamalkkp20《reading it again is not studying — how to learn anything in 8 pages》8 页英文原版图卡（共 24 张高清双语卡片）、实证研究数据 （roediger & karpicke 2006 检索效应、rohrer 等 2014 交叉练习效应）与纯标准库学习诊断/排期 cli。 用「主动回忆、间隔复习、交叉练习、费曼精讲、组块记忆、合意难度、即时反馈、范例渐退、两周微项目、睡眠巩固、 单任务专注、破除学习迷思、少量多次与第一周 7 天启动法」彻底替代低效的重读、划线与考前突击。 学习科学15条 主动回忆 间隔重复 交叉练习  references/15-rules-complete-playbook.md references/bilingual-cards-gallery.md references/study-plan-and-diagnostic-templates.md scripts/learn_anything_cli.py"
+    },
+    {
+      "index": 25,
+      "code": "SK-25",
       "id": "idea-to-story-writers-room",
       "name": "idea-to-story-writers-room",
       "title": "人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室",
@@ -6753,8 +7056,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "idea-to-story-writers-room 人人都是好编剧：从灵光点子到去 ai 味剧本的四步编剧室 interactive hollywood 6-element screenwriting and ai writers' room skill (by eian @eianlu) that transforms a raw spark, dream, or worldbuilding idea into a watertight, anti-ai-slop story or screenplay. enforces director-led creative control across 4 staged roles—brainstorm director (idea coordinate + causal why-probing + 3 genre directions), story architect (robert mckee's 6 elements with therefore/but pressure-cooker progression and genuine crisis dilemma), ruthless script doctor (6-point flaw audit), and scene-by-scene anti-ai-slop drafter (10–12 scene cards + zero emotion-telling / cliché blacklist). trigger when the user wants to turn a spark/brainstorm into a story, build a 6-element plot outline, cure middle-act sag, ruthlessly critique a story outline, or write screenplay/fiction scenes without ai clichés (把点子变成好故事/故事六要素/ai编剧室/毒舌剧本医生/分场大纲/去ai味写作). 编剧室 多agent碰撞 故事孵化  references/01-story-six-elements-and-cases.md references/02-ai-writers-room-prompts-and-anti-slop.md "
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "interdisciplinary-mental-models-50",
       "name": "interdisciplinary-mental-models-50",
       "title": "大跨学科思维模型 · 50 条破局武器 (Interdisciplinary Mental Models)",
@@ -6948,8 +7251,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "interdisciplinary-mental-models-50 大跨学科思维模型 · 50 条破局武器 (interdisciplinary mental models) 大跨学科思维模型 · 50 条破局武器（interdisciplinary mental models: 50 weapons）。 基于 @stanleysobest 10 张高密度典藏信息图（set 02，1680×3120）完整转录与算法化构建： 横跨物理学、棋手博弈论、逆向数学、复利金融、塔勒布反脆弱、奥卡姆极简主义、微观经济学、 贝叶斯概率论、无许可杠杆与系统动力学 10 大跨学科底层模型，凝练为 50 条可执行破局心法。 适用场景：商业定位与职业重大抉择、复杂系统排障、防止先甜后苦决策反噬、资产与时间杠铃配置、 打破信息滞后导致的盲从，以及用量化计算器进行 72 法则、贝叶斯胜率更新与机会成本审校。 思维模型50 跨学科 反脆弱 贝叶斯  references/50-lessons-complete-handbook.md references/decision-workbench-templates.md references/mental-models-50.json references/source-tweet.md scripts/mental_models_cli.py"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -7121,8 +7424,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "muse-beat-cut-anthology",
       "name": "muse-beat-cut-anthology",
       "title": "Muse 百集音乐卡点大合集工作流",
@@ -7374,8 +7677,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-beat-cut-anthology muse 百集音乐卡点大合集工作流 用对话式编程环境（muse + python + ffmpeg）把多季多集系列 ai 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（bpm/首拍/逐拍 rms）、高潮锚点反推切片起点、十朝代双语 ass 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 ai 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 ffmpeg 批渲染流水线时触发。 百集合集 音乐卡点 ffmpeg muse  references/ass-grading-intro-spec.md references/beat-and-slice-engine.md references/source-prompts-and-cases.md scripts/anthology_beat_planner.py"
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "muse-image-prompt-debugging",
       "name": "muse-image-prompt-debugging",
       "title": "Muse 原生出图 5 维对齐与误拦排错工作流 (Muse Image Prompt Debugging)",
@@ -7589,8 +7892,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-image-prompt-debugging muse 原生出图 5 维对齐与误拦排错工作流 (muse image prompt debugging) muse 原生出图 5 维提示词对齐与误拦排错工作流（muse image prompt debugging & 5-factor alignment）。 完整整理 @bigcaiyu（柴主）一晚实测 20+ 张样本总结的 5 条底层出图与过审规律、完整 a/b 实测证据链、 11 张对照样本图与纯标准库提示词诊断/单变量控制排错 cli。 核心方法论：量化数字定比例、场景与道具撑起动作叙事、穿搭加层与浅色/中性词做视觉对冲、 姿势与构图权重优先于规格参数、被误拦后每次仅换一个控制变量并按概率带抽样验证（至少 2 张对照）。 适用于时尚人像、商业视觉、角色设定与写实生活场景在 muse 原生出图中的稳定性调优与提示词排错。 muse生图 过审规律 控制变量 提示词调试  references/controlled-variable-debug-templates.md references/muse-5-rules-empirical-handbook.md references/visual-comparison-gallery.md scripts/muse_prompt_debugger.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "muse-skills-atlas",
       "name": "muse-skills-atlas",
       "title": "Muse 技能与玩法大全 (134 Skills + 21 Plugins Atlas)",
@@ -7712,8 +8015,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-skills-atlas muse 技能与玩法大全 (134 skills + 21 plugins atlas) muse 技能与玩法大全（muse skills & playbooks atlas）：基于 @jasperdai999 整理并核验的 134 条开源 skill + 21 个开源插件（合计 155 项，横跨视频与内容、写作、营销与销售、seo 与 ai 搜索、商业、设计、效率、职业、 日常生活、开发与部署 10 大分类）构建的离线检索库与进阶部署手册。 同时涵盖 4 套高价值实战玩法：192g 显存 mi300x（魔搭/amd）手机端跑 comfyui+wan2.2 短剧、 cloudflare r2 中转 + postflow 住宅网络错峰分发自动化矩阵、museconnect/muse-cli 聊天与终端接入安全规范， 以及 5 天从入门到自动化的渐进路线。 muse大全 155项工具 192g短剧 自动分发  references/advanced-playbooks-192g-and-distribution.md references/catalog-134-skills-and-21-plugins.md references/muse-skills-index.json references/source-article.md scripts/muse_atlas_cli.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -7886,8 +8189,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -8036,8 +8339,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "painterly-3d-oneshot-animation",
       "name": "painterly-3d-oneshot-animation",
       "title": "电影级「三渲二」AI 动画与丝滑一镜到底全流程工作流 (Painterly 2.5D/3D One-Shot Animation)",
@@ -8265,8 +8568,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "painterly-3d-oneshot-animation 电影级「三渲二」ai 动画与丝滑一镜到底全流程工作流 (painterly 2.5d/3d one-shot animation) 电影级「三渲二油画厚涂」ai 动画短片与丝滑一镜到底全流程工作流（painterly 2.5d/3d one-shot animation）。 完整整合 @xinwen2001（星星ai）爆款 46 秒短片《当世界不再刻薄 / less mean, more light》（播放 193k+）全流程复盘、 10 张高清制作图谱（6 种三渲二方向排雷、6 大生图模型同题横评、3:4 主角视觉锚点定妆、3×3 九宫格分镜板）、 6 支实拍视频（完整 46 秒成片 + 5 段 kling 4.5 preview 运镜示范）与纯标准库导演提示词 cli。 涵盖：情绪内核与视觉隐喻设计、midjourney 纯文字防塑料感 4 咒语、`--oref`/`--cref` 锁脸法、 kling 4.5「九宫格分镜板」变相多参法、三大跨场景一镜到底视觉锚点、四段式导演控制结构与冷暖色温镜像闭环。 三渲二厚涂 kling 4.5 九宫格分镜板 一镜到底  references/full-workflow-and-model-benchmark.md references/painterly-prompt-and-director-scripts.md references/visual-and-video-assets-gallery.md scripts/painterly_oneshot_cli.py"
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -8554,8 +8857,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -9154,8 +9457,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -9391,8 +9694,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -9668,8 +9971,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -10103,8 +10406,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -10355,8 +10658,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 39,
-      "code": "SK-39",
+      "index": 40,
+      "code": "SK-40",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -10619,8 +10922,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 40,
-      "code": "SK-40",
+      "index": 41,
+      "code": "SK-41",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -10780,8 +11083,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 41,
-      "code": "SK-41",
+      "index": 42,
+      "code": "SK-42",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -11045,8 +11348,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 42,
-      "code": "SK-42",
+      "index": 43,
+      "code": "SK-43",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -11310,8 +11613,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 43,
-      "code": "SK-43",
+      "index": 44,
+      "code": "SK-44",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -11543,8 +11846,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 44,
-      "code": "SK-44",
+      "index": 45,
+      "code": "SK-45",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -11806,8 +12109,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 45,
-      "code": "SK-45",
+      "index": 46,
+      "code": "SK-46",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -11906,8 +12209,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 46,
-      "code": "SK-46",
+      "index": 47,
+      "code": "SK-47",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -12186,8 +12489,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 47,
-      "code": "SK-47",
+      "index": 48,
+      "code": "SK-48",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -12351,8 +12654,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 48,
-      "code": "SK-48",
+      "index": 49,
+      "code": "SK-49",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -12512,8 +12815,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 49,
-      "code": "SK-49",
+      "index": 50,
+      "code": "SK-50",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
