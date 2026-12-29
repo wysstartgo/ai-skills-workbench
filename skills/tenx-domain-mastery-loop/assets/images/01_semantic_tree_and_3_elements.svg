@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f6f1"/>
+      <stop offset="100%" stop-color="#efeae0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1e293b" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <rect x="36" y="28" width="1128" height="624" rx="18" fill="#ffffff" stroke="#e2dcd0" stroke-width="1.5"/>
+
+  <text x="600" y="78" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#17253d">陌生领域的知识网络架构：语义树 × 三要素</text>
+  <text x="600" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="15" fill="#64748b">先立树干与主枝，再挂树叶细节；从「陈述性知识（是什么）」跃迁至「程序性知识（怎么做）」</text>
+
+  <!-- Card 1: Concept -->
+  <g filter="url(#shadow)">
+    <rect x="72" y="142" width="328" height="316" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="72" y="142" width="328" height="54" rx="14" fill="#1e3a5f"/>
+    <rect x="72" y="176" width="328" height="20" fill="#1e3a5f"/>
+    <text x="236" y="176" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#ffffff">1. 概念（核心思考工具）</text>
+    <text x="96" y="232" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#1e3a5f">好概念的两个硬标准：</text>
+    <text x="96" y="264" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 必要性：具备独立存在的价值</text>
+    <text x="96" y="294" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 准确性：定义清晰，尽可能零歧义</text>
+    <line x1="96" y1="322" x2="376" y2="322" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="96" y="354" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#0f172a">学习本质：</text>
+    <text x="96" y="382" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#475569">对大脑概念进行 新增 / 更新 / 删除</text>
+    <text x="96" y="416" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#0f172a">实践本质：</text>
+    <text x="96" y="440" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#475569">在真实问题中精准调用已有概念</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <path d="M406 300 L432 300" stroke="#b45309" stroke-width="3"/>
+  <polygon points="436,300 426,294 426,306" fill="#b45309"/>
+
+  <!-- Card 2: Relation -->
+  <g filter="url(#shadow)">
+    <rect x="436" y="142" width="328" height="316" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+    <rect x="436" y="142" width="328" height="54" rx="14" fill="#b45309"/>
+    <rect x="436" y="176" width="328" height="20" fill="#b45309"/>
+    <text x="600" y="176" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#ffffff">2. 关系（织就知识网络）</text>
+    <text x="460" y="232" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#92400e">三大关系分析透镜：</text>
+    <text x="460" y="266" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 分类关系：从属、同属、相交</text>
+    <text x="460" y="300" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 比较关系：大小、异同、并列、递进</text>
+    <text x="460" y="334" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 因果相关：因果、相关、无关</text>
+    <line x1="460" y1="362" x2="740" y2="362" stroke="#fde68a" stroke-width="1"/>
+    <text x="460" y="394" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#78350f">孤立知识点 → 互相支撑的解释网络</text>
+    <text x="460" y="424" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#78350f">网络清晰度 = 区分新手与专家的标尺</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <path d="M770 300 L796 300" stroke="#0f766e" stroke-width="3"/>
+  <polygon points="800,300 790,294 790,306" fill="#0f766e"/>
+
+  <!-- Card 3: Process -->
+  <g filter="url(#shadow)">
+    <rect x="800" y="142" width="328" height="316" rx="14" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+    <rect x="800" y="142" width="328" height="54" rx="14" fill="#0f766e"/>
+    <rect x="800" y="176" width="328" height="20" fill="#0f766e"/>
+    <text x="964" y="176" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#ffffff">3. 流程（指导真实行动）</text>
+    <text x="824" y="232" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#115e59">两类认知知识的转化：</text>
+    <text x="824" y="266" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 陈述性知识：知道「是什么」</text>
+    <text x="824" y="298" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#334155">• 程序性知识：知道「如何去做」</text>
+    <line x1="824" y1="326" x2="1104" y2="326" stroke="#99f6e4" stroke-width="1"/>
+    <text x="824" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#134e4a">反例：懂高中物理 ≠ 能当电工</text>
+    <text x="824" y="390" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#134e4a">流程本质：围绕明确目标，对知识</text>
+    <text x="824" y="416" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#134e4a">与行动进行有序组织与实战交付</text>
+  </g>
+
+  <!-- Bottom Accelerator Bar -->
+  <rect x="72" y="492" width="1056" height="122" rx="14" fill="#17253d"/>
+  <text x="600" y="530" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">10 倍速掌握陌生领域的两大加速器</text>
+  <text x="336" y="572" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" fill="#93c5fd">加速器 A · 让知识网络「从无到有」</text>
+  <text x="336" y="596" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#cbd5e1">自上而下搭语义树（经典教材 / AI 梳理核心概念与关系）</text>
+  <line x1="600" y1="546" x2="600" y2="600" stroke="#334155" stroke-width="1.5"/>
+  <text x="864" y="572" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" fill="#fcd34d">加速器 B · 让知识网络「由粗变精」</text>
+  <text x="864" y="596" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#cbd5e1">问题导向实战 + 每日修订「原子概念」目录 + 周期性重构</text>
+</svg>

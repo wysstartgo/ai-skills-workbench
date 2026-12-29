@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f6f1"/>
+      <stop offset="100%" stop-color="#ece8df"/>
+    </linearGradient>
+    <filter id="sh2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg2)"/>
+  <rect x="36" y="28" width="1128" height="624" rx="18" fill="#ffffff" stroke="#e2dcd0" stroke-width="1.5"/>
+
+  <text x="600" y="76" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#17253d">4 步 10 倍速攻克任意陌生领域闭环</text>
+  <text x="600" y="106" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#64748b">问题导向学习：遇到问题 → 针对性学习 → 行动并获取反馈 → 修正认知 → 再次行动</text>
+
+  <!-- Stage 1 -->
+  <g filter="url(#sh2)">
+    <rect x="68" y="140" width="244" height="330" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="110" cy="182" r="20" fill="#1d4ed8"/>
+    <text x="110" y="189" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+    <text x="142" y="189" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#1e3a8a">自上而下</text>
+    <text x="88" y="230" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#1e40af">建立初始语义树框架</text>
+    <text x="88" y="262" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 路径 A：通读 1 本领域</text>
+    <text x="100" y="284" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">最经典教材抓全景</text>
+    <text x="88" y="318" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 路径 B：让 AI 拆解核</text>
+    <text x="100" y="340" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">心概念及相互关系</text>
+    <rect x="88" y="376" width="204" height="72" rx="10" fill="#dbeafe"/>
+    <text x="190" y="405" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">核心产出</text>
+    <text x="190" y="430" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#1e40af">确定优先学哪些主干概念</text>
+  </g>
+
+  <polygon points="332,305 320,297 320,313" fill="#64748b"/>
+
+  <!-- Stage 2 -->
+  <g filter="url(#sh2)">
+    <rect x="340" y="140" width="244" height="330" rx="14" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+    <circle cx="382" cy="182" r="20" fill="#b45309"/>
+    <text x="382" y="189" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2</text>
+    <text x="414" y="189" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#78350f">递归学习</text>
+    <text x="360" y="230" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#92400e">AI 辅助费曼 3–5 轮迭代</text>
+    <text x="360" y="262" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 上轮输出 = 下轮起点</text>
+    <text x="360" y="294" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 用自己的语言重解释</text>
+    <text x="360" y="326" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 发给 AI 找偏差与漏洞</text>
+    <text x="360" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 修正理解后再次解释</text>
+    <rect x="360" y="376" width="204" height="72" rx="10" fill="#fde68a"/>
+    <text x="462" y="405" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#78350f">3–5 轮递归闭环</text>
+    <text x="462" y="430" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#92400e">把模糊概念压实成精准定义</text>
+  </g>
+
+  <polygon points="604,305 592,297 592,313" fill="#64748b"/>
+
+  <!-- Stage 3 -->
+  <g filter="url(#sh2)">
+    <rect x="612" y="140" width="244" height="330" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+    <circle cx="654" cy="182" r="20" fill="#15803d"/>
+    <text x="654" y="189" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="18" font-weight="700" fill="#ffffff">3</text>
+    <text x="686" y="189" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#14532d">主动检索</text>
+    <text x="632" y="230" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#166534">老教授绿茶法则 × AI 防盲看</text>
+    <text x="632" y="262" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 学前先写已有理解（预习）</text>
+    <text x="632" y="294" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 读完/听完立刻合书默写</text>
+    <text x="632" y="326" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 读完 AI 长回复也口述两问：</text>
+    <text x="644" y="352" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#166534">① 主要讲了什么？</text>
+    <rect x="632" y="376" width="204" height="72" rx="10" fill="#dcfce7"/>
+    <text x="734" y="405" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#14532d">铁律前提</text>
+    <text x="734" y="430" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#166534">先自己回忆，再让 AI 纠偏</text>
+  </g>
+
+  <polygon points="876,305 864,297 864,313" fill="#64748b"/>
+
+  <!-- Stage 4 -->
+  <g filter="url(#sh2)">
+    <rect x="884" y="140" width="248" height="330" rx="14" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="1.5"/>
+    <circle cx="926" cy="182" r="20" fill="#be185d"/>
+    <text x="926" y="189" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="18" font-weight="700" fill="#ffffff">4</text>
+    <text x="958" y="189" font-family="-apple-system, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#831843">实践反馈</text>
+    <text x="904" y="230" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#9d174d">「原子概念」目录迭代维护</text>
+    <text x="904" y="262" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 挑真实问题动手解决</text>
+    <text x="904" y="294" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 暴露偏差立刻记录修订</text>
+    <text x="904" y="326" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 每日晚间更新偏差概念</text>
+    <text x="904" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="14" fill="#334155">• 每周/月系统梳理网络</text>
+    <rect x="904" y="376" width="208" height="72" rx="10" fill="#fce7f3"/>
+    <text x="1008" y="405" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#831843">终极准绳</text>
+    <text x="1008" y="430" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#9d174d">知识唯有在使用中才具价值</text>
+  </g>
+
+  <!-- Bottom Return Loop -->
+  <rect x="68" y="504" width="1064" height="106" rx="14" fill="#1e293b"/>
+  <text x="600" y="544" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">每日 · 每周 · 每月「原子概念」知识网络演进节律</text>
+  <text x="600" y="582" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#cbd5e1">当日实践暴露偏差 → 晚间更新「原子概念」词条 → 每周/每月重构核心关系网 → 下一次遇到新问题调用速度提升 10 倍</text>
+</svg>

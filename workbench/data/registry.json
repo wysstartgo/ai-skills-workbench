@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T13:17:55Z",
+  "generated_at": "2026-12-29T13:44:06Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 51,
+    "total_skills": 52,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 256,
-    "total_scripts": 55,
-    "total_images": 687,
-    "total_zip_bytes": 204560159,
-    "total_zip_human": "195.08 MB"
+    "total_refs": 259,
+    "total_scripts": 56,
+    "total_images": 690,
+    "total_zip_bytes": 204628135,
+    "total_zip_human": "195.15 MB"
   },
   "categories": [
     {
@@ -11802,6 +11802,137 @@
     {
       "index": 45,
       "code": "SK-45",
+      "id": "tenx-domain-mastery-loop",
+      "name": "tenx-domain-mastery-loop",
+      "title": "如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)",
+      "description": "《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x Domain Mastery Loop）。 完整整理 @yzn_apple（Wangwang Yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」CLI。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → AI 辅助 3–5 轮递归费曼 → 含 AI 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。",
+      "category": "cognition-parenting",
+      "tags": [
+        "10倍速学习",
+        "语义树三要素",
+        "AI递归费曼",
+        "原子概念库"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/tenx-domain-mastery-loop",
+        "skill_md": "skills/tenx-domain-mastery-loop/SKILL.md",
+        "zip": "dist/tenx-domain-mastery-loop.zip"
+      },
+      "stats": {
+        "total_files": 8,
+        "refs": 3,
+        "scripts": 1,
+        "images": 3,
+        "zip_bytes": 67976,
+        "zip_human": "66.4 KB"
+      },
+      "cover_image": "assets/images/00_cover.jpg",
+      "images": [
+        "assets/images/00_cover.jpg",
+        "assets/images/01_semantic_tree_and_3_elements.svg",
+        "assets/images/02_4stage_10x_mastery_loop.svg"
+      ],
+      "refs": [
+        "references/10x-learning-architecture-handbook.md",
+        "references/ai-prompts-and-atomic-concept-templates.md",
+        "references/visual-architecture-guide.md"
+      ],
+      "scripts": [
+        "scripts/tenx_mastery_cli.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/tenx-domain-mastery-loop/SKILL.md",
+          "kind": "doc",
+          "size": 7699,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover.jpg",
+          "repo_path": "skills/tenx-domain-mastery-loop/assets/images/00_cover.jpg",
+          "kind": "image",
+          "size": 46837,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_semantic_tree_and_3_elements.svg",
+          "repo_path": "skills/tenx-domain-mastery-loop/assets/images/01_semantic_tree_and_3_elements.svg",
+          "kind": "image",
+          "size": 7444,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_4stage_10x_mastery_loop.svg",
+          "repo_path": "skills/tenx-domain-mastery-loop/assets/images/02_4stage_10x_mastery_loop.svg",
+          "kind": "image",
+          "size": 8643,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/10x-learning-architecture-handbook.md",
+          "repo_path": "skills/tenx-domain-mastery-loop/references/10x-learning-architecture-handbook.md",
+          "kind": "doc",
+          "size": 6575,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/ai-prompts-and-atomic-concept-templates.md",
+          "repo_path": "skills/tenx-domain-mastery-loop/references/ai-prompts-and-atomic-concept-templates.md",
+          "kind": "doc",
+          "size": 3423,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/visual-architecture-guide.md",
+          "repo_path": "skills/tenx-domain-mastery-loop/references/visual-architecture-guide.md",
+          "kind": "doc",
+          "size": 1003,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/tenx_mastery_cli.py",
+          "repo_path": "skills/tenx-domain-mastery-loop/scripts/tenx_mastery_cli.py",
+          "kind": "script",
+          "size": 13409,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、学习一个陌生领域，本质上在学哪三样东西？"
+        },
+        {
+          "level": 2,
+          "text": "二、4 步 10 倍速攻克任意陌生领域闭环"
+        },
+        {
+          "level": 2,
+          "text": "三、本地语义树拆解、AI 递归费曼与「原子概念库」CLI（纯标准库，支持 `--json`）"
+        },
+        {
+          "level": 2,
+          "text": "四、深入参考文档与结构图谱"
+        },
+        {
+          "level": 2,
+          "text": "原始出处"
+        }
+      ],
+      "markdown": "# 如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)\n\n> **核心破局结论**：很多人想转行、做副业、学 AI 却长期困在原地，并不是理解得慢，而是犯了两个根本错误——**① 一上来就抠树叶细节而没有语义树结构；② 沿用学校“理解知识点就结束”的应试习惯，而不是为了解决真实问题去使用知识。**\n>\n> **成人真正高效的学习回路**：`遇到问题 → 针对性学习 → 行动并获取反馈 → 修正认知 → 再次行动`（不要为了学习而寻找问题，而要为了解决问题去学习）。\n\n![如何10倍速学习封面](assets/images/00_cover.jpg)\n\n---\n\n## 一、学习一个陌生领域，本质上在学哪三样东西？\n\n衡量新手与专家的标尺从来不是“在这个领域待了几年”，而是**大脑里的知识网络是否清晰**。任何领域都可抽象为 3 个基本要素：\n\n| 要素 | 核心定义与评判标准 | 对学习与实战的意义 |\n| :--- | :--- | :--- |\n| **1. 概念（思考工具）** | 好概念必须同时满足：**① 必要性**（有独立存在价值）；**② 准确性**（描述清晰、尽量零歧义） | 学习 = 对大脑概念做**新增 / 更新 / 删除**；实践 = 调用已有概念 |\n| **2. 关系（织就网络）** | 从三大透镜建立连接：**① 分类关系**（从属/同属/相交）；**② 比较关系**（大小/异同/并列/递进）；**③ 因果与相关**（因果/相关/无关） | 把孤立知识点织成能解释世界的知识网络 |\n| **3. 流程（落地行动）** | 完成从**陈述性知识**（Declarative：知道是什么）到**程序性知识**（Procedural：知道如何去做）的转化 | 围绕目标有序组织知识与行动（懂高中物理 $\\neq$ 能当电工） |\n\n![陌生领域知识网络架构：语义树与三要素](assets/images/01_semantic_tree_and_3_elements.svg)\n\n---\n\n## 二、4 步 10 倍速攻克任意陌生领域闭环\n\n想把掌握速度提 10 倍，只需加速两件事：**让知识网络从无到有** + **在实践中让网络由粗变精**。\n\n| 阶段 | 核心执行方法 | AI 时代关键增效规则 |\n| :--- | :--- | :--- |\n| **Step 1 · 自上而下** | 围绕明确目标（学 AI / 转产品 / 做副业）建初始框架：① 通读 1 本最经典教材；或 ② 让 AI 识别核心概念与关系 | 唯一核心目的：**确定优先学哪些主干知识**，绝不从第一个碰到的细节盲目啃起 |\n| **Step 2 · 递归学习（3–5 轮）** | 借用编程「递归」思路，把上一轮解释作为下一轮起点：`理解概念 → 用自己的语言解释 → 发现偏差 → 修正理解 → 再次解释` | 每轮把**自己写好的理解**发给 AI 帮挑偏差和漏洞，经 **3–5 轮**即可把模糊概念压实 |\n| **Step 3 · 主动检索（老教授绿茶法则）** | 学前先写已有理解（预习）；读完书、听完课立刻合书默写或口述两问：**① 它主要讲了什么？② 对我最重要的两点是什么？** | **AI 聊天防盲看铁律**：先自己回忆再让 AI 纠偏；把每段 AI 长回复当文章读，读完立刻口述两问，避免陷入无休止翻聊天记录 |\n| **Step 4 · 实践反馈与「原子概念」目录** | 选一个真实问题动手解决，用实践暴露隐性理解偏差 | 建专门目录 **`原子概念`**：① **每日晚间**更新当天发现有偏差的概念；② **每周/每月**系统梳理重构核心知识网络 |\n\n![4步10倍速攻克陌生领域闭环](assets/images/02_4stage_10x_mastery_loop.svg)\n\n---\n\n## 三、本地语义树拆解、AI 递归费曼与「原子概念库」CLI（纯标准库，支持 `--json`）\n\n脚本路径：[scripts/tenx_mastery_cli.py](scripts/tenx_mastery_cli.py)\n\n```bash\n# 1. 为任意陌生领域生成「自上而下语义树 + 三大关系透镜」AI 提问模板（Step 1）\npython3 scripts/tenx_mastery_cli.py domain-tree \\\n  --domain \"AI 产品经理\" \\\n  --real-problem \"从 0 到 1 规划并上线一个 AI 个人知识库 MVP\" --json\n\n# 2. 生成第 N 轮（1–5 轮）「AI 递归费曼纠偏」提示词（先交自己的解释，禁止 AI 替答）（Step 2）\npython3 scripts/tenx_mastery_cli.py recursive-prompt \\\n  --concept \"陈述性知识与程序性知识\" \\\n  --round 1 \\\n  --my-explanation \"陈述性知识是背下来的定义，程序性知识是真干活时的操作步骤\" --json\n\n# 3. 读完书/文章/AI 长回复后执行「两问主动检索卡」自检（Step 3）\npython3 scripts/tenx_mastery_cli.py recall-check \\\n  --source-title \"与 AI 讨论 RAG 召回率优化\" \\\n  --main-point \"召回率瓶颈常出在切块粒度与混合检索权重，而非单纯换大模型\" \\\n  --top-two \"1.先做语义+BM25混合检索;2.用真实badcase建立回归评估集\" \\\n  --next-action \"今天下午抽取 30 条线上失败 query 跑一遍 BM25 对比实验\" --json\n\n# 4. 维护本地「原子概念」目录（新增/修订版本记录 + 每日/每周复盘清单）（Step 4）\npython3 scripts/tenx_mastery_cli.py atomic-concept \\\n  --dir /tmp/atomic_concepts \\\n  --action upsert \\\n  --name \"语义树\" \\\n  --necessity \"区分主干原理与枝叶细节，防止陷入无抓手的细节泥潭\" \\\n  --definition \"将陌生领域按基础原理(树干)→核心模块(主枝)→具体细节(树叶)分层组织的认知结构\" \\\n  --relations \"分类:认知结构; 比较:优于线性逐页啃书; 因果:无树干则树叶无处依附易遗忘\" \\\n  --revision-note \"实战中发现先用 AI 抽核心概念和因果关系比纯看目录快 3 倍\" --json\n\n# 5. 将静态概念转化为「问题 → 学习 → 行动 → 反馈 → 修正」程序性行动清单\npython3 scripts/tenx_mastery_cli.py convert-procedural \\\n  --concept \"主动检索（Active Recall）\" \\\n  --goal \"彻底戒掉看完 AI 回复转头就忘、反复翻聊天记录的坏习惯\" --json\n```\n\n---\n\n## 四、深入参考文档与结构图谱\n\n- **全文完整深度架构手册（含马斯克语义树、老教授绿茶故事与四步闭环详解）**：[references/10x-learning-architecture-handbook.md](references/10x-learning-architecture-handbook.md)\n- **AI 协作 Prompt 模板集与「原子概念」目录规范**：[references/ai-prompts-and-atomic-concept-templates.md](references/ai-prompts-and-atomic-concept-templates.md)\n- **封面与 2 张知识结构可视化架构图说明**：[references/visual-architecture-guide.md](references/visual-architecture-guide.md)\n\n---\n\n## 原始出处\n\n- **作者**：`@yzn_apple`（Wangwang Yang）\n- **原推文**：[x.com/yzn_apple/status/2137754490514370964](https://x.com/yzn_apple/status/2137754490514370964)\n- **原文长文**：[《如何10倍速学习，几乎任何东西》](https://x.com/i/article/2137750597470392320)\n",
+      "frontmatter": {
+        "name": "tenx-domain-mastery-loop",
+        "description": "《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x Domain Mastery Loop）。 完整整理 @yzn_apple（Wangwang Yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」CLI。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → AI 辅助 3–5 轮递归费曼 → 含 AI 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。"
+      },
+      "searchable": "tenx-domain-mastery-loop 如何 10 倍速掌握陌生领域：语义树 × ai 递归 × 原子概念实战系统 (10x domain mastery loop) 《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x domain mastery loop）。 完整整理 @yzn_apple（wangwang yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」cli。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → ai 辅助 3–5 轮递归费曼 → 含 ai 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。 10倍速学习 语义树三要素 ai递归费曼 原子概念库  references/10x-learning-architecture-handbook.md references/ai-prompts-and-atomic-concept-templates.md references/visual-architecture-guide.md scripts/tenx_mastery_cli.py"
+    },
+    {
+      "index": 46,
+      "code": "SK-46",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -12033,8 +12164,8 @@
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 46,
-      "code": "SK-46",
+      "index": 47,
+      "code": "SK-47",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -12296,8 +12427,8 @@
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 47,
-      "code": "SK-47",
+      "index": 48,
+      "code": "SK-48",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -12396,8 +12527,8 @@
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 48,
-      "code": "SK-48",
+      "index": 49,
+      "code": "SK-49",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -12676,8 +12807,8 @@
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 49,
-      "code": "SK-49",
+      "index": 50,
+      "code": "SK-50",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -12841,8 +12972,8 @@
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 50,
-      "code": "SK-50",
+      "index": 51,
+      "code": "SK-51",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -13002,8 +13133,8 @@
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 51,
-      "code": "SK-51",
+      "index": 52,
+      "code": "SK-52",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",

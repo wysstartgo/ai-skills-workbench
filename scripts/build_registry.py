@@ -112,6 +112,7 @@ SKILL_CATEGORY_MAP = {
     "painterly-3d-oneshot-animation": "video-cinema",
     "how-to-learn-anything-15": "cognition-parenting",
     "addictive-learning-neuro-architecture": "cognition-parenting",
+    "tenx-domain-mastery-loop": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -166,6 +167,7 @@ SKILL_TAGS_MAP = {
     "painterly-3d-oneshot-animation": ["三渲二厚涂", "Kling 4.5", "九宫格分镜板", "一镜到底"],
     "how-to-learn-anything-15": ["学习科学15条", "主动回忆", "间隔重复", "交叉练习"],
     "addictive-learning-neuro-architecture": ["上瘾式学习", "多巴胺飞轮", "70/30心流", "外置大脑"],
+    "tenx-domain-mastery-loop": ["10倍速学习", "语义树三要素", "AI递归费曼", "原子概念库"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
