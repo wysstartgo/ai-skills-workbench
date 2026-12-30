@@ -113,6 +113,7 @@ SKILL_CATEGORY_MAP = {
     "how-to-learn-anything-15": "cognition-parenting",
     "addictive-learning-neuro-architecture": "cognition-parenting",
     "tenx-domain-mastery-loop": "cognition-parenting",
+    "socratic-ai-thinking": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -168,6 +169,7 @@ SKILL_TAGS_MAP = {
     "how-to-learn-anything-15": ["学习科学15条", "主动回忆", "间隔重复", "交叉练习"],
     "addictive-learning-neuro-architecture": ["上瘾式学习", "多巴胺飞轮", "70/30心流", "外置大脑"],
     "tenx-domain-mastery-loop": ["10倍速学习", "语义树三要素", "AI递归费曼", "原子概念库"],
+    "socratic-ai-thinking": ["苏格拉底提问", "反AI谄媚", "六类追问", "每日思考仪式"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
