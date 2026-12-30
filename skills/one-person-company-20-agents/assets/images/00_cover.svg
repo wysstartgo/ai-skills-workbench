@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <rect x="28" y="24" width="1144" height="632" rx="18" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="600" y="76" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="30" font-weight="800" fill="#f8fafc">一人公司 · 20 个 AI 员工完整组织架构</text>
+  <text x="600" y="108" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" fill="#94a3b8">5 大职能部门 × 20 套即用型 Agent 蓝图（含完整提示词、运行频率、连接工具与人类审批门禁）</text>
+
+  <!-- Dept 1 -->
+  <rect x="52" y="138" width="208" height="390" rx="12" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="52" y="138" width="208" height="44" rx="12" fill="#1d4ed8"/>
+  <rect x="52" y="164" width="208" height="18" fill="#1d4ed8"/>
+  <text x="156" y="167" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#ffffff">一、管好你的工作</text>
+  <text x="70" y="218" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#93c5fd">01 幕僚长</text>
+  <text x="70" y="240" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">每日三件拍板事 + 草稿</text>
+  <text x="70" y="288" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#93c5fd">02 会议军师</text>
+  <text x="70" y="310" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">会前诉求简报与开场问</text>
+  <text x="70" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#93c5fd">03 承诺守卫</text>
+  <text x="70" y="380" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">双向承诺台账与催办草稿</text>
+  <text x="70" y="428" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#93c5fd">04 流程撰写员</text>
+  <text x="70" y="450" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">录屏转 SOP 标出 AI 代跑步</text>
+
+  <!-- Dept 2 -->
+  <rect x="274" y="138" width="208" height="390" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="274" y="138" width="208" height="44" rx="12" fill="#047857"/>
+  <rect x="274" y="164" width="208" height="18" fill="#047857"/>
+  <text x="378" y="167" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#ffffff">二、做大生意</text>
+  <text x="292" y="218" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">05 竞对观察员</text>
+  <text x="292" y="240" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">每周盯价/招聘/口碑变动</text>
+  <text x="292" y="288" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">06 客户倾听者</text>
+  <text x="292" y="310" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">工单评价归因排最急修复</text>
+  <text x="292" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">07 线索研究员</text>
+  <text x="292" y="380" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">每周 10 家强信号客户+首信</text>
+  <text x="292" y="428" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">08 交易教练</text>
+  <text x="292" y="450" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">0-100 分抢救快凉商机</text>
+
+  <!-- Dept 3 -->
+  <rect x="496" y="138" width="208" height="390" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="496" y="138" width="208" height="44" rx="12" fill="#b45309"/>
+  <rect x="496" y="164" width="208" height="18" fill="#b45309"/>
+  <text x="600" y="167" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#ffffff">三、想得更好</text>
+  <text x="514" y="218" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#fcd34d">09 研究分析师</text>
+  <text x="514" y="240" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">8+ 原始信源正反辩论定级</text>
+  <text x="514" y="288" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#fcd34d">10 红队</text>
+  <text x="514" y="310" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">攻破沉船假设+2周低价试错</text>
+  <text x="514" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#fcd34d">11 决策日志</text>
+  <text x="514" y="380" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">90 天后回访校准判断偏差</text>
+  <text x="514" y="428" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#fcd34d">12 私人导师</text>
+  <text x="514" y="450" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">4周每天20分钟+2/6/14回测</text>
+
+  <!-- Dept 4 -->
+  <rect x="718" y="138" width="208" height="390" rx="12" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="718" y="138" width="208" height="44" rx="12" fill="#6d28d9"/>
+  <rect x="718" y="164" width="208" height="18" fill="#6d28d9"/>
+  <text x="822" y="167" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#ffffff">四、做东西</text>
+  <text x="736" y="218" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#c4b5fd">13 内容工作室</text>
+  <text x="736" y="240" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">10 分钟语音产一周 5 作品</text>
+  <text x="736" y="288" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#c4b5fd">14 应用构建者</text>
+  <text x="736" y="310" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">先立 5-10 验收项循环修通</text>
+  <text x="736" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#c4b5fd">15 Agent 教练</text>
+  <text x="736" y="380" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">提炼你的每次纠错成新规则</text>
+  <text x="736" y="428" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#c4b5fd">16 数据分析师</text>
+  <text x="736" y="450" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">找拐点异动验因给唯一动作</text>
+
+  <!-- Dept 5 -->
+  <rect x="940" y="138" width="208" height="390" rx="12" fill="#1e293b" stroke="#ec4899" stroke-width="1.5"/>
+  <rect x="940" y="138" width="208" height="44" rx="12" fill="#be185d"/>
+  <rect x="940" y="164" width="208" height="18" fill="#be185d"/>
+  <text x="1044" y="167" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#ffffff">五、保护自己</text>
+  <text x="958" y="218" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#f9a8d4">17 财务主管</text>
+  <text x="958" y="240" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">13 周现金预警与 3 种缓解法</text>
+  <text x="958" y="288" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#f9a8d4">18 合同阅读员</text>
+  <text x="958" y="310" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">签前排 5 大高危条款与改法</text>
+  <text x="958" y="358" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#f9a8d4">19 职业 Agent</text>
+  <text x="958" y="380" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">30 招聘比对+2周补齐项目</text>
+  <text x="958" y="428" font-family="-apple-system, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#f9a8d4">20 质量控制员</text>
+  <text x="958" y="450" font-family="-apple-system, PingFang SC, sans-serif" font-size="12" fill="#cbd5e1">溯源核查其余 19 员工成品</text>
+
+  <!-- Bottom Meta-Orchestrator Banner -->
+  <rect x="52" y="550" width="1096" height="82" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="600" y="584" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#38bdf8">落地黄金原则：别一口气搭 20 个！用「AI 团队负责人」挑出对你价值最高的 Top 5，先跑通第 1 个</text>
+  <text x="600" y="612" text-anchor="middle" font-family="-apple-system, PingFang SC, sans-serif" font-size="13" fill="#94a3b8">源作者：@alex_prompter（英文原版 20 卡） × 中文精编与团队负责人工作流：@Tanghulu188（夏木GROW · 中文 20 卡）</text>
+</svg>
