@@ -115,6 +115,7 @@ SKILL_CATEGORY_MAP = {
     "tenx-domain-mastery-loop": "cognition-parenting",
     "socratic-ai-thinking": "cognition-parenting",
     "one-person-company-20-agents": "engineering-ui",
+    "focus-science-8-rules": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -172,6 +173,7 @@ SKILL_TAGS_MAP = {
     "tenx-domain-mastery-loop": ["10倍速学习", "语义树三要素", "AI递归费曼", "原子概念库"],
     "socratic-ai-thinking": ["苏格拉底提问", "反AI谄媚", "六类追问", "每日思考仪式"],
     "one-person-company-20-agents": ["一人公司", "20个AI员工", "Agent提示词库", "流程自动化"],
+    "focus-science-8-rules": ["专注力科学", "注意力残留", "如果那么计划", "睡眠债"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
