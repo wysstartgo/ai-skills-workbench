@@ -1,0 +1,94 @@
+[
+  {
+    "action": "W 划到码头",
+    "t": 854.2099999993875,
+    "z": 68.3,
+    "goal": "湖底先敲了两下",
+    "hint": "",
+    "queue": false,
+    "answered": false,
+    "settled": false,
+    "events": [
+      [
+        14.358333333333158,
+        "clawReply"
+      ],
+      [
+        14.924999999999793,
+        "clawReply"
+      ]
+    ]
+  },
+  {
+    "action": "E 提前交付，等 5 秒",
+    "t": 859.209999999383,
+    "z": 68.3,
+    "goal": "湖底先敲了两下",
+    "hint": "",
+    "queue": true,
+    "answered": false,
+    "settled": false,
+    "events": [
+      [
+        14.358333333333158,
+        "clawReply"
+      ],
+      [
+        14.924999999999793,
+        "clawReply"
+      ]
+    ]
+  },
+  {
+    "action": "J 回一声，等 0.5 秒",
+    "t": 859.7099999993825,
+    "z": 68.3,
+    "goal": "橡果港 · 把消息带给栗栗",
+    "hint": "E  交付并领取赏金",
+    "queue": true,
+    "answered": true,
+    "settled": false,
+    "events": [
+      [
+        14.358333333333158,
+        "clawReply"
+      ],
+      [
+        14.924999999999793,
+        "clawReply"
+      ],
+      [
+        23.21666666666599,
+        "tinCall"
+      ]
+    ]
+  },
+  {
+    "action": "不再按键，再等 0.6 秒",
+    "t": 860.309999999382,
+    "z": 68.3,
+    "goal": "湖底的回声 · 已结清",
+    "hint": "E  查看下一张委托",
+    "queue": false,
+    "answered": true,
+    "settled": true,
+    "events": [
+      [
+        14.358333333333158,
+        "clawReply"
+      ],
+      [
+        14.924999999999793,
+        "clawReply"
+      ],
+      [
+        23.21666666666599,
+        "tinCall"
+      ],
+      [
+        23.924999999999283,
+        "success"
+      ]
+    ]
+  }
+]

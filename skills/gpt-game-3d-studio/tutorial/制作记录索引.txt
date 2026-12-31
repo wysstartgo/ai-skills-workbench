@@ -1,0 +1,30 @@
+《拾迹之旅》制作记录与画面来源
+
+按本次发布稿的素材文件名前两位编号。媒体、源码和账号信息分开处理。本包只附文章使用的画面、随文版 Skill、选定脚本与数据，未打包游戏工程、账号信息或聊天原件。对话摘句逐句核验，另见原话核对表.txt。27 条实操指令是为读者重写的用法示例。
+
+开篇　00–01
+封面取自花溪。正式片为 Launch-Fourteenth 的 V14《乘浪》60 秒分享版。剪辑记录见乘浪-逐镜剪辑表.csv，按原项目 review/plan.json 整理。
+
+第 1–3 章　35、05
+剧本修订见 ThirdKnock/ZH.srt、LakeEcho/ZH.srt、Audit/V402/Design.md 和 Results.md。35 是早期先导片《第三声》前 14.9 秒。暗号见 trace409/echo-knock.js 和两敲一答-实测.json。松脂、铜籽与水轮见 trace409/quest.js、river.js、curios382.js。
+复用资产见 Audit/origins.md。早期本地提交 d55af80、e9a88ec、7e101d9，依次为人物河岸、浮力水流和相遇事件。13.1.1 实机取自 Audit/V1311/HD-open9.4.jpg。39.4 的结算标题与先导片、12 月 27 日改名讨论以及 40.1 至 40.3 的实机报告共同支撑故事段落。
+
+第 4 章　06、14、43、44
+43、44 分别取自 Audit/V381/clay/bay.jpg 和 Audit/V381/revised/bay.jpg，数据见花溪构图.json 的 bay。
+06 为早期概念图，07 为玩家机位。12 是两版 Tripo 查看器保存的设计定稿。14 是写作时用官网相同的 adventurer.glb 补拍，原始整套女主设定图未找全。
+
+第 5–6 章　12、16、15、17、18、19、46、21
+两套查看器 artifacts/TripoV2、TripoV3 内置四张定稿均逐字节相同。16 为本次从 V3 模型查看器补拍的 8 秒旋转展示，17 取自 Audit/V360/tripo/profile.jpg。两版的网格及文件字节数见 Tripo-双版本检查.json 和桨的贴图占用.json。模型接入见 trace409/rue.js、tripo-v3.js。历史生成参数及账单不完整，本次没有重新提交付费建模。
+握桨记录见 32.1 时的骨架检查。15 是项目早期 Tripo 资产预览。18、19 是 Audit/V320/grip 内第 938 帧的动作隔离检查。步态来自旧角色 walk，详见 tools/donor92.mjs 和 tools/bake92.mjs，游泳和握桨据 trace409/diver.js、paddle.js。46 是 Audit/V403/journey/forkLight.jpg。灯街路线与背锁计时见  sounding.js、lantern-street.js、abyss.js。21 为 Audit/V4091/dive/claw1Warn.jpg。战斗阶段据 trace409/palace-guide.js、claw389.js、echo-knock.js 核对。
+
+第 7 章　09、10、11、22–24、07、27–28、31–32
+09、10、11 分别是 Audit/V405/beforeReview、V405/review 与 V406/review 的 31740.jpg。同一回放时刻，保留各版实际相机。22–24 为 Audit/V405/beforeReview、V407/review、V408/review 的 answerHome.jpg。水面、光影、远山分区见 V405 至 V408 的 Results.md。27–28 为 38.5 与 38.6 的近景，参见 Audit/V386/Results.md。
+31–32 来自 12 月 28 日剪片会话，分别为 Launch-Ninth/work/old-843、new-843。两位乘客细节见当日 10:26–10:42 的反馈与检查。
+
+第 8–13 章及结尾　45、41、42、36、38、47、39、40
+45 是两敲一答历史测试报告。47 是正式片从第 236 帧到第 360 帧的无声节选。三镜逐帧机位来自 work/cut 下的 wave、minnow、race 三份 take.json。41、42 来自正式版飞瀑峡谷的 A、C 两次按键对照，详见 09 章脚本目录内的复测说明。
+ThirdKnock/README.md 与 ZH.srt 记录 45 秒版配音、音乐和暗号。36 为听音。V40.2 自评见 Audit/V402/Results.md，低氧与螺号见 Audit/V403/Results.md 和复测数据。双评审为事后总结的 Skill 规则。38 为 Launch-Twelfth 的 16.1 秒节选。39 为 Launch-Fourteenth/review/shots.jpg，时长和音轨见该版 README。40 为 40.9.1 尾声提前交付等待五秒的实际结果。线上版本标识与独立重建比对见官网版本.txt。
+
+六段性能比较和返港最长帧间隔见 Audit/V4091/Results.md 的最终相邻两轮。三条路线的实机通关记录见 Audit/V403/Results.md。声音和成片数据据 Launch-Fourteenth/README.md 与剪辑表核对。
+
+113 个底包分块按 tools/vercel4091/manifest.json 统计，更新与还原方式据 build.cjs 和工程 README。附件中的 ART.md、PROJECT.md、输入记录格式与关卡表均按复做场景编写。

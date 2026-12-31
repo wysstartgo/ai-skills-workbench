@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Game 3D Studio 7.0"
+  short_description: "从一句创意制作原创 3D 游戏与实机预告，逐章试玩、对照和修订"
+  default_prompt: "用 $gpt-game-3d-studio 制作原创 3D 游戏。以《拾迹之旅》为品质参考，设计自己的世界和玩法。先做概念图和可玩场景，实测、对照、修复、拍摄预告，按 9.5 分双评审规则交付。"

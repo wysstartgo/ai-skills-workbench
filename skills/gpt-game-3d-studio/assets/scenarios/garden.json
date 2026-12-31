@@ -1,0 +1,9 @@
+{
+  "genre":"garden","title":"风车果园","subtitle":"WINDMILL","idea":"安排灌溉与集市日，在有限的季节里收获果实。","ending":"最后一筐果实送到了风车小镇。",
+  "filmHeight":1080,
+  "levels":[
+    {"name":"晨露","sequence":"~+~$+~$","goal":3},
+    {"name":"晴丘","sequence":"-+~$+-~$","goal":4},
+    {"name":"丰收节","sequence":"~+-$~+-+$--$","goal":5}
+  ]
+}

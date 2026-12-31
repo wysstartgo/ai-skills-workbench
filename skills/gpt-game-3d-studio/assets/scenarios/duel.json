@@ -1,0 +1,9 @@
+{
+  "genre":"duel","title":"铸火擂台","subtitle":"EMBER RING","idea":"读懂铜甲守卫的预兆，招架蓄力，抓住破绽。","ending":"守卫收起战锤，向你行礼。",
+  "filmHeight":1080,
+  "levels":[
+    {"name":"见习","sequence":"!!o!-o","goal":6},
+    {"name":"熔炉","sequence":"!-!o!!o!","goal":9},
+    {"name":"守门人","sequence":"!!-o!!o!-o","goal":13}
+  ]
+}

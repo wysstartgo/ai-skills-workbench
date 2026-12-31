@@ -1,0 +1,23 @@
+{
+  "score": {
+    "LUFS": -15.6,
+    "peak": -4.2,
+    "LRA": 8.6
+  },
+  "effects": {
+    "LUFS": -29.5,
+    "peak": -2.8,
+    "LRA": 19.5
+  },
+  "mix": {
+    "LUFS": -15.4,
+    "peak": -2.2,
+    "LRA": 5.6
+  },
+  "aac": {
+    "LUFS": -15.4,
+    "peak": -2.3,
+    "LRA": 5.6
+  },
+  "duration": 60
+}

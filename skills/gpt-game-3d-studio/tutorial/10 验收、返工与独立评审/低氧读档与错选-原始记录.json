@@ -1,0 +1,142 @@
+{
+  "402": {
+    "scan": {
+      "overlaps": 6045,
+      "wrong": 3032
+    },
+    "choice": {
+      "ranges": [
+        4.5,
+        2.02,
+        1.2
+      ],
+      "hint": "E　把耳朵贴近这只螺号　·　G 再听",
+      "correct": false
+    },
+    "oxygen": {
+      "before": 0.5416666666751202,
+      "live": 0.508333333341787,
+      "ok": true,
+      "after": 0,
+      "deathsIn10s": 5
+    },
+    "jump-6": false,
+    "jump0": true,
+    "jump6": true,
+    "earlyLatch": false,
+    "gear": [
+      {
+        "lead": 0,
+        "pad": 1,
+        "x": -2.92,
+        "recover": false
+      },
+      {
+        "lead": 6,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 12,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 18,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 24,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 30,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 40,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      }
+    ]
+  },
+  "403": {
+    "scan": {
+      "overlaps": 6045,
+      "wrong": 0
+    },
+    "choice": {
+      "ranges": [
+        4.5,
+        2.02,
+        1.2
+      ],
+      "hint": "E　听右侧螺号　·　1 颗珍珠　·　G 再听",
+      "correct": true
+    },
+    "oxygen": {
+      "before": 0.5416666666751202,
+      "live": 0.508333333341787,
+      "ok": true,
+      "after": 28.125000000000448,
+      "deathsIn10s": 1
+    },
+    "jump-6": true,
+    "jump0": true,
+    "jump6": true,
+    "earlyLatch": true,
+    "gear": [
+      {
+        "lead": 0,
+        "pad": 1,
+        "x": -2.92,
+        "recover": false
+      },
+      {
+        "lead": 6,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 12,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 18,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 24,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 30,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      },
+      {
+        "lead": 40,
+        "pad": 1,
+        "x": -3.12,
+        "recover": false
+      }
+    ]
+  }
+}

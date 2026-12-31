@@ -1,0 +1,22 @@
+{
+  "03-Oar.glb": {
+    "file_bytes": 7156836,
+    "image_buffer_view_bytes": [
+      1091377,
+      433797,
+      4147313
+    ],
+    "total_image_bytes": 5672487,
+    "image_share": 0.7926
+  },
+  "oar.glb": {
+    "file_bytes": 5961260,
+    "image_buffer_view_bytes": [
+      1091377,
+      433797,
+      4147313
+    ],
+    "total_image_bytes": 5672487,
+    "image_share": 0.95156
+  }
+}

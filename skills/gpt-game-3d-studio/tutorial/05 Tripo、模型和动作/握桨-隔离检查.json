@@ -1,0 +1,25 @@
+{
+  "height": 1.6087167887669782,
+  "seconds": 53,
+  "locked": 2065,
+  "lockedSeconds": 34.416666666666664,
+  "left": 7.68309472565151e-8,
+  "right": 8.400474765935992e-8,
+  "elbowStep": 0.025881050934446693,
+  "ankleStep": 0.00002869646831610294,
+  "wristBendDeg": [
+    32.61892466645066,
+    44.84453138659316
+  ],
+  "rimMin": 0.012966532012870957,
+  "bodyMin": 0.07665756193031806,
+  "transferFrames": 15,
+  "transferBodyMin": 0.004936784772568481,
+  "transferDriveGrip": 0.004540043036659172,
+  "wet": 726,
+  "underWater": 726,
+  "railFrames": 165,
+  "railWorst": 0.0032738851488296554,
+  "elbowStepAll": 0.07427907024148507,
+  "ankleStepAll": 0.00018914415971643466
+}

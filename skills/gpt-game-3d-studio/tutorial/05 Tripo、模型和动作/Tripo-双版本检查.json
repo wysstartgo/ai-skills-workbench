@@ -1,0 +1,126 @@
+{
+  "TripoV2/01-Boat.glb": {
+    "file": "01-Boat.glb",
+    "bytes": 15762152,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 1941910,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "warnings": []
+  },
+  "TripoV2/02-Lumi.glb": {
+    "file": "02-Lumi.glb",
+    "bytes": 14231692,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 1251194,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "warnings": []
+  },
+  "TripoV2/03-Oar.glb": {
+    "file": "03-Oar.glb",
+    "bytes": 7156836,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 209390,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "warnings": []
+  },
+  "TripoV2/04-Lens.glb": {
+    "file": "04-Lens.glb",
+    "bytes": 18960624,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 1990492,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "warnings": []
+  },
+  "tripo-v3/boat.glb": {
+    "file": "boat.glb",
+    "bytes": 6581264,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 40998,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  "tripo-v3/lens.glb": {
+    "file": "lens.glb",
+    "bytes": 6798508,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 33788,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  "tripo-v3/lumi.glb": {
+    "file": "lumi.glb",
+    "bytes": 7217728,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 42000,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  "tripo-v3/oar.glb": {
+    "file": "oar.glb",
+    "bytes": 5961260,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 9800,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  }
+}

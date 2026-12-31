@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>《拾迹之旅》13 章实操手册</title><style>*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{scroll-padding-top:68px}
+body{max-width:760px;margin:0 auto;padding:0 20px 56px;background:#fff;color:#16191c;font:17px/1.76 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+nav{display:flex;align-items:center;gap:15px;position:sticky;top:0;background:#fff;z-index:2;min-height:59px;padding:10px 0}
+nav a{font-size:14px;white-space:nowrap}output{font-size:13px;color:#434950;line-height:1.45;margin-left:auto}
+button{color:white;background:#17191c;font:inherit;font-size:14px;font-weight:600;line-height:1.5;white-space:nowrap;cursor:pointer;border:none;border-radius:6px;padding:9px 16px}
+button:disabled{opacity:.6}
+h1{font-size:clamp(26px,4.2vw,34px);line-height:1.36;margin:8px 0 18px;text-wrap:balance;user-select:all;letter-spacing:-.02em}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:1.32em;line-height:1.48;margin:1.35em 0 .45em;text-wrap:pretty}
+h2 a{font-variant-numeric:tabular-nums}
+p{margin:0 0 .65em;text-wrap:pretty}
+p.item{padding-left:1.12em;text-indent:-1.12em;margin-bottom:.3em}
+a{color:#086aa9;text-decoration:none}
+a:hover{text-decoration:underline}
+img,video{display:block;width:100%;height:auto;margin:14px 0 18px}
+article img.pair{display:inline-block;width:49%;vertical-align:middle;margin:6px 0 15px}
+article img.first{margin-right:2%}
+img.slim{max-width:620px;margin-inline:auto}
+#kit h3{display:flex;gap:.8em;align-items:center;margin:1.25em 0 .5em;font-size:1.05em;line-height:1.5}
+#kit h3 button{margin-left:auto;background:#fff;color:#086aa9;padding:5px 0 5px 10px}
+#kit h2{border-top:1px solid #e6e9eb;padding-top:1.15em}
+#kit p.instructions{white-space:pre-line}
+.note{color:#52636f;font-size:.92em}
+#kit .index a{display:block;margin:.23em 0}
+@media(max-width:620px){nav:has(output:not(:empty)) a.download{display:none}nav:has(output:not(:empty)) #guideLink{display:none}nav:has(output:not(:empty)) output{margin-left:0;margin-right:auto}}
+@media(max-width:550px){body{font-size:16px;padding:0 16px 36px}h1{font-size:clamp(21px,6.35vw,26px)}h2{font-size:1.22em}nav{gap:12px}nav button{padding:9px 13px}}
+@media print{nav,button{display:none}h2,h3{break-after:avoid}a{color:inherit}}
+</style></head>
+<body><nav><a href="#kit">章节目录</a><output aria-live="polite"></output></nav><section id="kit">
+<h1>《拾迹之旅》13 章实操手册</h1>
+<p>27 条指令，按正文的章号找。每次只发一条。新项目从 01 开始，已有项目可以跳到需要的环节。先把【】里的创意、操作和物件换成你自己的，再复制给 GPT。</p>
+<p class="note">这组指令按我的制作经验重写。游戏文件名、机位和历史测试数据用于对照，换项目时请 GPT 先适配。下载包内按章放好了表格、脚本和示例。</p>
+<div class="index">
+<a href="#kit01">01　开工与授权</a>
+<a href="#kit02">02　剧本与核心玩法</a>
+<a href="#kit03">03　第一段玩法与回放</a>
+<a href="#kit04">04　从参考图到可行走的场景</a>
+<a href="#kit05">05　Tripo、模型和动作</a>
+<a href="#kit06">06　连续开发和跨关存档</a>
+<a href="#kit07">07　画面诊断和局部返工</a>
+<a href="#kit08">08　声音与音乐</a>
+<a href="#kit09">09　浏览器自动测试</a>
+<a href="#kit10">10　验收、返工与独立评审</a>
+<a href="#kit11">11　从回放拍到成片</a>
+<a href="#kit12">12　构建、预览与发布</a>
+<a href="#kit13">13　安装与接手项目</a>
+</div>
+<h2 id="kit01">01　开工与授权</h2>
+<p>在 Codex 打开空目录或已有项目。第一次做，先确认 GPT 能打开你将要试玩的页面。</p>
+<p class="note">同号文件夹内有PROJECT.md 与开工检查表。</p>
+<h3>把第一条按键传进浏览器<button type="button" aria-label="复制指令 把第一条按键传进浏览器">复制</button></h3>
+<p class="instructions">我想做一款在电脑浏览器里玩的原创 3D 游戏。先读项目目录、说明和启动脚本，记录已有改动。已有工程照原技术栈走，不要覆盖文件。空目录用原生 JavaScript、Vite 和 Three.js 建工程。检查 Node、npm、Git、WebGL 2、Playwright 和本地浏览器。仅在当前项目补必要的开发依赖，缺少外部权限时明确指出。
+启动本地服务，打开可见的 3D 画面。用 Playwright 聚焦页面，真的按下和松开 W，给我页面记录的两条键盘事件、浏览器截图、可访问地址和启动命令。已有项目优先读取现有输入记录，别改变玩家存档。
+另列一张表，检查当前能调用的绘图、Tripo MCP、音频、FFmpeg 和部署能力。把可直接使用、需要授权、另收费和无法确认的项目区分开。现在不上传、不下单、不发布。把启动、测试、构建和回退办法写入 PROJECT.md，未验证的命令注明待测。</p>
+<h2 id="kit02">02　剧本与核心玩法</h2>
+<p>只换第一句就能开始。选定方案后再进第 03 章。附三关故事简表，可在原表旁填自己的方案。</p>
+<p class="note">同号文件夹内有三关故事简表。</p>
+<h3>从一句想法找出能玩的那一下<button type="button" aria-label="复制指令 从一句想法找出能玩的那一下">复制</button></h3>
+<p class="instructions">我最想做的画面是【拇指大的女孩站在糖罐里，划过树根，水底传来敲击声】。先给三种玩法，分别写前一分钟我按什么、世界如何回应、我能做的第二个选择，以及这一版最贵或最难实现的部分。各举一个可以砍掉的设定。写到我能做选择就停。
+我选定后，挑出一个想留到结尾的动作，倒着设计三关。第一关我怎么学会它，第二关哪条规律变了，第三关我如何靠原来的动作发现真相？把解释身份的台词去掉。给我看不动、只做一半、长按、完整操作四种结果。为听觉提示留同义的画面线索。
+确认后写 STORY.md。每关一行，写动机、玩家动作、反馈、代价、发现和过关标志。另列最先值得做的十几秒及验收方法。正常推进、分支和失败恢复分开写。</p>
+<h2 id="kit03">03　第一段玩法与回放</h2>
+<p>用已经选定的核心动作替换划船。这里故意把奖励提前到分流之后，方便在十几秒内看见选择的后果。先让 GPT 实现玩法，再存路线。</p>
+<p class="note">同号文件夹内有回放格式示例。</p>
+<h3>做出一段能马上重开的试玩<button type="button" aria-label="复制指令 做出一段能马上重开的试玩">复制</button></h3>
+<p class="instructions">沿用当前工程和 STORY.md，只做一次选择和一次后果。默认用花溪岔路。船尾跟随，W 划，A、D 掌舵，松手还能顺水漂。用简单几何体搭船和岸。前方树根分开两股水，左路取松脂，下一次受伤时吸收这次伤害。右路拿两颗铜籽，在汇合处顺流加速。设计能立即看出两项奖励区别的后半段。让玩家能不取奖励直接通过。留一键重开，别和正式操作冲突。
+操控、模拟、绘制、相机分开。复用现有物理与输入。用浏览器分别走左右路，交付试玩地址、实际按键、分流前截图、分支结果和一个可回退的版本。转弯困难时只改一个量，保留原版，给我两个可热切换的候选，告诉我怎样还原。</p>
+<h3>记录第一趟操作，往后各章复用<button type="button" aria-label="复制指令 记录第一趟操作，往后各章复用">复制</button></h3>
+<p class="instructions">给开发版加录制和回放。保留版本号、起始存档副本、随机种子、视口、模拟步长，每个输入按下和松开的步号，有鼠标就记位移和按钮。模拟按固定步长推进，渲染可以暂停或跳帧。相机轨迹单独存，玩家操控若依赖镜头朝向，记录当时的控制方向，别让拍片机位参与操控。
+保存左右两条实际路线到 takes/left.json 和 takes/right.json，另附可点击的重放入口。新开两个页面分别加载同一份记录。比较经过的岔路、奖励、到达步号和位置误差。故意提早松手一次，确认行程产生变化。若分歧，找出第一个不同的步号，先排除未重置的时间、随机数和残留按键。把方法写进 PROJECT.md。
+玩法或地图改变时先保留旧版和旧输入，解释哪里失效。只在确认新体验后另录基准，不能用重录来掩盖退步。</p>
+<h2 id="kit04">04　从参考图到可行走的场景</h2>
+<p>准备一张真实游玩截图。用 ART.md 示例标注希望保留的细节，再把人物图和道具图分开交给下一章。</p>
+<p class="note">同号文件夹内有ART.md 示例、正式角色三视图与花溪构图数据。</p>
+<h3>第一轮选画风，第二轮试别的关卡<button type="button" aria-label="复制指令 第一轮选画风，第二轮试别的关卡">复制</button></h3>
+<p class="instructions">从第 03 章回放取路口前的玩家视角，隐藏界面，保存 refs/play.png。保留画幅、相机高度、主角大小、道路走向与时间段，用 GPT Image 各出一张手工微缩布景、自然微距摄影、绘本奇幻森林。主角是红衣短发的微型旅行者。三张图里都留出下一步能走的路。不要拼图，给我三个文件和缩小后的并排预览。没有可用生图工具，就交付三条各自完整的生图指令，等我放入图片再继续。
+我选定后，保存 refs/look.png，整理 ART.md。用可见的物件写明尺度、光源方向、颜色、材质、构图和容易走样的地方。用定稿和 ART.md 画风格相同但环境不同的下一关。以湖底小镇为例，换掉溪水和阳光，保留旧铜件、暖窗灯和玻璃。两关同屏给我看，不协调先改规范。</p>
+<h3>人物定造型，道具独立出图<button type="button" aria-label="复制指令 人物定造型，道具独立出图">复制</button></h3>
+<p class="instructions">读 ART.md 和选中的场景图。先出三套主角背影，分别按实际游玩高度放回同一画面。等我选定后固定发型、外套、服装接缝、左右配件和比例。用中性光画全身，分开输出正、侧、背，人物站直，手臂与身体分开，肩线与脚底等高。逐项核对腰包和绷带是否换边，缺失处单独返修。
+把道具从角色身上拆开。先画一只旧的草莓糖罐船，浅色背景，开口椭圆金属盒，斜前方略俯视，能看清卷边、内壁、木板和一端的金属环。去掉人物、桨、水、倒影及外部投影。单件定稿存为 refs/boat.png。多视角建模时另做同一物件的正面和匹配的其他方向，每张一个视角，核对开口、长度、纹样和方向。不要直接提交四格拼图。先过一件再做桨、萤火虫和镜片。</p>
+<h3>让参考图里的光和空间进入 Three.js<button type="button" aria-label="复制指令 让参考图里的光和空间进入 Three.js">复制</button></h3>
+<p class="instructions">同时读取 refs/play.png、refs/look.png 和 ART.md。以实机图为准锁定相机、角色大小和可走区域，参考图只决定气氛、材质和美术尺度。给我一张制作清单，划分沿航道生成的几何体、复用实例、要单独建模的物件和材质效果。先做能通过的空间，不要把参考图整张贴到背景上。
+从树根和两岸开始，把近景、中景、远景、装饰和水面特效分组，各组能临时隐藏。重放原路径，在转向前、转到一半、通过后分别交付基础画面和加完细节的画面。标出主角、最大的装饰物、出口。用原速录像检查转弯前能否看清路线。出现遮挡，先只挪装饰，验证通行和碰撞都没变。</p>
+<h2 id="kit05">05　Tripo、模型和动作</h2>
+<p>第一次只做一件。工具名称供对照，实际以你已授权的连接里列出的能力为准。没有连接时先用现成模型或简化外壳继续第 06 章。资产表示例里的两个历史版本单独列出，原任务号和费用没有补猜。</p>
+<p class="note">同号文件夹内有ASSETS.csv、四件道具定稿、握桨对比与模型检查。</p>
+<h3>查连接，定预算<button type="button" aria-label="复制指令 查连接，定预算">复制</button></h3>
+<p class="instructions">列出当前会话能用的 Tripo AI 工具。只用 tripo_list_model_assets 或同等只读能力获取一页模型清单，不上传图片，不生成。只报告读操作结果和数量，不展示账号、临时链接。区分没有工具、授权失效、已连接但结果为空。若缺连接，请告诉我在当前环境如何添加或启用 Tripo AI 并登录。授权后重新检查。有列表只说明读权限有效。
+扫描我允许使用的项目资产。根据出现频率、最近镜头、是否需要动作划分复用、程序生成、独立建模。建 ASSETS.csv，按章内样表记来源和使用权限、图、任务号、模型编号、原件、游戏文件、三角面、贴图和验收状态。先提议一件，单列生成、低面版本、贴图和绑定可能产生的消耗。查不到就写未知，等我确认。</p>
+<h3>用一张图生成带贴图的 GLB<button type="button" aria-label="复制指令 用一张图生成带贴图的 GLB">复制</button></h3>
+<p class="instructions">先展示 refs/boat.png、计划上传的方向、质量和费用。只有我确认这一单后才上传这一件。按当前连接要求取得已上传图片的有效标识，文件路径只用于选图。单图用 tripo_image_to_model，多视图用 tripo_multiview_to_model，按实际要求交正面和匹配视图。保存任务号、参数与来源，同一意图不要重复下单。
+断开时用 tripo_get_model_task 查原任务，缺编号先查历史。确认成功后取模型编号，通过可用导出能力取得带贴图的 GLB，异步导出另查状态。存为 originals/boat.glb，不覆盖原图或既有模型。不要把密钥、上传凭证或短期下载链接写进工程。转一圈并给我罐口、背面、底部近景，重点核对内壁、卷边和印花。失败说明原因，额外计费先停。</p>
+<h3>决定减面还是缩图，换进现有游戏<button type="button" aria-label="复制指令 决定减面还是缩图，换进现有游戏">复制</button></h3>
+<p class="instructions">保留原件，先统计每个网格的三角面和每张贴图在文件里的字节数。列出可行的轻量化方法。需要使用 Tripo 时检查输入是否符合低面工具条件，额外费用先等我。对带贴图模型别直接套用只接收无贴图整模的工具。分别试一个保轮廓的减面版和一个降低大贴图分辨率的版本，每版与原件用同一盏灯、同一机位，比近景和游玩距离。先给我对照，别同时改两项。
+选好后把游戏版放在 public/models/boat.glb。按部署路径用 GLTFLoader 加载，资源失败先查请求地址、响应内容和所需解码器。对齐朝向、中心、水线、船板高度。只换可见外壳，保留物理节点、碰撞和相机。俯视、侧视、船尾各看一次，重播两条路线。确认选择和奖励没变，结果回填 ASSETS.csv。下一次只处理待办项。</p>
+<h3>让角色走起来，再握住道具<button type="button" aria-label="复制指令 让角色走起来，再握住道具">复制</button></h3>
+<p class="instructions">列出角色 GLB 的骨骼、蒙皮和内置动作。没绑定先检查完整网格、姿态和关节变形，用已授权且适用的绑定方案做一次屈膝或抬手测试。若用 Tripo，先核对 tripo_rig_model 的输入要求和费用。已有骨骼就沿用。无动作先找可用且有权使用的动作，或查询动作预设并确认重定向方案。先测试一段走路，不批量购买。
+对照绑定姿态、骨名、左右轴和腿长，先将走路动作重定向。控制器负责位移时去掉动作自带的水平前移，按路程采样步态。只返回骨骼动画时把它加载到角色骨架上，保留网格。走、跑、停、上下船、游泳分别由游戏状态触发。不要让动画反向修改物理位置。
+划桨时先定桨柄两个握点，再解算掌心、手腕和肘，双脚贴合甲板，换边允许辅助手松开。出正面、侧面、背面和手部近景。慢放入水、划水、出水、换手，列出滑手、穿模、脚底滑动的帧号。修完用相同输入复查。</p>
+<h2 id="kit06">06　连续开发和跨关存档</h2>
+<p>七行交接表是按原作整理的开发示例。一次取相邻两行。换成自己的项目时从一个地点离开，再写到下一个地点第一次能操作为止。</p>
+<p class="note">同号文件夹内有关卡交接表、灯街截图与项目约定。</p>
+<h3>让各关先连起来<button type="button" aria-label="复制指令 让各关先连起来">复制</button></h3>
+<p class="instructions">读 STORY.md、ART.md、PROJECT.md 和当前代码，先记录现有稳定版。列出从第一次操作到最后一次结算的最短路线。写出谁在接收输入、镜头跟谁、可走区域、任务提示、初始资源、完成条件、保存字段和下一关要读的内容。每段先一个可玩动作，先不用完整美术。按相邻两行排任务，未实现标待办。
+这轮只接静湾入水与灯街出舱。切换时释放船的输入，镜头、提示、交互判定交给水下角色。保持 W 过渡，松开再按才向前游。存档分开保存版本、入口、角色、目标、装备、余氧、选择和奖励标志。甲板和出舱后分别存档，刷新再读回来。确认只有当前对象响应，镜头跟对人，空气消耗和提示一致。给我两个可重放的测试入口。</p>
+<h3>查跨关后果，安排下一轮<button type="button" aria-label="复制指令 查跨关后果，安排下一轮">复制</button></h3>
+<p class="instructions">灯街按 G 寻声。左岸反转水轮，王宫背锁亮 11 秒。只走右岸给救生舱补气，窗灯逐盏亮起，背锁仍亮 7 秒。扶起茶杯看见小虾是额外互动，不计作完成营救。至少完成一条线才能继续，没做选择就给出返回线索。在允许探索时交换顺序，保留先选的路线和各自的完成状态。分别存档重载，记下灯光、解谜目标和背锁持续时间。禁止靠改存档补通关。
+把长期规则放进 AGENTS.md，别覆盖原有约定。每轮留稳定版，改一个任务，自己开浏览器，从上一段玩到下一段并失败重来。旧路坏了先修，没坏才做下一项。涉及额外付费、改结局、发布先问我。PROJECT.md 只记构建号、启动与测试命令、回放、未决事项和下一步。新会话先实际重现上次卡点，保留旧档和未提交修改。</p>
+<h2 id="kit07">07　画面诊断和局部返工</h2>
+<p>备好一张目标图、一张舍不得丢的旧版实机图和一段回放。按附件中的画面检查表逐项排除，别把所有效果同时打开。</p>
+<p class="note">同号文件夹内有画面检查表与三组实机对照。</p>
+<h3>找到最影响观感的三个问题<button type="button" aria-label="复制指令 找到最影响观感的三个问题">复制</button></h3>
+<p class="instructions">用玩家机位完整走这段路，回来再走一次。留下原速视频，在转弯前、进入阴影、互动、离开、回程截图。每个问题给我时刻、位置、玩家看不清的东西和你的判断。先看相机与空间层次，再看模型轮廓、光影、材质、接触、环境回应和实时性能。找出最值得修的三个地方，先改第一个。
+目标图决定想改到什么程度。旧图里必须保住的是【穿过拱门时第一眼看到的暖窗和木桥】。锁定路线和时间，若要改机位则标明前后机位各是什么。先留基准版本，不改玩法。修完给我同一刻的新旧图、前后各两秒原速片段、反向经过的画面。没有改善就撤回本轮局部改动，别动我已有的修改。</p>
+<h3>用一次对照查清原因<button type="button" aria-label="复制指令 用一次对照查清原因">复制</button></h3>
+<p class="instructions">从以下试法选最符合当前问题的一种。每轮只改一件事。速度感不足，锁定速度和焦距，只增加贴近画面边缘的树枝或岩台。目标被挡，逐组隐藏植被、岩壁、远山，找到挡路的一组再移动。进阴影看不清人，比较进去前、正下方和出去后三帧，单给人物和船补光。湖像一层玻璃，分开看近岸浅底、深处倒影和运动时的过渡。
+物体像塑料，先检查不同材质是否误用同一个参数，再分别比较粗糙度、反光和接触面。角色缺乏反应，在进入、停下、离开时各试一次。临时用宣传片的近机位查远景人物，最后回到玩家视角，确保能看到互动。关录屏，同设备同画质查启动时长和帧间隔。给我旧版、候选版、退步和还没测的部分。</p>
+<h2 id="kit08">08　声音与音乐</h2>
+<p>先关音乐听动作，再开音乐听提示。拍宣传片前保存分轨和相对游戏时间。</p>
+<p class="note">同号文件夹内有声音清单与《乘浪》混音记录。</p>
+<h3>从一桨到整关的声音<button type="button" aria-label="复制指令 从一桨到整关的声音">复制</button></h3>
+<p class="instructions">对照每个可操作场景，按动作、环境、对白、配乐列声音清单。写明触发和停止条件、空间位置、切换时怎么处理。只使用有权使用的素材和已授权的声音工具。音频由玩家首次手势开启。桨面从水面上方进入水中的瞬间触发一次水声和一次涟漪，保持浸没不重播。左右换边跟随声像。给每轨留独立静音开关，记录事件时间。
+溪水循环先听接缝，虫鸣按离岸距离变化。对白分句保存。用 Sound 生成原创器乐，水下小镇有暖灯和玻璃罩，木管与钟琴交替，留出听螺号的空隙。先试一段能循环的，场景切换时渐变，解谜提示出现时压低配乐，结束后平稳恢复。未授权就列缺项，不代替我购买。
+交付同一次操作的无配乐版和完整混音版。检查连续划桨、换边、暂停重开、重进关卡，避免重复叠音。另存四路音轨和使用记录供第 11 章剪辑。记录音频事件不等于验证了扬声器实际发声，留一段可听的录音。</p>
+<h2 id="kit09">09　浏览器自动测试</h2>
+<p>这里有两条路。用你自己的游戏就复制下面的指令。复测《拾迹之旅》再打开脚本目录里的复测说明，三份脚本依赖原作的录制接口。历史数据有版本号，不代表你已经跑过。</p>
+<p class="note">同号文件夹内有验收表、Playwright 报告、复测脚本与历史结果。</p>
+<h3>先证明自动按键真的有用<button type="button" aria-label="复制指令 先证明自动按键真的有用">复制</button></h3>
+<p class="instructions">读取第 03 章的回放和输入映射。开发版提供隔离存档、章节入口、暂停、固定步长推进和状态读取。让 Playwright 通过实际浏览器发按键，测试工具可以读取位置、当前目标、余氧、所选物件和事件，但通关时不允许直接写进度。入口直达只用于定位故障。
+先找一段足够长、松手会影响进度的直道。相同起点、种子、画质开三个独立页面。前两趟保持前进十秒，第三趟第五秒松开。每秒采样 30 次纵向位置，报告同输入和不同输入各自第一次分歧。给原始数据、容差、末帧和按键记录。第一二趟不一致先查随机和时步，第三趟也一致先排除惯性和终点限制，再查输入是否连通。
+对照原作时，gorge-replay.json 中 repeatFirstDifference 为 -1 代表 300 个纵向采样在容差内一致，controlFirstDifference 为 150 是第三趟首次偏离的采样编号。只核对纵向位置。</p>
+<h3>让它找到出错的第一步，再重放<button type="button" aria-label="复制指令 让它找到出错的第一步，再重放">复制</button></h3>
+<p class="instructions">照验收表从正常开场跑到结算，先最短路线，再绕路探索，再故意失败后恢复。每一项记版本、预期、实际、输入、首次错误时刻、屏幕截图和浏览器错误。验证通关还要看任务结束标志、奖励是否只发一次、能否继续。遇到问题先在旧版复现，再单独改动，重放原操作和前后相邻场景。
+同一物品附近有多个可选目标时，按游戏实际选择规则建立独立预期。以螺号为例，先过滤不可选对象，再每隔 0.1 个场景单位采样交叠区，看最近目标、高亮、按键文案、实际交互是否一致。等距时指定稳定的判定规则。把错选点与人工走位测试分开报告。真人试玩时按我的按键记录，别替我操作或提示。</p>
+<h2 id="kit10">10　验收、返工与独立评审</h2>
+<p>09 章的浏览器用例先跑完。10 章附空白评分表和一份低氧读档的真实返工记录。两位评审分别填自己的副本。它们是配套工作表，Skill 内置审核请按仓库要求填写原生评审文件。</p>
+<p class="note">同号文件夹内有独立评审表、返工记录与读档数据。</p>
+<h3>找一次成功以后仍然会卡死的情形<button type="button" aria-label="复制指令 找一次成功以后仍然会卡死的情形">复制</button></h3>
+<p class="instructions">选择一个刚刚成功就会自动存档的时刻，让时间、生命、氧气或可用道具接近耗尽。旧版先用正常输入复现，通过后立刻读回，十秒不操作，记失败次数和资源变化。第二轮主动操作，看能不能脱困。另测一次高资源存档、活着经过检查点和反复重进。修复只能覆盖需要救援的状态，别给所有存档添加资源。
+按可复现性和严重程度排序，先修会卡关、输入失效、奖励重复或进度损坏的问题。保留修改前后的版本、重放输入、录像和对照数据。实时性能另测，关录屏和固定时钟，注明设备、分辨率、画质、冷启动、平均帧率、P95 和最长帧间隔，交换新旧顺序复查。未测明列。</p>
+<h3>交给两位评审之前<button type="button" aria-label="复制指令 交给两位评审之前">复制</button></h3>
+<p class="instructions">为同一候选版本准备两份相同的材料，含一句体验目标、试玩入口、真实路线和按键、同机位截图、原速录像、测试记录、资源许可与已知限制。请评审独立记录每项看到了什么、证据相对路径或时间、剩余问题和分数。不要让第二位看到第一份结果。若没有独立意见，保留候选版，不编造分数。
+两份都收齐后按各自原始分数计算，模型和光照各占 15%，风格、材质、层次、动作、生命感、操作反馈、稳定性各占 10%。分别检查加权总分和前七项每一项均至少 9.5，不四舍五入过关。任何阻断或关键证据缺失都退回。把最低项改写成能复测的任务，下一轮复用原输入，重新交付同一新版的证据给两位复核。</p>
+<h2 id="kit11">11　从回放拍到成片</h2>
+<p>先看第 5–7 镜的镜头参数，再打开 37 镜剪辑表。前者解释相机怎么动，后者解释素材怎么拼。分镜工作表留给你的片子。</p>
+<p class="note">同号文件夹内有分镜工作表、37 镜剪辑表、银鱼三镜与 125 帧机位。</p>
+<h3>拿一段动作用三种机位试拍<button type="button" aria-label="复制指令 拿一段动作用三种机位试拍">复制</button></h3>
+<p class="instructions">我的宣传片想让观众看完就想亲手【加速冲下浪头】。用已验证的通关路线重放，标出值得拍的操作、景观、剧情反转和情绪变化。每个候选给回放文件、起点、动作时刻、声音和缩略图。先出一分钟的分镜草案，再选一个动作试剪约四秒。等我选片，不要一上来就整段高分辨率渲染。
+让实机能隐藏界面、调试层、鼠标和提示圈。把相机与操控分离，锁定水流、随机种子、输入和起始状态。沿浪跟拍、迎着鱼群后退、船尾俯冲各来一镜。每镜单独保存相对主体的相机起止位置、看向哪里、视野角、播放速度和入出帧。交首、中、尾三帧，查主体、穿模、视线与画面方向。穿过树枝先改机位，别移动角色凑镜头。</p>
+<h3>录制、剪片、混音与补拍<button type="button" aria-label="复制指令 录制、剪片、混音与补拍">复制</button></h3>
+<p class="instructions">按选定的分镜，以固定模拟步长在原游戏里逐帧取画面。先小样，确认后录高清，保留每镜的原始帧、首尾余量、相机文件和声音事件。加速慢放要重新对齐声音。沿用旧素材时记片源和片源帧号，与游戏回放编号分开。缺镜头就说明缺什么。
+用 Sound 做原创配乐，开头有呼吸，急流加快，入水给环境音和信号声让位，归航收束。用 FFmpeg 将逐镜素材和第 08 章的分轨剪成 1920×1080、30 fps、H.264、yuv420p、48 kHz 立体声 AAC 的 MP4。60 秒共 1,800 帧，出点不含。静音看每个切点前后五帧，检查跳位、黑帧和方向。再从头开声复查动作、对白和音乐。只补拍有问题的镜号，输出成片、缩略图总览和逐镜记录。</p>
+<h2 id="kit12">12　构建、预览与发布</h2>
+<p>先做预览。只有目标、权限和发布范围都明确后，才单独发第二条。原作的分块发布属于特定工程的做法，常规 Vite 项目不用照搬。</p>
+<p class="note">同号文件夹内有上线检查表与分块发布说明。</p>
+<h3>在干净环境里测试交付包<button type="button" aria-label="复制指令 在干净环境里测试交付包">复制</button></h3>
+<p class="instructions">检查实际构建命令、基路径和部署配置。普通 Vite 工程在 package.json 所在目录执行 npm run build。关掉开发服务，用独立静态服务打开 dist。对照浏览器网络请求和包内清单，查大小写、内容类型、解码器、贴图和声音。排除密钥、原始工作文件、测试存档和非公开调试能力。
+按实际下载量列最大的十项。单文件请展开内嵌资源占用。标明哪些首屏必需，推迟后关资源要在到达前预加载。新浏览器量到第一下有效操作，再测切关有没有把等待挪到了后面。
+核对我指定的 Vercel 账号、项目、权限和公开范围。只在已授权时发预览，保留原访问保护。用独立浏览器测试目标受众的访问、开始、声音、模型、读档和重启。给我预览链接、构建标识、异常清单、上一稳定部署和回退办法。先不发正式版。</p>
+<h3>我已确认目标后再发布<button type="button" aria-label="复制指令 我已确认目标后再发布">复制</button></h3>
+<p class="instructions">只发布我刚刚明确确认的账号、项目和预览构建，保留原访问范围。正式网址打开新会话，检查首屏与第一次操作。回到之前使用过同一正式网址、保存了测试进度的独立浏览器配置，备份该测试进度后验证旧存档迁移、重复重开和结算。不要改个人存档。给我正式链接、版本标识、资源错误和回退路径。若核心资源缺失或旧档损坏，暂停扩大发布，按已有授权处理回退。</p>
+<h2 id="kit13">13　安装与接手项目</h2>
+<p>先用第一条确认随文版或仓库版本，然后从空目录和已有项目中二选一。示例用来检查环境，正式作品的玩法、控制和拍摄接口仍需开发。</p>
+<p class="note">同号文件夹内有GPT Game 3D Studio 随文版与使用说明。</p>
+<h3>安装和试跑<button type="button" aria-label="复制指令 安装和试跑">复制</button></h3>
+<p class="instructions">阅读我给你的 GPT Game 3D Studio 仓库或随文版压缩包里的 README.zh-CN.md。核对安装来源、当前系统和已安装的本地版本，保留我已有的修改。依照中文说明安装，在独立目录运行示例，打开 candidate.json 指到的游戏和预告。分别给我启动结果、第一下操作、实机画面、声音、录像和评审状态。缺 Playwright 先确认录制脚本所用的 Node 能找到它。不要把示例写进我的工程或直接发布。告诉我重启 Codex 后如何调用。</p>
+<h3>空项目，从一个动作开始<button type="button" aria-label="复制指令 空项目，从一个动作开始">复制</button></h3>
+<p class="instructions">用 $gpt-game-3d-studio 做一款原创 3D 网页游戏。我想亲手试【微型旅行者划船经过树根，桨叶碰水，惊起一群银鱼】。先做十几秒，保留按键回放。把相机挪到水面，再从迎面拍一次。给我能打开的试玩地址、操作说明、两种机位的画面和你还不满意的地方。让我先玩再扩关。付费或正式发布先问我。</p>
+<h3>已有项目，只接手一段<button type="button" aria-label="复制指令 已有项目，只接手一段">复制</button></h3>
+<p class="instructions">用 $gpt-game-3d-studio 先读现有代码和项目笔记，别重建工程。给我当前输入、回放、独立相机、状态读取和测试入口的清单。保留可回退的稳定版。只修【我最想改的场景和问题】，缺什么接口先补什么。留相同机位的新旧截图、原速录像和前后两段的回归结果。没有实际适配的功能不要写成已完成。</p>
+<p><strong>GPT Game 3D Studio 完整 Skill 和中文安装说明</strong></p><p><a href="https://github.com/lhlGitHub/gpt-game-3d-studio" target="_blank" rel="noopener noreferrer">https://github.com/lhlGitHub/gpt-game-3d-studio</a></p></section><script>const story=document.getElementById('story'), kit=document.getElementById('kit'), article=document.querySelector('article')
+const output=document.querySelector('output'), navGuide=document.getElementById('guideLink')
+const share=document.getElementById('copy'),front=document.getElementById('front')
+let timeout, last='top'
+function tell(text){
+  clearTimeout(timeout)
+  output.textContent=text
+  if(text)timeout=setTimeout(()=>output.textContent='',4000)
+}
+function route(){
+  let hash=location.hash.substring(1), at=document.getElementById(hash)
+  if(!story)return
+  const toGuide=!!at && kit.contains(at)
+  if(!toGuide)last=at && story.contains(at)?hash:'top'
+  if(toGuide&&/^kit\d\d$/.test(hash))last='c'+hash.slice(-2)
+  story.hidden=toGuide
+  kit.hidden=!toGuide
+  share.hidden=toGuide
+  front.hidden=!toGuide
+  navGuide.textContent=toGuide?'返回正文':'按章看指令'
+  navGuide.href=toGuide?'#'+last:'#kit'
+  document.querySelectorAll('video').forEach(v=>v.pause())
+  tell('')
+  requestAnimationFrame(()=>{if(at)at.scrollIntoView({block:'start'});else if(!hash)scrollTo(0,0)})
+}
+function htmlClip(){
+  return Array.from(article.children,el=>{
+    if(el.localName==='video')return ''
+    if(el.localName==='img'){
+      const image=el.cloneNode(false)
+      image.removeAttribute('class');image.removeAttribute('height');image.width=Math.min(720,el.naturalWidth)
+      return image.outerHTML
+    }
+    if(el.localName==='h2'){
+      const h=document.createElement('h2')
+      h.textContent=el.textContent
+      return h.outerHTML
+    }
+    return '<div>'+el.innerHTML+'</div>'
+  }).join('')
+}
+function useCopy(text,html){
+  let set=false
+  const handle=e=>{
+    if(!e.clipboardData)return
+    e.preventDefault()
+    e.clipboardData.setData('text/plain',text)
+    if(html)e.clipboardData.setData('text/html',html)
+    set=true
+  }
+  document.addEventListener('copy',handle)
+  try{return document.execCommand('copy')&&set}
+  catch{return false}
+  finally{document.removeEventListener('copy',handle)}
+}
+async function clipboard(text,html=''){
+  try{
+    if(html)await navigator.clipboard.write([new ClipboardItem({
+      'text/plain':new Blob([text],{type:'text/plain'}),
+      'text/html':new Blob([html],{type:'text/html'})
+    })])
+    else await navigator.clipboard.writeText(text)
+    return true
+  }catch{return useCopy(text,html)}
+}
+function select(el){
+  const r=document.createRange(),s=window.getSelection()
+  r.selectNodeContents(el)
+  s.removeAllRanges()
+  s.addRange(r)
+  tell('已选中，请手动复制')
+}
+if(story){
+  share.addEventListener('click',async()=>{
+    if(share.disabled)return
+    share.disabled=true
+    const text=JSON.parse(document.getElementById('raw').textContent)
+    try{
+      if(await clipboard(text,htmlClip()))tell('图文已复制，视频请另插')
+      else if(await clipboard(text))tell('文字已复制，图片和视频请另插')
+      else select(article)
+    }finally{share.disabled=false}
+  })
+  for(const v of document.querySelectorAll('video'))v.addEventListener('play',()=>{
+    for(const other of document.querySelectorAll('video'))if(other!==v)other.pause()
+  })
+  addEventListener('hashchange',route)
+  route()
+}
+for(const btn of kit.querySelectorAll('button')){
+  btn.addEventListener('click',async()=>{
+    const source=btn.closest('h3').nextElementSibling
+    if(await clipboard(source.textContent)){
+      tell('本条指令已复制')
+      btn.textContent='已复制'
+      setTimeout(()=>btn.textContent='复制',2000)
+    }else select(source)
+  })
+}
+function restoreVideo(id){
+  const node=document.currentScript.previousElementSibling
+  const data=node.textContent, chunks=[]
+  for(let i=0;i<data.length;i+=262144){
+    const s=atob(data.slice(i,i+262144)),buf=new Uint8Array(s.length)
+    for(let k=0;k<s.length;k++)buf[k]=s.charCodeAt(k)
+    chunks.push(buf)
+  }
+  document.getElementById(id).src=URL.createObjectURL(new Blob(chunks,{type:'video/mp4'}))
+  node.remove()
+}
+</script></body></html>

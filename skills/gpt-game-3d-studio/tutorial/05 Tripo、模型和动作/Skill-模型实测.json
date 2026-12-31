@@ -1,0 +1,79 @@
+[
+  {
+    "file": "boat.glb",
+    "bytes": 6581264,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 40998,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  {
+    "file": "lens.glb",
+    "bytes": 6798508,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 33788,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  {
+    "file": "lumi.glb",
+    "bytes": 7217728,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 42000,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  {
+    "file": "oar.glb",
+    "bytes": 5961260,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 9800,
+    "materials": 1,
+    "images": 3,
+    "joints_per_skin": [],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "warnings": []
+  },
+  {
+    "file": "adventurer.glb",
+    "bytes": 6673692,
+    "meshes": 1,
+    "mesh_triangles_before_instancing": 80000,
+    "materials": 1,
+    "images": 2,
+    "joints_per_skin": [
+      65
+    ],
+    "clips": [],
+    "external_resources": 0,
+    "required_extensions": [],
+    "warnings": [
+      "Skin without embedded clips. Check external or procedural motion."
+    ]
+  }
+]

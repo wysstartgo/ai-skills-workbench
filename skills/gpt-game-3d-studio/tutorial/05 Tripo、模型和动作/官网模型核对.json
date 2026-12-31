@@ -1,0 +1,48 @@
+{
+  "page": "https://tracebound.world/?trial=echo",
+  "version": "40.9.1",
+  "models": [
+    {
+      "file": "heroes/adventurer.glb",
+      "size": 6673692,
+      "same_as_local": true,
+      "triangles": 80000,
+      "joints": [
+        65
+      ],
+      "clips": []
+    },
+    {
+      "file": "tripo-v3/oar.glb",
+      "size": 5961260,
+      "same_as_local": true,
+      "triangles": 9800,
+      "joints": [],
+      "clips": []
+    },
+    {
+      "file": "tripo-v3/boat.glb",
+      "size": 6581264,
+      "same_as_local": true,
+      "triangles": 40998,
+      "joints": [],
+      "clips": []
+    },
+    {
+      "file": "tripo-v3/lumi.glb",
+      "size": 7217728,
+      "same_as_local": true,
+      "triangles": 42000,
+      "joints": [],
+      "clips": []
+    },
+    {
+      "file": "tripo-v3/lens.glb",
+      "size": 6798508,
+      "same_as_local": true,
+      "triangles": 33788,
+      "joints": [],
+      "clips": []
+    }
+  ]
+}

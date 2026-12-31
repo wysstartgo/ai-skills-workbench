@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 lhlGitHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fffbef;background:#17243a;font:600 16px/1.5 system-ui,sans-serif;overflow:hidden;user-select:none;touch-action:manipulation}
+canvas{position:fixed;inset:0;z-index:-1}main{position:fixed;inset:0;background:linear-gradient(#071c34b3,transparent 31%,transparent 60%,#07162ed1);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(12px,3vw,34px);text-align:center}
+header,nav,footer div{display:flex;align-items:center;justify-content:space-between;gap:7px}
+header{text-align:left;align-items:start}h1{font:900 clamp(21px,3vw,37px) Georgia,serif;margin:3px 0;letter-spacing:.08em}small{font-size:11px;letter-spacing:.19em;color:#ffe8a6}
+button{color:#15293e;background:#fff3dc;border:none;border-radius:20px;box-shadow:0 3px 0 #07152f55;font:inherit;min-height:43px;min-width:43px;padding:7px 14px;cursor:pointer}button:active{transform:translateY(2px)}button:hover{background:#ffdf89}footer div{justify-content:center}footer button{padding:10px 24px}#status,#cue,#rule{width:fit-content;margin:6px auto;border-radius:14px;background:#102338de;padding:5px 16px}#status{color:#ffdc8a}#rule{font-size:14px}#cue{font-size:18px}#panel{position:fixed;inset:0;display:grid;place-items:center;background:#091c3585;backdrop-filter:blur(4px)}article{background:#fff8df;text-align:center;border-radius:16px;padding:25px;color:#112843;width:min(380px,91vw)}article button{background:#19565b;color:white}article button:hover{background:#257770}
+[hidden]{display:none!important}@media(max-width:600px){body{font-size:14px}button{padding:7px 9px}footer button{padding:7px 12px}#rule{font-size:13px}#cue{font-size:15px}}
+@media(max-height:500px){main{padding:8px}#rule,small{display:none}#cue,#status{font-size:13px;margin:2px auto}#status{position:absolute;top:8px;left:50%;transform:translateX(-50%)}}
+</style><body>
+<main><div><header><section><small></small><h1></h1><span id="place"></span></section>
+<nav><button data-key="z" aria-label="撤销">↶</button><button data-key="r" aria-label="重试">↻</button><button data-key="Escape" aria-label="暂停">Ⅱ</button><button id="mute" data-key="m" aria-label="音频">♫</button></nav></header>
+<div id="status" aria-live="polite"></div></div>
+<footer><div id="rule"></div><div id="cue"></div><div id="actions"></div></footer></main>
+<section id="panel" hidden><article><h2></h2><p></p><button id="go" data-key="Enter"></button></article></section>
+<script>/*KIT*/</script><script>
+"use strict"
+const game=/*DATA*/, {T}=window.StudioKit;
+(async()=>{
+/*PLAY*/
+})().catch(err=>{document.body.textContent=err.message;throw err})
+</script></body></html>

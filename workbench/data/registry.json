@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T07:17:03Z",
+  "generated_at": "2026-12-31T09:32:17Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 55,
+    "total_skills": 56,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 269,
-    "total_scripts": 59,
-    "total_images": 761,
-    "total_zip_bytes": 224059657,
-    "total_zip_human": "213.68 MB"
+    "total_refs": 288,
+    "total_scripts": 83,
+    "total_images": 806,
+    "total_zip_bytes": 269901476,
+    "total_zip_human": "257.40 MB"
   },
   "categories": [
     {
@@ -5579,6 +5579,1392 @@
     {
       "index": 23,
       "code": "SK-23",
+      "id": "gpt-game-3d-studio",
+      "name": "gpt-game-3d-studio",
+      "title": "GPT Game 3D Studio 7.0 — 一个人 + GPT-6.3 制作高质量 3D 游戏完整实战套装",
+      "description": "GPT Game 3D Studio 7.0 完整实战套装（含 @HaileyAILabs《拾迹之旅》13 章 3D 游戏制作教程、27 条编号实操提示词、全套 13 章模板/CSV/Playwright 脚本、Tripo MCP 建模与 9.5 分双评审门禁、60 秒宣传片与 21 张图卡）。从一句创意出发完成剧本、概念图、3D 资产整合、Three.js 实现、浏览器自动试玩、实机预告剪辑与独立双评审交付。",
+      "category": "engineering-ui",
+      "tags": [
+        "3D网页游戏",
+        "GPT-6.3",
+        "Tripo MCP",
+        "9.5双评审"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/gpt-game-3d-studio",
+        "skill_md": "skills/gpt-game-3d-studio/SKILL.md",
+        "zip": "dist/gpt-game-3d-studio.zip"
+      },
+      "stats": {
+        "total_files": 174,
+        "refs": 19,
+        "scripts": 24,
+        "images": 45,
+        "zip_bytes": 45841819,
+        "zip_human": "43.72 MB"
+      },
+      "cover_image": "assets/images/00_cover.jpg",
+      "images": [
+        "assets/images/00_cover.jpg",
+        "assets/images/fig_00_trailer_thumb.jpg",
+        "assets/images/fig_01_13chapters_roadmap.jpg",
+        "assets/images/fig_02_ch03_first_playable_prototype.jpg",
+        "assets/images/fig_03_ch04_concept_style_target.jpg",
+        "assets/images/fig_04_ch04_rue_character_3view.jpg",
+        "assets/images/fig_05_ch05_candy_tin_boat_4view.jpg",
+        "assets/images/fig_06_ch05_tripo_task_json.png",
+        "assets/images/fig_07_ch05_paddle_grip_ik_v31_v32.jpg",
+        "assets/images/fig_08_ch06_underwater_camera_framing.jpg",
+        "assets/images/fig_09_ch06_codex_autofix_log.png",
+        "assets/images/fig_10_ch07_scale_flower_channel.jpg",
+        "assets/images/fig_11_ch07_shade_lighting_v407_v408.jpg",
+        "assets/images/fig_12_ch07_gorge_depth_v404_v406.jpg",
+        "assets/images/fig_13_ch07_duck_material_and_occlusion.jpg",
+        "assets/images/fig_14_ch07_cablecar_passengers_life.jpg",
+        "assets/images/fig_15_ch09_replay_determinism_ab.jpg",
+        "assets/images/fig_16_ch10_low_oxygen_save_fix.jpg",
+        "assets/images/fig_17_ch11_trailer_60s_structure.jpg",
+        "assets/images/fig_18_ch11_silverfish_3shots_ramp.jpg",
+        "assets/images/fig_19_ch13_ending_acorn_pier.jpg",
+        "docs/tracebound/after.jpg",
+        "docs/tracebound/before.jpg",
+        "docs/tracebound/creek.jpg",
+        "docs/tracebound/depths.jpg",
+        "docs/tracebound/encounter.jpg",
+        "docs/tracebound/town.jpg",
+        "tutorial/04 从参考图到可行走的场景/Rue-正式模型补拍.jpg",
+        "tutorial/05 Tripo、模型和动作/15-assets.jpg",
+        "tutorial/05 Tripo、模型和动作/18-grip-v31.jpg",
+        "tutorial/05 Tripo、模型和动作/19-grip-v32.jpg",
+        "tutorial/05 Tripo、模型和动作/设计定稿/01-草莓糖罐.png",
+        "tutorial/05 Tripo、模型和动作/设计定稿/02-萤火虫Lumi.png",
+        "tutorial/05 Tripo、模型和动作/设计定稿/03-榛木船桨.png",
+        "tutorial/05 Tripo、模型和动作/设计定稿/04-怀表镜片.png",
+        "tutorial/06 连续开发和跨关存档/灯街分路.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/09-gorge404.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/10-gorge405.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/11-gorge406.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/22-home-v404.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/23-home-v407.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/24-home-v408.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/31-ride-old.jpg",
+        "tutorial/07 画面诊断和局部返工/实机对照/32-ride-new.jpg",
+        "tutorial/09 浏览器自动测试/两敲一答-测试报告.png"
+      ],
+      "refs": [
+        "references/assets5.md",
+        "references/cinematic.md",
+        "references/director5.md",
+        "references/director7.md",
+        "references/factory.md",
+        "references/gate5.md",
+        "references/integrations.md",
+        "references/media-and-tutorial-index.md",
+        "references/playtest-film.md",
+        "references/prompts-27-playbook.md",
+        "references/quality.md",
+        "references/record.md",
+        "references/scenarios.md",
+        "references/story-art.md",
+        "references/tools.md",
+        "references/tracebound-13-chapter-tutorial.md",
+        "references/tracebound.md",
+        "references/validation.md",
+        "references/vision5.md"
+      ],
+      "scripts": [
+        "scripts/assets5.py",
+        "scripts/browser.mjs",
+        "scripts/cinematic.py",
+        "scripts/director7.py",
+        "scripts/factory.py",
+        "scripts/film.py",
+        "scripts/flight.mjs",
+        "scripts/gate5.py",
+        "scripts/genres.py",
+        "scripts/inspect_glb.py",
+        "scripts/pilot.mjs",
+        "scripts/plan5.py",
+        "scripts/replay.mjs",
+        "scripts/review_pack.py",
+        "scripts/setup_studio.py",
+        "scripts/studio.py",
+        "scripts/tripo_handoff.py",
+        "scripts/vision5.py",
+        "tests/smoke.py",
+        "tests/test_director.py",
+        "tests/test_studio.py",
+        "tutorial/09 浏览器自动测试/脚本/gorge-replay.spec.mjs",
+        "tutorial/09 浏览器自动测试/脚本/home-reply.spec.mjs",
+        "tutorial/09 浏览器自动测试/脚本/tracebound.spec.mjs"
+      ],
+      "files": [
+        {
+          "rel_path": ".gitignore",
+          "repo_path": "skills/gpt-game-3d-studio/.gitignore",
+          "kind": "doc",
+          "size": 121,
+          "previewable": false
+        },
+        {
+          "rel_path": "CHANGELOG.md",
+          "repo_path": "skills/gpt-game-3d-studio/CHANGELOG.md",
+          "kind": "doc",
+          "size": 3410,
+          "previewable": true
+        },
+        {
+          "rel_path": "LICENSE",
+          "repo_path": "skills/gpt-game-3d-studio/LICENSE",
+          "kind": "doc",
+          "size": 1066,
+          "previewable": false
+        },
+        {
+          "rel_path": "README.md",
+          "repo_path": "skills/gpt-game-3d-studio/README.md",
+          "kind": "doc",
+          "size": 3392,
+          "previewable": true
+        },
+        {
+          "rel_path": "README.zh-CN.md",
+          "repo_path": "skills/gpt-game-3d-studio/README.zh-CN.md",
+          "kind": "doc",
+          "size": 3159,
+          "previewable": true
+        },
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/gpt-game-3d-studio/SKILL.md",
+          "kind": "doc",
+          "size": 8967,
+          "previewable": true
+        },
+        {
+          "rel_path": "requirements.txt",
+          "repo_path": "skills/gpt-game-3d-studio/requirements.txt",
+          "kind": "doc",
+          "size": 43,
+          "previewable": true
+        },
+        {
+          "rel_path": "agents/openai.yaml",
+          "repo_path": "skills/gpt-game-3d-studio/agents/openai.yaml",
+          "kind": "doc",
+          "size": 413,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/THREE-LICENSE.txt",
+          "repo_path": "skills/gpt-game-3d-studio/assets/THREE-LICENSE.txt",
+          "kind": "doc",
+          "size": 1149,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/three-kit.js",
+          "repo_path": "skills/gpt-game-3d-studio/assets/three-kit.js",
+          "kind": "doc",
+          "size": 799291,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/flight/atmosphere.js",
+          "repo_path": "skills/gpt-game-3d-studio/assets/flight/atmosphere.js",
+          "kind": "doc",
+          "size": 8846,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/flight/hero.js",
+          "repo_path": "skills/gpt-game-3d-studio/assets/flight/hero.js",
+          "kind": "doc",
+          "size": 18721,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/flight/play.js",
+          "repo_path": "skills/gpt-game-3d-studio/assets/flight/play.js",
+          "kind": "doc",
+          "size": 19712,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/flight/shell.html",
+          "repo_path": "skills/gpt-game-3d-studio/assets/flight/shell.html",
+          "kind": "doc",
+          "size": 8216,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/flight/world.js",
+          "repo_path": "skills/gpt-game-3d-studio/assets/flight/world.js",
+          "kind": "doc",
+          "size": 19811,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/00_cover.jpg",
+          "kind": "image",
+          "size": 318815,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_00_trailer_thumb.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_00_trailer_thumb.jpg",
+          "kind": "image",
+          "size": 104802,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_01_13chapters_roadmap.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_01_13chapters_roadmap.jpg",
+          "kind": "image",
+          "size": 238306,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_02_ch03_first_playable_prototype.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_02_ch03_first_playable_prototype.jpg",
+          "kind": "image",
+          "size": 120868,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_03_ch04_concept_style_target.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_03_ch04_concept_style_target.jpg",
+          "kind": "image",
+          "size": 397319,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_04_ch04_rue_character_3view.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_04_ch04_rue_character_3view.jpg",
+          "kind": "image",
+          "size": 169528,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_05_ch05_candy_tin_boat_4view.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_05_ch05_candy_tin_boat_4view.jpg",
+          "kind": "image",
+          "size": 271384,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_06_ch05_tripo_task_json.png",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_06_ch05_tripo_task_json.png",
+          "kind": "image",
+          "size": 72776,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_07_ch05_paddle_grip_ik_v31_v32.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_07_ch05_paddle_grip_ik_v31_v32.jpg",
+          "kind": "image",
+          "size": 293596,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_08_ch06_underwater_camera_framing.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_08_ch06_underwater_camera_framing.jpg",
+          "kind": "image",
+          "size": 816789,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_09_ch06_codex_autofix_log.png",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_09_ch06_codex_autofix_log.png",
+          "kind": "image",
+          "size": 162681,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_10_ch07_scale_flower_channel.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_10_ch07_scale_flower_channel.jpg",
+          "kind": "image",
+          "size": 1515809,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_11_ch07_shade_lighting_v407_v408.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_11_ch07_shade_lighting_v407_v408.jpg",
+          "kind": "image",
+          "size": 1016473,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_12_ch07_gorge_depth_v404_v406.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_12_ch07_gorge_depth_v404_v406.jpg",
+          "kind": "image",
+          "size": 1452172,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_13_ch07_duck_material_and_occlusion.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_13_ch07_duck_material_and_occlusion.jpg",
+          "kind": "image",
+          "size": 1166731,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_14_ch07_cablecar_passengers_life.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_14_ch07_cablecar_passengers_life.jpg",
+          "kind": "image",
+          "size": 566371,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_15_ch09_replay_determinism_ab.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_15_ch09_replay_determinism_ab.jpg",
+          "kind": "image",
+          "size": 881206,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_16_ch10_low_oxygen_save_fix.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_16_ch10_low_oxygen_save_fix.jpg",
+          "kind": "image",
+          "size": 191818,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_17_ch11_trailer_60s_structure.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_17_ch11_trailer_60s_structure.jpg",
+          "kind": "image",
+          "size": 197597,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_18_ch11_silverfish_3shots_ramp.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_18_ch11_silverfish_3shots_ramp.jpg",
+          "kind": "image",
+          "size": 983533,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_19_ch13_ending_acorn_pier.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/assets/images/fig_19_ch13_ending_acorn_pier.jpg",
+          "kind": "image",
+          "size": 208072,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/scenarios/duel.json",
+          "repo_path": "skills/gpt-game-3d-studio/assets/scenarios/duel.json",
+          "kind": "doc",
+          "size": 390,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/scenarios/garden.json",
+          "repo_path": "skills/gpt-game-3d-studio/assets/scenarios/garden.json",
+          "kind": "doc",
+          "size": 401,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/scenarios/scenario.html",
+          "repo_path": "skills/gpt-game-3d-studio/assets/scenarios/scenario.html",
+          "kind": "doc",
+          "size": 3891,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/scenarios/scenario.js",
+          "repo_path": "skills/gpt-game-3d-studio/assets/scenarios/scenario.js",
+          "kind": "doc",
+          "size": 14871,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/scenarios/slalom.json",
+          "repo_path": "skills/gpt-game-3d-studio/assets/scenarios/slalom.json",
+          "kind": "doc",
+          "size": 509,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/vid_00_tracebound_official_trailer_60s.mp4",
+          "repo_path": "skills/gpt-game-3d-studio/assets/videos/vid_00_tracebound_official_trailer_60s.mp4",
+          "kind": "doc",
+          "size": 10895296,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/vid_01_ch05_tripo_jar_turntable_8s.mp4",
+          "repo_path": "skills/gpt-game-3d-studio/assets/videos/vid_01_ch05_tripo_jar_turntable_8s.mp4",
+          "kind": "doc",
+          "size": 1144572,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/vid_02_ch11_silverfish_speedramp_audio_9s.mp4",
+          "repo_path": "skills/gpt-game-3d-studio/assets/videos/vid_02_ch11_silverfish_speedramp_audio_9s.mp4",
+          "kind": "doc",
+          "size": 2149013,
+          "previewable": false
+        },
+        {
+          "rel_path": "docs/tracebound/after.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/after.jpg",
+          "kind": "image",
+          "size": 79604,
+          "previewable": true
+        },
+        {
+          "rel_path": "docs/tracebound/before.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/before.jpg",
+          "kind": "image",
+          "size": 72614,
+          "previewable": true
+        },
+        {
+          "rel_path": "docs/tracebound/creek.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/creek.jpg",
+          "kind": "image",
+          "size": 288758,
+          "previewable": true
+        },
+        {
+          "rel_path": "docs/tracebound/depths.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/depths.jpg",
+          "kind": "image",
+          "size": 349230,
+          "previewable": true
+        },
+        {
+          "rel_path": "docs/tracebound/encounter.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/encounter.jpg",
+          "kind": "image",
+          "size": 188241,
+          "previewable": true
+        },
+        {
+          "rel_path": "docs/tracebound/opening.mp4",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/opening.mp4",
+          "kind": "doc",
+          "size": 4084022,
+          "previewable": false
+        },
+        {
+          "rel_path": "docs/tracebound/town.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/docs/tracebound/town.jpg",
+          "kind": "image",
+          "size": 298027,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/assets5.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/assets5.md",
+          "kind": "doc",
+          "size": 7899,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/cinematic.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/cinematic.md",
+          "kind": "doc",
+          "size": 3066,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/director5.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/director5.md",
+          "kind": "doc",
+          "size": 3999,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/director7.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/director7.md",
+          "kind": "doc",
+          "size": 6334,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/factory.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/factory.md",
+          "kind": "doc",
+          "size": 6711,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/gate5.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/gate5.md",
+          "kind": "doc",
+          "size": 3642,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/integrations.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/integrations.md",
+          "kind": "doc",
+          "size": 4331,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/media-and-tutorial-index.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/media-and-tutorial-index.md",
+          "kind": "doc",
+          "size": 10364,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/playtest-film.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/playtest-film.md",
+          "kind": "doc",
+          "size": 3329,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/prompts-27-playbook.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/prompts-27-playbook.md",
+          "kind": "doc",
+          "size": 27753,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/quality.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/quality.md",
+          "kind": "doc",
+          "size": 2026,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/record.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/record.md",
+          "kind": "doc",
+          "size": 2313,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/scenarios.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/scenarios.md",
+          "kind": "doc",
+          "size": 3214,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/story-art.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/story-art.md",
+          "kind": "doc",
+          "size": 5703,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/tools.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/tools.md",
+          "kind": "doc",
+          "size": 4849,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/tracebound-13-chapter-tutorial.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/tracebound-13-chapter-tutorial.md",
+          "kind": "doc",
+          "size": 34960,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/tracebound.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/tracebound.md",
+          "kind": "doc",
+          "size": 10033,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/validation.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/validation.md",
+          "kind": "doc",
+          "size": 1428,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/vision5.md",
+          "repo_path": "skills/gpt-game-3d-studio/references/vision5.md",
+          "kind": "doc",
+          "size": 3034,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/assets5.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/assets5.py",
+          "kind": "script",
+          "size": 9689,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/browser.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/browser.mjs",
+          "kind": "script",
+          "size": 1860,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/cinematic.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/cinematic.py",
+          "kind": "script",
+          "size": 1665,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/director7.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/director7.py",
+          "kind": "script",
+          "size": 8371,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/factory.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/factory.py",
+          "kind": "script",
+          "size": 11799,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/film.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/film.py",
+          "kind": "script",
+          "size": 4994,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/flight.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/flight.mjs",
+          "kind": "script",
+          "size": 10845,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/gate5.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/gate5.py",
+          "kind": "script",
+          "size": 8879,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/genres.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/genres.py",
+          "kind": "script",
+          "size": 5814,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/inspect_glb.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/inspect_glb.py",
+          "kind": "script",
+          "size": 3174,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/pilot.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/pilot.mjs",
+          "kind": "script",
+          "size": 6844,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/plan5.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/plan5.py",
+          "kind": "script",
+          "size": 2977,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/replay.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/replay.mjs",
+          "kind": "script",
+          "size": 6239,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/review_pack.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/review_pack.py",
+          "kind": "script",
+          "size": 2411,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/setup_studio.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/setup_studio.py",
+          "kind": "script",
+          "size": 2178,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/studio.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/studio.py",
+          "kind": "script",
+          "size": 8773,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/tripo_handoff.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/tripo_handoff.py",
+          "kind": "script",
+          "size": 2039,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/vision5.py",
+          "repo_path": "skills/gpt-game-3d-studio/scripts/vision5.py",
+          "kind": "script",
+          "size": 12544,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/smoke.py",
+          "repo_path": "skills/gpt-game-3d-studio/tests/smoke.py",
+          "kind": "script",
+          "size": 1927,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_director.py",
+          "repo_path": "skills/gpt-game-3d-studio/tests/test_director.py",
+          "kind": "script",
+          "size": 3428,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_studio.py",
+          "repo_path": "skills/gpt-game-3d-studio/tests/test_studio.py",
+          "kind": "script",
+          "size": 12287,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/13章实操手册.html",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/13章实操手册.html",
+          "kind": "doc",
+          "size": 38344,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/13章实操指令.md",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/13章实操指令.md",
+          "kind": "doc",
+          "size": 25590,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/先读我.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/先读我.txt",
+          "kind": "doc",
+          "size": 1719,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/制作记录索引.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/制作记录索引.txt",
+          "kind": "doc",
+          "size": 4370,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/原话核对表.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/原话核对表.txt",
+          "kind": "doc",
+          "size": 3285,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/技术手记.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/技术手记.txt",
+          "kind": "doc",
+          "size": 8315,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/01 开工与授权/PROJECT.md",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/01 开工与授权/PROJECT.md",
+          "kind": "doc",
+          "size": 389,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/01 开工与授权/开工检查.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/01 开工与授权/开工检查.csv",
+          "kind": "doc",
+          "size": 420,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/01 开工与授权/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/01 开工与授权/指令.txt",
+          "kind": "doc",
+          "size": 1149,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/02 剧本与核心玩法/三关故事简表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/02 剧本与核心玩法/三关故事简表.csv",
+          "kind": "doc",
+          "size": 490,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/02 剧本与核心玩法/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/02 剧本与核心玩法/指令.txt",
+          "kind": "doc",
+          "size": 1067,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/03 第一段玩法与回放/回放格式示例.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/03 第一段玩法与回放/回放格式示例.json",
+          "kind": "doc",
+          "size": 571,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/03 第一段玩法与回放/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/03 第一段玩法与回放/指令.txt",
+          "kind": "doc",
+          "size": 1995,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/04 从参考图到可行走的场景/ART.md",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/04 从参考图到可行走的场景/ART.md",
+          "kind": "doc",
+          "size": 1215,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/04 从参考图到可行走的场景/Rue-正式模型补拍.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/04 从参考图到可行走的场景/Rue-正式模型补拍.jpg",
+          "kind": "image",
+          "size": 186277,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/04 从参考图到可行走的场景/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/04 从参考图到可行走的场景/指令.txt",
+          "kind": "doc",
+          "size": 2777,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/04 从参考图到可行走的场景/花溪构图.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/04 从参考图到可行走的场景/花溪构图.json",
+          "kind": "doc",
+          "size": 1793,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/15-assets.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/15-assets.jpg",
+          "kind": "image",
+          "size": 246321,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/18-grip-v31.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/18-grip-v31.jpg",
+          "kind": "image",
+          "size": 89784,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/19-grip-v32.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/19-grip-v32.jpg",
+          "kind": "image",
+          "size": 87054,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/ASSETS.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/ASSETS.csv",
+          "kind": "doc",
+          "size": 1079,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/Skill-模型实测.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/Skill-模型实测.json",
+          "kind": "doc",
+          "size": 1635,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/Tripo-双版本检查.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/Tripo-双版本检查.json",
+          "kind": "doc",
+          "size": 2839,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/动作怎么做.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/动作怎么做.txt",
+          "kind": "doc",
+          "size": 978,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/官网模型核对.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/官网模型核对.json",
+          "kind": "doc",
+          "size": 933,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/指令.txt",
+          "kind": "doc",
+          "size": 4078,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/握桨-隔离检查.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/握桨-隔离检查.json",
+          "kind": "doc",
+          "size": 673,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/桨的贴图占用.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/桨的贴图占用.json",
+          "kind": "doc",
+          "size": 386,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/设计定稿/01-草莓糖罐.png",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/设计定稿/01-草莓糖罐.png",
+          "kind": "image",
+          "size": 2590448,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/设计定稿/02-萤火虫Lumi.png",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/设计定稿/02-萤火虫Lumi.png",
+          "kind": "image",
+          "size": 2311643,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/设计定稿/03-榛木船桨.png",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/设计定稿/03-榛木船桨.png",
+          "kind": "image",
+          "size": 2404810,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/05 Tripo、模型和动作/设计定稿/04-怀表镜片.png",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/05 Tripo、模型和动作/设计定稿/04-怀表镜片.png",
+          "kind": "image",
+          "size": 2331998,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/06 连续开发和跨关存档/AGENTS-可选约定.md",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/06 连续开发和跨关存档/AGENTS-可选约定.md",
+          "kind": "doc",
+          "size": 1012,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/06 连续开发和跨关存档/关卡交接表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/06 连续开发和跨关存档/关卡交接表.csv",
+          "kind": "doc",
+          "size": 940,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/06 连续开发和跨关存档/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/06 连续开发和跨关存档/指令.txt",
+          "kind": "doc",
+          "size": 1993,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/06 连续开发和跨关存档/灯街分路.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/06 连续开发和跨关存档/灯街分路.jpg",
+          "kind": "image",
+          "size": 294260,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/指令.txt",
+          "kind": "doc",
+          "size": 1879,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/画面检查表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/画面检查表.csv",
+          "kind": "doc",
+          "size": 786,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/09-gorge404.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/09-gorge404.jpg",
+          "kind": "image",
+          "size": 376156,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/10-gorge405.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/10-gorge405.jpg",
+          "kind": "image",
+          "size": 612135,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/11-gorge406.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/11-gorge406.jpg",
+          "kind": "image",
+          "size": 618301,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/22-home-v404.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/22-home-v404.jpg",
+          "kind": "image",
+          "size": 552578,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/23-home-v407.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/23-home-v407.jpg",
+          "kind": "image",
+          "size": 654862,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/24-home-v408.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/24-home-v408.jpg",
+          "kind": "image",
+          "size": 529196,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/31-ride-old.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/31-ride-old.jpg",
+          "kind": "image",
+          "size": 172206,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/07 画面诊断和局部返工/实机对照/32-ride-new.jpg",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/07 画面诊断和局部返工/实机对照/32-ride-new.jpg",
+          "kind": "image",
+          "size": 180604,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/08 声音与音乐/乘浪-混音记录.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/08 声音与音乐/乘浪-混音记录.json",
+          "kind": "doc",
+          "size": 299,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/08 声音与音乐/声音清单.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/08 声音与音乐/声音清单.csv",
+          "kind": "doc",
+          "size": 486,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/08 声音与音乐/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/08 声音与音乐/指令.txt",
+          "kind": "doc",
+          "size": 1224,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/两敲一答-测试报告.png",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/两敲一答-测试报告.png",
+          "kind": "image",
+          "size": 195835,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/指令.txt",
+          "kind": "doc",
+          "size": 2124,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/验收表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/验收表.csv",
+          "kind": "doc",
+          "size": 1266,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/gorge-replay.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/gorge-replay.json",
+          "kind": "doc",
+          "size": 69843,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/三条通关路线-40.3.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/三条通关路线-40.3.json",
+          "kind": "doc",
+          "size": 2655,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/两敲一答-实测.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/两敲一答-实测.json",
+          "kind": "doc",
+          "size": 2233,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/出谷原片坐标.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/出谷原片坐标.json",
+          "kind": "doc",
+          "size": 5548,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/回望-逐帧.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/回望-逐帧.json",
+          "kind": "doc",
+          "size": 1130,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/回望与回正-实测.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/回望与回正-实测.json",
+          "kind": "doc",
+          "size": 472,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/敲击-历史记录.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/敲击-历史记录.json",
+          "kind": "doc",
+          "size": 3205,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/氧气与螺号-40.2与40.3.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/氧气与螺号-40.2与40.3.json",
+          "kind": "doc",
+          "size": 2440,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/返港先交付-实测.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/返港先交付-实测.json",
+          "kind": "doc",
+          "size": 1700,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/历史数据/返港入口-实测.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/历史数据/返港入口-实测.json",
+          "kind": "doc",
+          "size": 265,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/脚本/gorge-replay.spec.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/脚本/gorge-replay.spec.mjs",
+          "kind": "script",
+          "size": 2325,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/脚本/home-reply.spec.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/脚本/home-reply.spec.mjs",
+          "kind": "script",
+          "size": 1852,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/脚本/tracebound.spec.mjs",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/脚本/tracebound.spec.mjs",
+          "kind": "script",
+          "size": 2552,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/09 浏览器自动测试/脚本/复测说明.md",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/09 浏览器自动测试/脚本/复测说明.md",
+          "kind": "doc",
+          "size": 3695,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/10 验收、返工与独立评审/低氧读档与错选-原始记录.json",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/10 验收、返工与独立评审/低氧读档与错选-原始记录.json",
+          "kind": "doc",
+          "size": 2440,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/10 验收、返工与独立评审/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/10 验收、返工与独立评审/指令.txt",
+          "kind": "doc",
+          "size": 1931,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/10 验收、返工与独立评审/独立评审.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/10 验收、返工与独立评审/独立评审.csv",
+          "kind": "doc",
+          "size": 629,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/10 验收、返工与独立评审/评审怎么填.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/10 验收、返工与独立评审/评审怎么填.txt",
+          "kind": "doc",
+          "size": 1090,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/10 验收、返工与独立评审/返工记录.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/10 验收、返工与独立评审/返工记录.csv",
+          "kind": "doc",
+          "size": 556,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/11 从回放拍到成片/乘浪-逐镜剪辑表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/11 从回放拍到成片/乘浪-逐镜剪辑表.csv",
+          "kind": "doc",
+          "size": 3031,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/11 从回放拍到成片/分镜工作表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/11 从回放拍到成片/分镜工作表.csv",
+          "kind": "doc",
+          "size": 471,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/11 从回放拍到成片/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/11 从回放拍到成片/指令.txt",
+          "kind": "doc",
+          "size": 1889,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/11 从回放拍到成片/银鱼三镜-无声节选.mp4",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/11 从回放拍到成片/银鱼三镜-无声节选.mp4",
+          "kind": "doc",
+          "size": 964878,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/11 从回放拍到成片/银鱼三镜-逐帧机位.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/11 从回放拍到成片/银鱼三镜-逐帧机位.csv",
+          "kind": "doc",
+          "size": 17760,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/11 从回放拍到成片/镜头表怎么用.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/11 从回放拍到成片/镜头表怎么用.txt",
+          "kind": "doc",
+          "size": 1152,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/12 构建、预览与发布/上线检查表.csv",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/12 构建、预览与发布/上线检查表.csv",
+          "kind": "doc",
+          "size": 654,
+          "previewable": false
+        },
+        {
+          "rel_path": "tutorial/12 构建、预览与发布/分块发布说明.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/12 构建、预览与发布/分块发布说明.txt",
+          "kind": "doc",
+          "size": 355,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/12 构建、预览与发布/官网版本.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/12 构建、预览与发布/官网版本.txt",
+          "kind": "doc",
+          "size": 82,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/12 构建、预览与发布/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/12 构建、预览与发布/指令.txt",
+          "kind": "doc",
+          "size": 1707,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/13 安装与接手项目/使用说明.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/13 安装与接手项目/使用说明.txt",
+          "kind": "doc",
+          "size": 584,
+          "previewable": true
+        },
+        {
+          "rel_path": "tutorial/13 安装与接手项目/指令.txt",
+          "repo_path": "skills/gpt-game-3d-studio/tutorial/13 安装与接手项目/指令.txt",
+          "kind": "doc",
+          "size": 1643,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "来源与溯源清单"
+        },
+        {
+          "level": 2,
+          "text": "13 章实操路线与扩展参考导航"
+        },
+        {
+          "level": 2,
+          "text": "官方核心工作流规范（GPT Game 3D Studio 7.0 原文）"
+        },
+        {
+          "level": 2,
+          "text": "细节打磨，9.5 分以上再返回"
+        },
+        {
+          "level": 2,
+          "text": "以《拾迹之旅》为品质参考"
+        },
+        {
+          "level": 2,
+          "text": "一句创意启动"
+        },
+        {
+          "level": 2,
+          "text": "选择路径"
+        },
+        {
+          "level": 2,
+          "text": "生产与复核"
+        }
+      ],
+      "markdown": "# GPT Game 3D Studio 7.0 — 一个人 + GPT-6.3 制作高质量 3D 游戏完整实战套装\n\n![一个人 + GPT-6.3 从零做一款 3D 游戏：《拾迹之旅》实战教程（附完整 Skill）](assets/images/00_cover.jpg)\n\n> **一体化整合说明**：本技能完整保留开源仓库 [`lhlGitHub/gpt-game-3d-studio`](https://github.com/lhlGitHub/gpt-game-3d-studio)（v7.0.0）全部核心代码、16 篇原生规范、18 个可执行自动化/录制/评审脚本、Three.js 飞行与三套离散机制模板，并无缝合入 **Hailey（`@HaileyAILabs`）** 发布的《拾迹之旅》**13 章全流程实操教程**、**27 条按章编号复制即用提示词**、**13 章完整附件包**（`PROJECT.md`/`ART.md`/`ASSETS.csv`/关卡交接表/画面检查表/声音清单/Playwright 复测脚本/9 项双评审表/37 镜剪辑表/道具定稿与实机对照）以及 **21 张高清教程图卡 + 5 段实机/转台/宣传片 MP4 视频**。\n\n## 来源与溯源清单\n\n| 来源模块 | 作者 / 维护者 | 链接 | 内容摘要 |\n| --- | --- | --- | --- |\n| 13 章实战教程长文 | Hailey（`@HaileyAILabs`） | https://x.com/HaileyAILabs/status/2138204237326672101 | 2026-12-30 发布；《一个人 + GPT-6.3，从零制作一款高质量 3D 游戏教程》（X Article `2138124345314570240`，1 封面 + 19 正文图 + 2 段高清视频） |\n| 正式上线宣传片推文 | Hailey（`@HaileyAILabs`） | https://x.com/HaileyAILabs/status/2137744294421147965 | 2026-12-29 发布；《拾迹之旅》（TRACEBOUND）60 秒 1080p 实机宣传片《乘浪》与上线介绍 |\n| 先导片引用推文 | Hailey（`@HaileyAILabs`） | https://x.com/HaileyAILabs/status/2137472813745451440 | 2026-12-28 发布；45 秒先导片预告 |\n| 在线试玩游戏 | 《拾迹之旅》TRACEBOUND | https://tracebound.world/ | 免下载 3D Web 游戏（电脑浏览器 W 划船 / A·D 掌舵 / R 加速）；章节直达：[王宫相认](https://tracebound.world/?trial=echo) · [飞瀑峡谷](https://tracebound.world/?trial=gorge) |\n| 官方开源 Skill 仓库 | `lhlGitHub/gpt-game-3d-studio` | https://github.com/lhlGitHub/gpt-game-3d-studio | GPT Game 3D Studio 7.0.0（MIT 开源代码与文档；含 `setup_studio.py`/`factory.py`/`gate5.py`/`vision5.py`/`film.py` 等 18 个脚本） |\n| 13 章教程附件包 | v7.0.0 Release | https://github.com/lhlGitHub/gpt-game-3d-studio/releases/download/v7.0.0/tracebound-tutorial.zip | 含 `13章实操手册.html`、`13章实操指令.md`（27 条提示词）、`技术手记.txt` 及 01–13 章全部模板/样本数据（已解包归档至 `tutorial/`） |\n\n---\n\n## 13 章实操路线与扩展参考导航\n\n| 导航文档 | 适用场景 |\n| --- | --- |\n| [`references/tracebound-13-chapter-tutorial.md`](references/tracebound-13-chapter-tutorial.md) | 完整阅读 13 章图文+视频+技术手记合一实战手册（从环境搭建、剧本倒推、首段回放、概念图、Tripo MCP 建模、跨关存档、画面调优、分轨配音、Playwright 自动测试、9.5 双评审到 60 秒宣传片剪辑与 Vercel 上线） |\n| [`references/prompts-27-playbook.md`](references/prompts-27-playbook.md) | 按 01–13 章顺序直接复制 **27 条编号完整提示词**（将【】内换成你的游戏创意，每次发一条） |\n| [`references/media-and-tutorial-index.md`](references/media-and-tutorial-index.md) | 查阅全部 21 张文章配图、5 段 MP4 视频、4 套道具定稿、8 张实机画面诊断对照及 `tutorial/` 目录下全部 CSV/JSON/Playwright 脚本清单 |\n| [`README.zh-CN.md`](README.zh-CN.md) | 快速查看 `setup_studio.py` + `factory.py` 安装与机械蛾 36 秒示例试跑命令 |\n\n---\n\n## 官方核心工作流规范（GPT Game 3D Studio 7.0 原文）\n\n先确定玩家做的关键动作、反馈、失败后的恢复方式和结尾。仅请求评估、教程或设计时按该范围回答。实际制作时，主动完成实现、运行、修复和验收。遵循用户已确认的创意、引擎、预算和授权。版本号表示工作流版本。\n\n## 细节打磨，9.5 分以上再返回\n\n最终游戏须按[双评审规则](references/gate5.md)验收。两份独立评审逐项引用实机证据，各自的加权总分和风格、模型、材质、光照、层次、动作、生命感七个分项都至少为 9.5/10，且无阻断。制作人不能冒充第二位评审。未达标先按影响修复并复测。证据不足、授权缺失或无法取得独立判断时如实报告进度，不把候选称为正式成品。允许按用户要求展示原型和诊断。发布 Skill 不等于给模板游戏打分。\n\n## 以《拾迹之旅》为品质参考\n\n创作前读[六项制作与复核要求](references/cinematic.md)，参考[《拾迹之旅》的实机案例](references/tracebound.md)，结合用户指定风格建立独立美术目标。先做玩家机位的概念图，再实现一段真正可操作、可以犯错和恢复的场景。正式制作时将允许复核的目标图放入项目根目录 art-target.png，对照角色动作、前中远景、材质和决策反馈，先修短板再扩关。使用外部引擎时提供等价证据。内置模板用于技术验证，不能直接代表作品质量。\n\n## 一句创意启动\n\n完整制作先读[7.0 制作与适配指南](references/director7.md)。由当前 GPT 负责选型、创作、调用工具、实测和返工，用户无需逐环节补提示。将最关键的动词改成相反动作，检查预期结果是否随之改变。保留原始创意与前后证据在项目内。先验收最难的十几秒，再扩关。每章都要对照目标图和实机。工具无法自动匹配时继续编写专用玩法与回放。按用户授权范围交付，默认仅本地保存游戏和评审材料。\n\n## 选择路径\n\n1. **接续项目**。找出项目规则、稳定版本、启动命令、存档与交付包。检查 pipeline.json、current.json 和工作记录。恢复资产任务后再考虑新提交。用[工具手册](references/tools.md)检查证据与版本。保留现有玩法和引擎。\n2. **匹配机制**。先判断是否适用连续飞行或自定义决策图，再读取[生产线](references/factory.md)和[三种技术示例](references/scenarios.md)。用当前 Skill 目录作为 S，在项目工作目录先运行 `python3 \"$S/scripts/setup_studio.py\"`。若缺依赖，使用可用的项目环境或按安装说明在隔离目录补齐。GPT 根据创意编写 brief.json、改项目 src、运行 factory.py、检查实机表现和迭代，避免只换标题。先验证最小可玩循环，再铺设关卡。\n3. **其他玩法**。读取[通用制作规则](references/director5.md)与[集成表](references/integrations.md)。编写匹配的场景、机制、独立预期状态、操作回放和拍摄适配。不可把离散换道说成实时物理赛车，或把三项经营决策说成开放世界。\n\n## 生产与复核\n\n- **故事与镜头**。读[从剧本到资产](references/story-art.md)，让关键转折通过玩家操作发生。用[拾迹的 11 项实验](references/tracebound.md)检查动作接触、玩家预期、通路、镜头和结局回应。按需求实际制作概念参考和单体图。\n- **资产**。沿用用户指定的工具和资产来源。未指定时，按风格、镜头、动画和性能预算选择已授权素材、程序化建模、本地建模或其他可用方案。高精度要求不指定供应商。Tripo MCP 是可选集成，仅在选用并获得相应授权时调用。未选用时跳过连接、上传和云任务检查，直接完成制作、测试与交付。所有来源均按[实机效果和资产要求](references/assets5.md)验收。原创音乐默认由 Sound 生成。保留用户已有音乐工作流。\n- **测试**。按[行为与画面检查](references/vision5.md)从正常入口操作，验证失败恢复、移动端、真实状态与帧间隔。保留失败证据。先修最影响玩家结果的问题，再用相同机位对照。禁止删断言、调低阈值或只改分数。\n- **影片与交付**。读[拍摄与验收](references/playtest-film.md)，抽查动作、事件、最快切点和结局，试听实际成片。根据[九项量表](references/quality.md)完成双评审。内置生产线仅交付 approve 和 verify 通过的 current.json 版本，附游戏、操作、成片、验收依据和局限。仅按授权部署到指定位置，复验下载内容。按需整理[教程与制作记录](references/record.md)。\n",
+      "frontmatter": {
+        "name": "gpt-game-3d-studio",
+        "description": "GPT Game 3D Studio 7.0 完整实战套装（含 @HaileyAILabs《拾迹之旅》13 章 3D 游戏制作教程、27 条编号实操提示词、全套 13 章模板/CSV/Playwright 脚本、Tripo MCP 建模与 9.5 分双评审门禁、60 秒宣传片与 21 张图卡）。从一句创意出发完成剧本、概念图、3D 资产整合、Three.js 实现、浏览器自动试玩、实机预告剪辑与独立双评审交付。"
+      },
+      "searchable": "gpt-game-3d-studio gpt game 3d studio 7.0 — 一个人 + gpt-6.3 制作高质量 3d 游戏完整实战套装 gpt game 3d studio 7.0 完整实战套装（含 @haileyailabs《拾迹之旅》13 章 3d 游戏制作教程、27 条编号实操提示词、全套 13 章模板/csv/playwright 脚本、tripo mcp 建模与 9.5 分双评审门禁、60 秒宣传片与 21 张图卡）。从一句创意出发完成剧本、概念图、3d 资产整合、three.js 实现、浏览器自动试玩、实机预告剪辑与独立双评审交付。 3d网页游戏 gpt-6.3 tripo mcp 9.5双评审  references/assets5.md references/cinematic.md references/director5.md references/director7.md references/factory.md references/gate5.md references/integrations.md references/media-and-tutorial-index.md references/playtest-film.md references/prompts-27-playbook.md references/quality.md references/record.md references/scenarios.md references/story-art.md references/tools.md references/tracebound-13-chapter-tutorial.md references/tracebound.md references/validation.md references/vision5.md scripts/assets5.py scripts/browser.mjs scripts/cinematic.py scripts/director7.py scripts/factory.py scripts/film.py scripts/flight.mjs scripts/gate5.py scripts/genres.py scripts/inspect_glb.py scripts/pilot.mjs scripts/plan5.py scripts/replay.mjs scripts/review_pack.py scripts/setup_studio.py scripts/studio.py scripts/tripo_handoff.py scripts/vision5.py tests/smoke.py tests/test_director.py"
+    },
+    {
+      "index": 24,
+      "code": "SK-24",
       "id": "gpt63-astra-community-builds",
       "name": "gpt63-astra-community-builds",
       "title": "GPT-6.3 Astra 官方 21 案例全景图谱与工程模式库",
@@ -5934,8 +7320,8 @@
       "searchable": "gpt63-astra-community-builds gpt-6.3 astra 官方 21 案例全景图谱与工程模式库 openai developers 官方汇编《gpt-6.3 astra: community builds》的完整工程模式图谱与 21 个跨领域实测案例知识库。涵盖五大核心能力赛道（a: 3d游戏/unreal/three.js/物理世界、b: blender考据建模/cad 100hz运动学/4kib极限程序、c: 原生音视频感知/ar空间教练标注、d: 具身机器人/esp32 wi-fi csi/高密度kicad pcb、e: 免疫仿真/实体缩微胶片机控制/外交密码破译），提炼 5 条可迁移到复杂自动化任务 prompt 架构与本地 cli 检索器。当用户需要评估 gpt-6.3 astra 在 3d、硬件、具身、音视频理解或科研场景的真实能力边界、寻找对标工程案例、或复用经过验证的 persistent 提示架构时触发。 gpt-6.3 astra 21个社区案例 3d/cad/pcb 具身与科研  references/catalog.json references/tracks-a-b-3d-cad-motion.md references/tracks-c-d-e-av-pcb-science.md scripts/astra_builds_explorer.py"
     },
     {
-      "index": 24,
-      "code": "SK-24",
+      "index": 25,
+      "code": "SK-25",
       "id": "gzh-daily-viral-system",
       "name": "gzh-daily-viral-system",
       "title": "日更爆文公众号写作系统（`gzh-daily-viral-system` 总控）",
@@ -6665,8 +8051,8 @@
       "searchable": "gzh-daily-viral-system 日更爆文公众号写作系统（`gzh-daily-viral-system` 总控） use when building, operating, or automating a daily wechat official account (微信公众号) viral writing workflow—covering account positioning, viral topic discovery and trend analysis, cloze-style human-skeleton longform/short-post writing with voice profiles, 100k+ title generation, 2.35:1 safe-zone covers, charts and logic diagrams, wechat html layout, and multi-platform video/article repurposing via the 10 open-source gzh-skills. 12 子技能 公众号日更 矩阵运营 baokuan-article-analysis 爆款文章分析 baokuan-title-generator 爆款标题生成器（科技 / ai / 互联网向） global-content-search 全域内容搜索 gzh-explosive-content-detector 公众号爆款文章查询 gzh-longform-writer 公众号长文写作 gzh-positioning 公众号定位三件套 gzh-short-post 公众号短文写作 space-chart-image chart image：ai 图表绘制器 space-gzh-cover 公众号封面制作（2.35:1） space-text-logic-diagram 文本逻辑关系图 space-wechat-layout 微信公众号排版 xhs-hotnotes 小红书爆款笔记查询 references/article-workflow-and-methodology.md references/gzh-skills-index-and-safety.md skills/baokuan-article-analysis/skill.md skills/baokuan-article-analysis/references/default-sectors.json skills/baokuan-title-generator/skill.md skills/global-content-search/skill.md skills/global-content-search/references/changelog.md skills/global-content-search/references/options.md skills/gzh-explosive-content-detector/skill.md skills/gzh-explosive-content-detector/references/gzh_explosive_content_workflow.md skills/gzh-explosive-content-detector/references/gzh_trend_data_format.md skills/gzh-longform-writer/skill.md skills/gzh-longform-writer/references/method-templates.md skills/gzh-positioning/skill.md skills/gzh-positioning/references/menu-blueprints.md skills/gzh-short-post/skill.md skills/references/my-voice.md skills/space-chart-image/skill.md skills/space-chart-image/references/chart-prompts.md skills/space-gzh-cover/skill.md skills/baokuan-article-analysis/scripts/daily_sector_trends.py skills/gzh-explosive-content-detector/scripts/fetch_gzh_trends.py skills/space-chart-image/scripts/generate_chart.py skills/space-gzh-cover/scripts/check_cover.py skills/xhs-hotnotes/scripts/fetch_xhs_hot_articles.py"
     },
     {
-      "index": 25,
-      "code": "SK-25",
+      "index": 26,
+      "code": "SK-26",
       "id": "handraw-style-open-library",
       "name": "handraw-style-open-library",
       "title": "手绘风（Handraw）开源画风库 · 9 款上新与 382 画风工作台",
@@ -7079,8 +8465,8 @@
       "searchable": "handraw-style-open-library 手绘风（handraw）开源画风库 · 9 款上新与 382 画风工作台 手绘风（handraw / yang0/handraw-style，github 8.7k+ stars）开源画风库与双语提示词生成器，完整收录本次上新的 9 款非独占开源画风（fc-034 现代艺术水粉、fb-067 梦幻繁花、fb-068 欧洲民间雕塑蛋彩、fe-069 东方清透 3d、fh-045 先锋图形剪影、fh-046 暗夜荧光森林、fh-047 复古雕塑动画、fi-036 超现实 35mm 电影摄影、fi-037 有机生物发光奇幻）+ 27 组海报/社媒卡/分镜实测搭配、36 张高清实测样图，并打包全部 382 个开源风格与 36 个单色主题色离线索引 cli。当用户说「手绘风上新 9 款」「fc-034 / fe-069 / fi-036」「选个 handraw 编号画风配图」「生成小红书卡片/海报/漫画分镜双语提示词」或调用开源 `handraw-style` 库时触发。 手绘风382 9款新画风 排版图型 双语prompt  references/01-nine-new-styles-and-prompts.md references/02-layouts-colors-and-repo-guide.md references/catalog.json scripts/handraw_prompt.py"
     },
     {
-      "index": 26,
-      "code": "SK-26",
+      "index": 27,
+      "code": "SK-27",
       "id": "how-to-learn-anything-15",
       "name": "how-to-learn-anything-15",
       "title": "怎样学会任何东西：15 条认知科学高效学习法则 (How to Learn Anything in 15 Rules)",
@@ -7382,8 +8768,8 @@
       "searchable": "how-to-learn-anything-15 怎样学会任何东西：15 条认知科学高效学习法则 (how to learn anything in 15 rules) 《怎样学会任何东西》15 条认知科学高效学习法则（how to learn anything in 15 rules）。 完整整合 @zhang_baoqing（鸡毛哥）16 页中文精编知识卡与原推文 @kamalkkp20《reading it again is not studying — how to learn anything in 8 pages》8 页英文原版图卡（共 24 张高清双语卡片）、实证研究数据 （roediger & karpicke 2006 检索效应、rohrer 等 2014 交叉练习效应）与纯标准库学习诊断/排期 cli。 用「主动回忆、间隔复习、交叉练习、费曼精讲、组块记忆、合意难度、即时反馈、范例渐退、两周微项目、睡眠巩固、 单任务专注、破除学习迷思、少量多次与第一周 7 天启动法」彻底替代低效的重读、划线与考前突击。 学习科学15条 主动回忆 间隔重复 交叉练习  references/15-rules-complete-playbook.md references/bilingual-cards-gallery.md references/study-plan-and-diagnostic-templates.md scripts/learn_anything_cli.py"
     },
     {
-      "index": 27,
-      "code": "SK-27",
+      "index": 28,
+      "code": "SK-28",
       "id": "idea-to-story-writers-room",
       "name": "idea-to-story-writers-room",
       "title": "人人都是好编剧：从灵光点子到去 AI 味剧本的四步编剧室",
@@ -7534,8 +8920,8 @@
       "searchable": "idea-to-story-writers-room 人人都是好编剧：从灵光点子到去 ai 味剧本的四步编剧室 interactive hollywood 6-element screenwriting and ai writers' room skill (by eian @eianlu) that transforms a raw spark, dream, or worldbuilding idea into a watertight, anti-ai-slop story or screenplay. enforces director-led creative control across 4 staged roles—brainstorm director (idea coordinate + causal why-probing + 3 genre directions), story architect (robert mckee's 6 elements with therefore/but pressure-cooker progression and genuine crisis dilemma), ruthless script doctor (6-point flaw audit), and scene-by-scene anti-ai-slop drafter (10–12 scene cards + zero emotion-telling / cliché blacklist). trigger when the user wants to turn a spark/brainstorm into a story, build a 6-element plot outline, cure middle-act sag, ruthlessly critique a story outline, or write screenplay/fiction scenes without ai clichés (把点子变成好故事/故事六要素/ai编剧室/毒舌剧本医生/分场大纲/去ai味写作). 编剧室 多agent碰撞 故事孵化  references/01-story-six-elements-and-cases.md references/02-ai-writers-room-prompts-and-anti-slop.md "
     },
     {
-      "index": 28,
-      "code": "SK-28",
+      "index": 29,
+      "code": "SK-29",
       "id": "interdisciplinary-mental-models-50",
       "name": "interdisciplinary-mental-models-50",
       "title": "大跨学科思维模型 · 50 条破局武器 (Interdisciplinary Mental Models)",
@@ -7729,8 +9115,8 @@
       "searchable": "interdisciplinary-mental-models-50 大跨学科思维模型 · 50 条破局武器 (interdisciplinary mental models) 大跨学科思维模型 · 50 条破局武器（interdisciplinary mental models: 50 weapons）。 基于 @stanleysobest 10 张高密度典藏信息图（set 02，1680×3120）完整转录与算法化构建： 横跨物理学、棋手博弈论、逆向数学、复利金融、塔勒布反脆弱、奥卡姆极简主义、微观经济学、 贝叶斯概率论、无许可杠杆与系统动力学 10 大跨学科底层模型，凝练为 50 条可执行破局心法。 适用场景：商业定位与职业重大抉择、复杂系统排障、防止先甜后苦决策反噬、资产与时间杠铃配置、 打破信息滞后导致的盲从，以及用量化计算器进行 72 法则、贝叶斯胜率更新与机会成本审校。 思维模型50 跨学科 反脆弱 贝叶斯  references/50-lessons-complete-handbook.md references/decision-workbench-templates.md references/mental-models-50.json references/source-tweet.md scripts/mental_models_cli.py"
     },
     {
-      "index": 29,
-      "code": "SK-29",
+      "index": 30,
+      "code": "SK-30",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -7902,8 +9288,8 @@
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 30,
-      "code": "SK-30",
+      "index": 31,
+      "code": "SK-31",
       "id": "muse-beat-cut-anthology",
       "name": "muse-beat-cut-anthology",
       "title": "Muse 百集音乐卡点大合集工作流",
@@ -8155,8 +9541,8 @@
       "searchable": "muse-beat-cut-anthology muse 百集音乐卡点大合集工作流 用对话式编程环境（muse + python + ffmpeg）把多季多集系列 ai 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（bpm/首拍/逐拍 rms）、高潮锚点反推切片起点、十朝代双语 ass 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 ai 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 ffmpeg 批渲染流水线时触发。 百集合集 音乐卡点 ffmpeg muse  references/ass-grading-intro-spec.md references/beat-and-slice-engine.md references/source-prompts-and-cases.md scripts/anthology_beat_planner.py"
     },
     {
-      "index": 31,
-      "code": "SK-31",
+      "index": 32,
+      "code": "SK-32",
       "id": "muse-image-prompt-debugging",
       "name": "muse-image-prompt-debugging",
       "title": "Muse 原生出图 5 维对齐与误拦排错工作流 (Muse Image Prompt Debugging)",
@@ -8370,8 +9756,8 @@
       "searchable": "muse-image-prompt-debugging muse 原生出图 5 维对齐与误拦排错工作流 (muse image prompt debugging) muse 原生出图 5 维提示词对齐与误拦排错工作流（muse image prompt debugging & 5-factor alignment）。 完整整理 @bigcaiyu（柴主）一晚实测 20+ 张样本总结的 5 条底层出图与过审规律、完整 a/b 实测证据链、 11 张对照样本图与纯标准库提示词诊断/单变量控制排错 cli。 核心方法论：量化数字定比例、场景与道具撑起动作叙事、穿搭加层与浅色/中性词做视觉对冲、 姿势与构图权重优先于规格参数、被误拦后每次仅换一个控制变量并按概率带抽样验证（至少 2 张对照）。 适用于时尚人像、商业视觉、角色设定与写实生活场景在 muse 原生出图中的稳定性调优与提示词排错。 muse生图 过审规律 控制变量 提示词调试  references/controlled-variable-debug-templates.md references/muse-5-rules-empirical-handbook.md references/visual-comparison-gallery.md scripts/muse_prompt_debugger.py"
     },
     {
-      "index": 32,
-      "code": "SK-32",
+      "index": 33,
+      "code": "SK-33",
       "id": "muse-skills-atlas",
       "name": "muse-skills-atlas",
       "title": "Muse 技能与玩法大全 (134 Skills + 21 Plugins Atlas)",
@@ -8493,8 +9879,8 @@
       "searchable": "muse-skills-atlas muse 技能与玩法大全 (134 skills + 21 plugins atlas) muse 技能与玩法大全（muse skills & playbooks atlas）：基于 @jasperdai999 整理并核验的 134 条开源 skill + 21 个开源插件（合计 155 项，横跨视频与内容、写作、营销与销售、seo 与 ai 搜索、商业、设计、效率、职业、 日常生活、开发与部署 10 大分类）构建的离线检索库与进阶部署手册。 同时涵盖 4 套高价值实战玩法：192g 显存 mi300x（魔搭/amd）手机端跑 comfyui+wan2.2 短剧、 cloudflare r2 中转 + postflow 住宅网络错峰分发自动化矩阵、museconnect/muse-cli 聊天与终端接入安全规范， 以及 5 天从入门到自动化的渐进路线。 muse大全 155项工具 192g短剧 自动分发  references/advanced-playbooks-192g-and-distribution.md references/catalog-134-skills-and-21-plugins.md references/muse-skills-index.json references/source-article.md scripts/muse_atlas_cli.py"
     },
     {
-      "index": 33,
-      "code": "SK-33",
+      "index": 34,
+      "code": "SK-34",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -8667,8 +10053,8 @@
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 34,
-      "code": "SK-34",
+      "index": 35,
+      "code": "SK-35",
       "id": "one-person-company-20-agents",
       "name": "one-person-company-20-agents",
       "title": "一人公司 20 个 AI 员工完整蓝图与提示词库 (One-Person Company 20 AI Agents)",
@@ -9130,8 +10516,8 @@
       "searchable": "one-person-company-20-agents 一人公司 20 个 ai 员工完整蓝图与提示词库 (one-person company 20 ai agents) 一人公司 20 个 ai 员工完整蓝图、提示词库与团队编排系统（one-person company 20 ai agents）。 完整整合 @tanghulu188（夏木grow）中文 20 张精编图卡 + 「ai 团队负责人」top-5 裁剪优先搭建提示词， 以及原帖 @alex_prompter《i am begging you to build these 20 ai agents before 2027》全部 20 张英文原版图卡 （共 40 张双语高清卡 + 1 张总览架构图）与纯标准库检索/排序/编排 cli。 覆盖 5 大职能部门（管好工作 01–04 / 做大生意 05–08 / 想得更好 09–12 / 做东西 13–16 / 保护自己 17–20）， 每个员工均附即贴即用的 `<job>...<schedule>` 完整提示词、4 步流程、连接工具与人类审批门禁。 一人公司 20个ai员工 agent提示词库 流程自动化  references/agents-01-to-10-work-and-growth.md references/agents-11-to-20-think-build-protect.md references/bilingual-40-cards-gallery.md references/team-lead-meta-orchestrator.md scripts/ai_team_roster_cli.py"
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -9280,8 +10666,8 @@
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "painterly-3d-oneshot-animation",
       "name": "painterly-3d-oneshot-animation",
       "title": "电影级「三渲二」AI 动画与丝滑一镜到底全流程工作流 (Painterly 2.5D/3D One-Shot Animation)",
@@ -9509,8 +10895,8 @@
       "searchable": "painterly-3d-oneshot-animation 电影级「三渲二」ai 动画与丝滑一镜到底全流程工作流 (painterly 2.5d/3d one-shot animation) 电影级「三渲二油画厚涂」ai 动画短片与丝滑一镜到底全流程工作流（painterly 2.5d/3d one-shot animation）。 完整整合 @xinwen2001（星星ai）爆款 46 秒短片《当世界不再刻薄 / less mean, more light》（播放 193k+）全流程复盘、 10 张高清制作图谱（6 种三渲二方向排雷、6 大生图模型同题横评、3:4 主角视觉锚点定妆、3×3 九宫格分镜板）、 6 支实拍视频（完整 46 秒成片 + 5 段 kling 4.5 preview 运镜示范）与纯标准库导演提示词 cli。 涵盖：情绪内核与视觉隐喻设计、midjourney 纯文字防塑料感 4 咒语、`--oref`/`--cref` 锁脸法、 kling 4.5「九宫格分镜板」变相多参法、三大跨场景一镜到底视觉锚点、四段式导演控制结构与冷暖色温镜像闭环。 三渲二厚涂 kling 4.5 九宫格分镜板 一镜到底  references/full-workflow-and-model-benchmark.md references/painterly-prompt-and-director-scripts.md references/visual-and-video-assets-gallery.md scripts/painterly_oneshot_cli.py"
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -9798,8 +11184,8 @@
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -10398,8 +11784,8 @@
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 39,
-      "code": "SK-39",
+      "index": 40,
+      "code": "SK-40",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -10635,8 +12021,8 @@
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 40,
-      "code": "SK-40",
+      "index": 41,
+      "code": "SK-41",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -10912,8 +12298,8 @@
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 41,
-      "code": "SK-41",
+      "index": 42,
+      "code": "SK-42",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -11347,8 +12733,8 @@
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 42,
-      "code": "SK-42",
+      "index": 43,
+      "code": "SK-43",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -11599,8 +12985,8 @@
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 43,
-      "code": "SK-43",
+      "index": 44,
+      "code": "SK-44",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -11863,8 +13249,8 @@
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 44,
-      "code": "SK-44",
+      "index": 45,
+      "code": "SK-45",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -12024,8 +13410,8 @@
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 45,
-      "code": "SK-45",
+      "index": 46,
+      "code": "SK-46",
       "id": "socratic-ai-thinking",
       "name": "socratic-ai-thinking",
       "title": "如何用苏格拉底方法搭配 AI，像天才一样思考 (Socratic AI Thinking)",
@@ -12219,8 +13605,8 @@
       "searchable": "socratic-ai-thinking 如何用苏格拉底方法搭配 ai，像天才一样思考 (socratic ai thinking) 《如何用苏格拉底方法搭配 ai，像天才一样思考》（socratic ai thinking）。 完整整合 @lanniefafa（lannie发发）10 页 2160×2880 深度编辑实操指南、10 篇权威同行评审研究证据 （pnas 2025 `-17%` ai 拐杖伤害、哈佛 scientific reports 2025 `2×+` 学习增益、耶鲁解释深度错觉、 斯坦福 science 2026 ai 谄媚率 `+50%` 与 `51%` 帮错方背书）、r. w. paul 六类苏格拉底提问、 1 条核心系统提示词、4 种进阶盘问玩法、5 大场景开场白、5 个常见陷阱、每日 10 分钟苏格拉底仪式及纯标准库 cli。 核心底线：用 ai 打磨你的思考，而不是替代你的思考；别再向 ai 要答案，让它一次一问交叉盘问你。 苏格拉底提问 反ai谄媚 六类追问 每日思考仪式  references/prompts-scenarios-and-ritual-kit.md references/socratic-ai-empirical-handbook.md references/ten-editorial-pages-gallery.md scripts/socratic_ai_cli.py"
     },
     {
-      "index": 46,
-      "code": "SK-46",
+      "index": 47,
+      "code": "SK-47",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -12484,8 +13870,8 @@
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 47,
-      "code": "SK-47",
+      "index": 48,
+      "code": "SK-48",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -12749,8 +14135,8 @@
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 48,
-      "code": "SK-48",
+      "index": 49,
+      "code": "SK-49",
       "id": "tenx-domain-mastery-loop",
       "name": "tenx-domain-mastery-loop",
       "title": "如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)",
@@ -12880,8 +14266,8 @@
       "searchable": "tenx-domain-mastery-loop 如何 10 倍速掌握陌生领域：语义树 × ai 递归 × 原子概念实战系统 (10x domain mastery loop) 《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x domain mastery loop）。 完整整理 @yzn_apple（wangwang yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」cli。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → ai 辅助 3–5 轮递归费曼 → 含 ai 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。 10倍速学习 语义树三要素 ai递归费曼 原子概念库  references/10x-learning-architecture-handbook.md references/ai-prompts-and-atomic-concept-templates.md references/visual-architecture-guide.md scripts/tenx_mastery_cli.py"
     },
     {
-      "index": 49,
-      "code": "SK-49",
+      "index": 50,
+      "code": "SK-50",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -13113,8 +14499,8 @@
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 50,
-      "code": "SK-50",
+      "index": 51,
+      "code": "SK-51",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -13376,8 +14762,8 @@
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 51,
-      "code": "SK-51",
+      "index": 52,
+      "code": "SK-52",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -13476,8 +14862,8 @@
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 52,
-      "code": "SK-52",
+      "index": 53,
+      "code": "SK-53",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -13756,8 +15142,8 @@
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 53,
-      "code": "SK-53",
+      "index": 54,
+      "code": "SK-54",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -13921,8 +15307,8 @@
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 54,
-      "code": "SK-54",
+      "index": 55,
+      "code": "SK-55",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -14082,8 +15468,8 @@
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 55,
-      "code": "SK-55",
+      "index": 56,
+      "code": "SK-56",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",

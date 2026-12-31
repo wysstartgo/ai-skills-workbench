@@ -116,6 +116,7 @@ SKILL_CATEGORY_MAP = {
     "socratic-ai-thinking": "cognition-parenting",
     "one-person-company-20-agents": "engineering-ui",
     "focus-science-8-rules": "cognition-parenting",
+    "gpt-game-3d-studio": "engineering-ui",
 }
 
 SKILL_TAGS_MAP = {
@@ -174,6 +175,7 @@ SKILL_TAGS_MAP = {
     "socratic-ai-thinking": ["苏格拉底提问", "反AI谄媚", "六类追问", "每日思考仪式"],
     "one-person-company-20-agents": ["一人公司", "20个AI员工", "Agent提示词库", "流程自动化"],
     "focus-science-8-rules": ["专注力科学", "注意力残留", "如果那么计划", "睡眠债"],
+    "gpt-game-3d-studio": ["3D网页游戏", "GPT-6.3", "Tripo MCP", "9.5双评审"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}

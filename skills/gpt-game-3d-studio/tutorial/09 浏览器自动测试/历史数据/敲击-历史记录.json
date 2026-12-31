@@ -1,0 +1,165 @@
+{
+  "url": "TRACEBOUND-40.3.html?trial=echo&capture&isolated&high",
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 60,
+  "logic": [
+    "early mount blocked",
+    "one knock per press",
+    "pause and resume",
+    "restored partial interaction",
+    "one reply only",
+    "legacy ride mounts directly"
+  ],
+  "cues": [
+    [
+      0.7249999999999999,
+      "tinCall",
+      1.42,
+      -67.31
+    ],
+    [
+      1.4249999999999974,
+      "tinCall",
+      1.42,
+      -67.31
+    ],
+    [
+      2.724999999999993,
+      "clawReply",
+      1.42,
+      -67.31
+    ]
+  ],
+  "issues": [],
+  "frames": [
+    {
+      "frame": 0,
+      "name": "wait",
+      "goal": "",
+      "hint": "",
+      "staffGap": 0.605539694934035,
+      "answer": 0,
+      "phase": "invite",
+      "draws": 96,
+      "gl": 0
+    },
+    {
+      "frame": 30,
+      "name": "ready",
+      "goal": "",
+      "hint": "",
+      "staffGap": 0.6051392870787077,
+      "answer": 0,
+      "phase": "invite",
+      "draws": 96,
+      "gl": 0
+    },
+    {
+      "frame": 44,
+      "name": "first",
+      "goal": "再敲一次",
+      "hint": "J　敲第二下",
+      "staffGap": 3.885780586188048e-16,
+      "answer": 0,
+      "phase": "invite",
+      "draws": 98,
+      "gl": 0
+    },
+    {
+      "frame": 72,
+      "name": "lift",
+      "goal": "再敲一次",
+      "hint": "J　敲第二下",
+      "staffGap": 0.6051475935957277,
+      "answer": 0,
+      "phase": "invite",
+      "draws": 98,
+      "gl": 0
+    },
+    {
+      "frame": 86,
+      "name": "second",
+      "goal": "",
+      "hint": "",
+      "staffGap": 1.6653345369377348e-16,
+      "answer": 0,
+      "phase": "invite",
+      "draws": 100,
+      "gl": 0
+    },
+    {
+      "frame": 138,
+      "name": "listen",
+      "goal": "",
+      "hint": "",
+      "staffGap": 0.6359347313135555,
+      "answer": 0.05759910300765895,
+      "phase": "invite",
+      "draws": 96,
+      "gl": 0
+    },
+    {
+      "frame": 164,
+      "name": "answer",
+      "goal": "",
+      "hint": "",
+      "staffGap": 0.6562737004960996,
+      "answer": 1,
+      "phase": "invite",
+      "bond": true,
+      "draws": 98,
+      "gl": 0
+    },
+    {
+      "frame": 204,
+      "name": "reunion",
+      "goal": "原来……一直是你啊。",
+      "hint": "",
+      "staffGap": 0.4645369027959595,
+      "answer": 0.02066666541955155,
+      "phase": "invite",
+      "bond": true,
+      "draws": 98,
+      "gl": 0
+    },
+    {
+      "frame": 340,
+      "name": "saddle",
+      "goal": "它俯下了身子",
+      "hint": "E　踏上巨钳的背",
+      "staffGap": 0.46415345972191335,
+      "answer": 0,
+      "phase": "invite",
+      "bond": true,
+      "draws": 96,
+      "gl": 0
+    },
+    {
+      "frame": 400,
+      "name": "mount",
+      "goal": "同 行",
+      "hint": "",
+      "staffGap": 0.46415345972191335,
+      "answer": 0,
+      "phase": "mount",
+      "bond": true,
+      "draws": 92,
+      "gl": 0
+    },
+    {
+      "frame": 530,
+      "name": "run",
+      "goal": "逃离崩塌的王宫",
+      "hint": "W 前进　A D 转向　R 冲锋",
+      "staffGap": 0.46415345972191335,
+      "answer": 0,
+      "phase": "run",
+      "bond": true,
+      "draws": 81,
+      "gl": 0
+    }
+  ]
+}

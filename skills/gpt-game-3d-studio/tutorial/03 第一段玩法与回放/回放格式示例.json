@@ -1,0 +1,31 @@
+{
+  "说明": "格式示例，演示在第 5 秒松手。字段需由项目实现，并非原作脚本的输入。",
+  "build": "prototype-01",
+  "start": "测试起点A",
+  "seed": 24,
+  "viewport": [
+    1280,
+    720
+  ],
+  "fixedStepHz": 60,
+  "sampleHz": 30,
+  "events": [
+    {
+      "step": 0,
+      "type": "keydown",
+      "code": "KeyW"
+    },
+    {
+      "step": 300,
+      "type": "keyup",
+      "code": "KeyW"
+    }
+  ],
+  "stopAfterSteps": 600,
+  "cameraTrack": "camera/player.json",
+  "compare": [
+    "纵向进度",
+    "奖励",
+    "关卡阶段"
+  ]
+}
