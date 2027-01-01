@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T03:30:13Z",
+  "generated_at": "2027-01-01T03:42:38Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 57,
+    "total_skills": 58,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 291,
-    "total_scripts": 84,
-    "total_images": 847,
-    "total_zip_bytes": 295984770,
-    "total_zip_human": "282.27 MB"
+    "total_refs": 294,
+    "total_scripts": 85,
+    "total_images": 863,
+    "total_zip_bytes": 299773000,
+    "total_zip_human": "285.89 MB"
   },
   "categories": [
     {
@@ -12474,6 +12474,249 @@ window.SKILLS_REGISTRY = {
     {
       "index": 42,
       "code": "SK-42",
+      "id": "poteto-56-agentic-engineering-atlas",
+      "name": "poteto-56-agentic-engineering-atlas",
+      "title": "土豆姐（`@poteto`）12 年 56 篇 Agent 工程封神图谱与原版咒语库",
+      "description": "土豆姐（Lauren Tan，@poteto）12 年全网 56 篇 Agent 工程与软件架构封神合集（基于 @LanGeNiu 长文总目录 + 35 条内嵌 @poteto 原帖原版咒语 + 5 大 GitHub 开源库实录 + 16 张高清信息图与原片封面）。覆盖 6 大日常踩坑痛点反查、3 条阶梯通关路线、7 层确定性工程清单、4 层反金字塔信任模型、AGENTS.md 盲测消融审计提示词、40 个专业唤醒词及纯 Python 路由与仓库散文审计 CLI。",
+      "category": "engineering-ui",
+      "tags": [
+        "土豆姐56篇",
+        "Agent工程",
+        "确定性护栏",
+        "原版提示词"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/poteto-56-agentic-engineering-atlas",
+        "skill_md": "skills/poteto-56-agentic-engineering-atlas/SKILL.md",
+        "zip": "dist/poteto-56-agentic-engineering-atlas.zip"
+      },
+      "stats": {
+        "total_files": 21,
+        "refs": 3,
+        "scripts": 1,
+        "images": 16,
+        "zip_bytes": 3788230,
+        "zip_human": "3.61 MB"
+      },
+      "cover_image": "assets/images/00_cover.jpg",
+      "images": [
+        "assets/images/00_cover.jpg",
+        "assets/images/fig_01_five_platforms_overview.jpg",
+        "assets/images/fig_02_three_step_prompt_loop.jpg",
+        "assets/images/fig_03_throughput_evolution_arc.jpg",
+        "assets/images/fig_04_yt_all_code_is_slop.jpg",
+        "assets/images/fig_05_yt_perfology_team_of_agents.jpg",
+        "assets/images/fig_06_yt_yc_ai_coworkers.jpg",
+        "assets/images/fig_07_yt_latent_space_bots.jpg",
+        "assets/images/fig_08_yt_matt_pocock_live.jpg",
+        "assets/images/fig_09_yt_peter_yang_14_bots.jpg",
+        "assets/images/fig_10_yt_grok_bot_live_qa.jpg",
+        "assets/images/fig_11_yt_react_conf_forget_memo.jpg",
+        "assets/images/fig_12_yt_tsconf_just_use_any.jpg",
+        "assets/images/fig_13_yt_singapore_to_spacex.jpg",
+        "assets/images/fig_14_em_pendulum_to_ai_manager.jpg",
+        "assets/images/fig_15_three_mastery_tracks.jpg"
+      ],
+      "refs": [
+        "references/56-works-complete-directory.md",
+        "references/github-ecosystem-and-blueprints.md",
+        "references/verbatim-prompts-and-vocabulary.md"
+      ],
+      "scripts": [
+        "scripts/poteto_atlas_cli.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/SKILL.md",
+          "kind": "doc",
+          "size": 8936,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/00_cover.jpg",
+          "kind": "image",
+          "size": 174268,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_01_five_platforms_overview.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_01_five_platforms_overview.jpg",
+          "kind": "image",
+          "size": 449717,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_02_three_step_prompt_loop.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_02_three_step_prompt_loop.jpg",
+          "kind": "image",
+          "size": 446842,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_03_throughput_evolution_arc.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_03_throughput_evolution_arc.jpg",
+          "kind": "image",
+          "size": 442435,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_04_yt_all_code_is_slop.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_04_yt_all_code_is_slop.jpg",
+          "kind": "image",
+          "size": 166342,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_05_yt_perfology_team_of_agents.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_05_yt_perfology_team_of_agents.jpg",
+          "kind": "image",
+          "size": 132278,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_06_yt_yc_ai_coworkers.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_06_yt_yc_ai_coworkers.jpg",
+          "kind": "image",
+          "size": 196493,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_07_yt_latent_space_bots.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_07_yt_latent_space_bots.jpg",
+          "kind": "image",
+          "size": 193595,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_08_yt_matt_pocock_live.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_08_yt_matt_pocock_live.jpg",
+          "kind": "image",
+          "size": 166746,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_09_yt_peter_yang_14_bots.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_09_yt_peter_yang_14_bots.jpg",
+          "kind": "image",
+          "size": 171406,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_10_yt_grok_bot_live_qa.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_10_yt_grok_bot_live_qa.jpg",
+          "kind": "image",
+          "size": 117134,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_11_yt_react_conf_forget_memo.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_11_yt_react_conf_forget_memo.jpg",
+          "kind": "image",
+          "size": 47607,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_12_yt_tsconf_just_use_any.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_12_yt_tsconf_just_use_any.jpg",
+          "kind": "image",
+          "size": 91806,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_13_yt_singapore_to_spacex.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_13_yt_singapore_to_spacex.jpg",
+          "kind": "image",
+          "size": 52838,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_14_em_pendulum_to_ai_manager.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_14_em_pendulum_to_ai_manager.jpg",
+          "kind": "image",
+          "size": 420186,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/fig_15_three_mastery_tracks.jpg",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/assets/images/fig_15_three_mastery_tracks.jpg",
+          "kind": "image",
+          "size": 496103,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/56-works-complete-directory.md",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/references/56-works-complete-directory.md",
+          "kind": "doc",
+          "size": 38259,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/github-ecosystem-and-blueprints.md",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/references/github-ecosystem-and-blueprints.md",
+          "kind": "doc",
+          "size": 17347,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/verbatim-prompts-and-vocabulary.md",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/references/verbatim-prompts-and-vocabulary.md",
+          "kind": "doc",
+          "size": 23479,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/poteto_atlas_cli.py",
+          "repo_path": "skills/poteto-56-agentic-engineering-atlas/scripts/poteto_atlas_cli.py",
+          "kind": "script",
+          "size": 25270,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "来源与溯源清单"
+        },
+        {
+          "level": 2,
+          "text": "一、遇到什么卡点？按 6 大痛点直接翻牌子"
+        },
+        {
+          "level": 2,
+          "text": "二、7 层确定性工程清单与 3 条最短通关路线"
+        },
+        {
+          "level": 3,
+          "text": "土豆姐「7 层确定性工程清单」（`#17`，310 万浏览）"
+        },
+        {
+          "level": 3,
+          "text": "三条最短通关路线（别一次啃 56 篇！）"
+        },
+        {
+          "level": 2,
+          "text": "三、配套 CLI 工具（纯 Python 3 标准库，零外部依赖）"
+        },
+        {
+          "level": 2,
+          "text": "四、参考文档导航"
+        }
+      ],
+      "markdown": "# 土豆姐（`@poteto`）12 年 56 篇 Agent 工程封神图谱与原版咒语库\n\n![土豆姐 56 篇合集封面](assets/images/00_cover.jpg)\n\n> **核心定位**：将 **Lauren Tan（土豆姐，`@poteto`）** 横跨 12 年（从新加坡设计职校自学、Netflix EM → Meta React Compiler → Cursor → SpaceXSI 单月 11,000 PR / 圣诞周 5,386 提交仅 3 次回滚的 Grok Bot）散落在 **5 大平台** 的 **56 篇代表作**，浓缩为一套**可直接按痛点反查、直接复制原版英文咒语、并附仓库散文审计 CLI** 的案头工程技能。\n\n## 来源与溯源清单\n\n| 来源模块 | 作者 / 整理者 | 链接 | 内容摘要 |\n| --- | --- | --- | --- |\n| 中文全景总目录长文 | LanGe (`@LanGeNiu`) | https://x.com/LanGeNiu/status/2138619869272973429 | 2026-12-31 发布；《土豆姐 12 年全网 56 篇封神干货合集（分平台×场景×带解读）》（X Article `2138580793262010368`，16 张配图、35 条内嵌原帖、40 条跨平台直达链接） |\n| 源作者主页 | Lauren Tan (`@poteto`) | https://x.com/poteto | 8 篇 X 深度长文 + 26 条高赞咒语与架构帖（本技能已抓取并归档全部 35 条内嵌原帖完整英文原文） |\n| 社区早期整理站 | `poteto.fyi` | https://poteto.fyi | 社区早期归档致敬来源 |\n| 个人独立博客 | `no.lol` | https://www.no.lol/ | 2014–2020 年工程管理、TypeScript 编译器与沟通底座长文（精选 6 篇） |\n| 开源核心仓库 | GitHub (`poteto` / `cursor`) | [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) · [`noodle`](https://github.com/poteto/noodle) · [`how`](https://github.com/poteto/how) · [`brainmaxxing`](https://github.com/poteto/brainmaxxing) · [`verification-skill-example`](https://github.com/poteto/verification-skill-example) · [`hiring-without-whiteboards`](https://github.com/poteto/hiring-without-whiteboards) | 60 技能 + 24 原则官方插件库、Go 多 Agent 编排器、持久记忆库与 Feature Map 样板间（另可配合工作台内 `pstack-craft-suite` 食用） |\n| 线上实机游乐场 | `tibo.dog` | https://tibo.dog/ | 4 天 1,150 个 PR 打造、124 KB gzipped、`.hot.ts` 零内存分配与 TLA+ 验证的在线像素幸存者游戏 |\n\n---\n\n## 一、遇到什么卡点？按 6 大痛点直接翻牌子\n\n| 痛点场景 | 推荐立刻查阅的编号 | 一句话核心破局动作 |\n| --- | --- | --- |\n| **卡点 1 · 怕 AI 听不懂人话、白跑一小时改错方向** | `#14 复述目标` + `#01 深度编码` | 动工前花 10 秒运行 `/in-your-own-words`：`restate in your own words what you think my goals are...` |\n| **卡点 2 · 叫 AI 重构/优化，它只敷衍改两三行** | `#09 妄想提示词` + `#10 狂暴提示词` + `#11 词汇即能力` + `#12 /reframe` | 用 100x / 删半数代码不破功能逼模型跳出局部最优，并用精准专业术语直接唤醒教科书级实现 |\n| **卡点 3 · AI 越写代码库越烂、AGENTS.md 越堆越厚** | `#17 7层确定性清单` + `#18 信任反金字塔` + `#19 Shift Left` + `#20 代码库即记忆` + `#21 /no-comments` + `#22 非结构化文本负债` + `#23 .hot.ts` + `#35 All Code Is Slop` | 99% 注释清零；每次纠错喊 `\"shift left\"` 焊进类型/Lint/CI；对散文规则做盲测消融删光无效文本 |\n| **卡点 4 · 不敢让 Agent 自动合代码，天天人肉点测试** | `#05 pstack 验证指南` + `#24 消融审计` + `#25 empirically` + `#26 实证胜过对抗审查` + `#27 /statechart` + `#28 Feature Map` + `#54 官方样板` | 给项目建 30 文件级行为 Feature Map + 自验证 Skill，提示词撒 `prove empirically`，把 Token 花在实证与 TLA+ 而非口水 Diff 审查 |\n| **卡点 5 · 想并发十几个 Agent/Bot 但互相踩踏失控** | `#29 雇 AI 当工程经理` + `#31 Grok Bot 团队` + `#32 特种 Bot 样板` + `#33 高产出管理` + `#38 YC` + `#39 Latent Space` | 权限隔离 + 定时轮询改 Webhook 事件驱动 + 3 分钟内极速门禁 + 全场唯一写者 **Lander** 合入 `main` |\n| **卡点 6 · 纠结 AI 时代程序员出路与管理选择** | `#30 语言即 Harness` + `#34 写作即思考` + `#45–#50 no.lol 博客` | 往框架、库、验证基建与语言层上移；**永远亲手写作保持思考精度**；在管理与手艺间主动选择杠杆 |\n\n---\n\n## 二、7 层确定性工程清单与 3 条最短通关路线\n\n![三步闭环：先让AI复述 → 妄想目标放大 → 废话焊成Lint](assets/images/fig_02_three_step_prompt_loop.jpg)\n\n### 土豆姐「7 层确定性工程清单」（`#17`，310 万浏览）\n把 Agent 判断尽可能往前推成**机器确定的硬约束**，前 6 层全部由机器把关，Rules/Skills/Prompts 仅排第 7 层兜底：\n1. **Codebase Shape（代码库形态）**：强类型、让非法状态不可表示、深模块与清晰边界、AST Codemod、删死代码。\n2. **Static Analysis（静态分析）**：类型检查、自定义 Lint（如 `.hot.ts` 禁分配、禁注释）、导入边界与无用导出检测。\n3. **Testing（分层测试）**：重集成与 E2E、快照/黄金测试、属性测试与模糊测试、差分/契约/变异测试。\n4. **Formal Methods（形式化方法）**：TLA+ 状态机模型检查、Lean/Coq 证明、Z3 SMT 求解。\n5. **Runtime（运行时验证）**：运行时断言与不变量、确定性模拟与录制回放、可观测性与灰度。\n6. **Feedback Loop（极速反馈闭环）**：CI 门禁（压到 2–3 分钟级）、可复现沙盒构建、盲测 Eval。\n7. **Agent Judgment（兜底散文判断）**：仅把上面 6 层工具都决定不了的少量判断留给 Rules / Skills / Prompts，且必须跑消融实验证明其提分。\n\n### 三条最短通关路线（别一次啃 56 篇！）\n\n![三条最短通关路线](assets/images/fig_15_three_mastery_tracks.jpg)\n\n- **路线 A · 单兵极速破冰（1 小时 · 零代码改造）**：`#14 复述目标` → `#09 妄想提示词` + `#11 词汇即能力` → `#25 empirically`。\n- **路线 B · Tech Lead 代码库防腐（1 个周末 · 告别 AI 屎山）**：17 分钟看 `#35 All Code Is Slop` → `#17 7 层清单` + `#21 /no-comments` → 跑 `#24 四步消融审计 Prompt` + `#19 Shift Left` 焊成自定义 Lint。\n- **路线 C · 多 Bot 无人值守流水线（进阶）**：装 `#51 pstack` + 仿 `#54 verification-skill-example` 写 Feature Map → 听 `#38 YC` & `#39 Latent Space` → 对照 `#29 雇 AI 当工程经理` 落地唯一写者 Lander 与极速门禁。\n\n---\n\n## 三、配套 CLI 工具（纯 Python 3 标准库，零外部依赖）\n\n本技能内置 [`scripts/poteto_atlas_cli.py`](scripts/poteto_atlas_cli.py)，全部命令支持 `--json` 输出：\n\n```bash\n# 1) 按日常踩坑场景或关键词诊断，直达对应编号、原版咒语与破局动作\npython3 scripts/poteto_atlas_cli.py diagnose --pain codebase-slop\n\n# 2) 按当前阶段输出 3 条阶梯通关路线之一（solo / tech-lead / multi-bot）\npython3 scripts/poteto_atlas_cli.py track --name tech-lead\n\n# 3) 直接打印可直接复制的 @poteto 原版英文咒语（支持 list 查看全部 10 条）\npython3 scripts/poteto_atlas_cli.py spell --name ablation-audit\n\n# 4) 检索土豆姐 40 个精准唤醒词（12 工程/UX 词 + 28 游戏手感词）\npython3 scripts/poteto_atlas_cli.py vocab --category engineering\n\n# 5) 落地 #24 第一步：扫描任意本地仓库面向 Agent 的散文字节数、膨胀预警与 A/B/C 消融模板\npython3 scripts/poteto_atlas_cli.py audit-prose --repo /path/to/your/repo\n```\n\n---\n\n## 四、参考文档导航\n\n- [`references/56-works-complete-directory.md`](references/56-works-complete-directory.md)：5 大平台 × 56 篇完整总目录（保留 `@LanGeNiu` 完整解读、全部链接与 15 张原片封面/手绘信息图）。\n- [`references/verbatim-prompts-and-vocabulary.md`](references/verbatim-prompts-and-vocabulary.md)：从 35 条 `@poteto` 原帖提取的完整英文原版咒语大全（妄想/狂暴/复述/追赶/信任反金字塔/禁注释/4 步盲测消融/实证/音频规格/Grok Bot 建队指南）+ 40 个高杠杆唤醒词表。\n- [`references/github-ecosystem-and-blueprints.md`](references/github-ecosystem-and-blueprints.md)：6 大开源仓库与 `tibo.dog` 实战底座拆解（`pstack`、`noodle`、`how`、`brainmaxxing`、`verification-skill-example`、`hiring-without-whiteboards`）。\n",
+      "frontmatter": {
+        "name": "poteto-56-agentic-engineering-atlas",
+        "description": "土豆姐（Lauren Tan，@poteto）12 年全网 56 篇 Agent 工程与软件架构封神合集（基于 @LanGeNiu 长文总目录 + 35 条内嵌 @poteto 原帖原版咒语 + 5 大 GitHub 开源库实录 + 16 张高清信息图与原片封面）。覆盖 6 大日常踩坑痛点反查、3 条阶梯通关路线、7 层确定性工程清单、4 层反金字塔信任模型、AGENTS.md 盲测消融审计提示词、40 个专业唤醒词及纯 Python 路由与仓库散文审计 CLI。"
+      },
+      "searchable": "poteto-56-agentic-engineering-atlas 土豆姐（`@poteto`）12 年 56 篇 agent 工程封神图谱与原版咒语库 土豆姐（lauren tan，@poteto）12 年全网 56 篇 agent 工程与软件架构封神合集（基于 @langeniu 长文总目录 + 35 条内嵌 @poteto 原帖原版咒语 + 5 大 github 开源库实录 + 16 张高清信息图与原片封面）。覆盖 6 大日常踩坑痛点反查、3 条阶梯通关路线、7 层确定性工程清单、4 层反金字塔信任模型、agents.md 盲测消融审计提示词、40 个专业唤醒词及纯 python 路由与仓库散文审计 cli。 土豆姐56篇 agent工程 确定性护栏 原版提示词  references/56-works-complete-directory.md references/github-ecosystem-and-blueprints.md references/verbatim-prompts-and-vocabulary.md scripts/poteto_atlas_cli.py"
+    },
+    {
+      "index": 43,
+      "code": "SK-43",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -12749,8 +12992,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 43,
-      "code": "SK-43",
+      "index": 44,
+      "code": "SK-44",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -13184,8 +13427,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 44,
-      "code": "SK-44",
+      "index": 45,
+      "code": "SK-45",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -13436,8 +13679,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 45,
-      "code": "SK-45",
+      "index": 46,
+      "code": "SK-46",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -13700,8 +13943,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 46,
-      "code": "SK-46",
+      "index": 47,
+      "code": "SK-47",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -13861,8 +14104,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 47,
-      "code": "SK-47",
+      "index": 48,
+      "code": "SK-48",
       "id": "socratic-ai-thinking",
       "name": "socratic-ai-thinking",
       "title": "如何用苏格拉底方法搭配 AI，像天才一样思考 (Socratic AI Thinking)",
@@ -14056,8 +14299,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "socratic-ai-thinking 如何用苏格拉底方法搭配 ai，像天才一样思考 (socratic ai thinking) 《如何用苏格拉底方法搭配 ai，像天才一样思考》（socratic ai thinking）。 完整整合 @lanniefafa（lannie发发）10 页 2160×2880 深度编辑实操指南、10 篇权威同行评审研究证据 （pnas 2025 `-17%` ai 拐杖伤害、哈佛 scientific reports 2025 `2×+` 学习增益、耶鲁解释深度错觉、 斯坦福 science 2026 ai 谄媚率 `+50%` 与 `51%` 帮错方背书）、r. w. paul 六类苏格拉底提问、 1 条核心系统提示词、4 种进阶盘问玩法、5 大场景开场白、5 个常见陷阱、每日 10 分钟苏格拉底仪式及纯标准库 cli。 核心底线：用 ai 打磨你的思考，而不是替代你的思考；别再向 ai 要答案，让它一次一问交叉盘问你。 苏格拉底提问 反ai谄媚 六类追问 每日思考仪式  references/prompts-scenarios-and-ritual-kit.md references/socratic-ai-empirical-handbook.md references/ten-editorial-pages-gallery.md scripts/socratic_ai_cli.py"
     },
     {
-      "index": 48,
-      "code": "SK-48",
+      "index": 49,
+      "code": "SK-49",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -14321,8 +14564,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 49,
-      "code": "SK-49",
+      "index": 50,
+      "code": "SK-50",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -14586,8 +14829,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 50,
-      "code": "SK-50",
+      "index": 51,
+      "code": "SK-51",
       "id": "tenx-domain-mastery-loop",
       "name": "tenx-domain-mastery-loop",
       "title": "如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)",
@@ -14717,8 +14960,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "tenx-domain-mastery-loop 如何 10 倍速掌握陌生领域：语义树 × ai 递归 × 原子概念实战系统 (10x domain mastery loop) 《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x domain mastery loop）。 完整整理 @yzn_apple（wangwang yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」cli。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → ai 辅助 3–5 轮递归费曼 → 含 ai 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。 10倍速学习 语义树三要素 ai递归费曼 原子概念库  references/10x-learning-architecture-handbook.md references/ai-prompts-and-atomic-concept-templates.md references/visual-architecture-guide.md scripts/tenx_mastery_cli.py"
     },
     {
-      "index": 51,
-      "code": "SK-51",
+      "index": 52,
+      "code": "SK-52",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -14950,8 +15193,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 52,
-      "code": "SK-52",
+      "index": 53,
+      "code": "SK-53",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -15213,8 +15456,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 53,
-      "code": "SK-53",
+      "index": 54,
+      "code": "SK-54",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -15313,8 +15556,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 54,
-      "code": "SK-54",
+      "index": 55,
+      "code": "SK-55",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -15593,8 +15836,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 55,
-      "code": "SK-55",
+      "index": 56,
+      "code": "SK-56",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -15758,8 +16001,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 56,
-      "code": "SK-56",
+      "index": 57,
+      "code": "SK-57",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -15919,8 +16162,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 57,
-      "code": "SK-57",
+      "index": 58,
+      "code": "SK-58",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
