@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="55%" stop-color="#F3ECDE"/>
+      <stop offset="100%" stop-color="#EBE2D0"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F9DF5A"/>
+      <stop offset="100%" stop-color="#F3C941"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E1B16" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="460" fill="url(#bg)"/>
+  <!-- Subtle editorial grid -->
+  <g stroke="#1E1B16" stroke-opacity="0.05" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="460"/>
+    <line x1="640" y1="0" x2="640" y2="460"/>
+    <line x1="1140" y1="0" x2="1140" y2="460"/>
+    <line x1="0" y1="56" x2="1200" y2="56"/>
+    <line x1="0" y1="408" x2="1200" y2="408"/>
+  </g>
+
+  <!-- Left editorial headline block -->
+  <text x="72" y="92" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#5A5243" letter-spacing="2">AI PERSONAL WRITING EDITOR · 20 FRAMEWORKS</text>
+  <rect x="72" y="108" width="176" height="28" rx="4" fill="url(#accentBar)"/>
+  <text x="84" y="127" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1E1B16">中英 40 张原卡 · 改前/改后</text>
+
+  <text x="72" y="198" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="52" font-weight="700" fill="#181612">把 AI 变成私人编辑</text>
+  <text x="72" y="260" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="44" font-weight="700" fill="#181612">20 大经典写作框架</text>
+
+  <rect x="72" y="284" width="510" height="34" rx="3" fill="#F9E46A" fill-opacity="0.85"/>
+  <text x="84" y="307" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#1A1814">亚马逊 · 麦肯锡 · 美军 BLUF · 奥威尔 · 奥格威 · 皮克斯 · Stripe</text>
+
+  <text x="72" y="356" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="16" fill="#4A4336">保留你的声音与原创思考 · 消除弱句冗余与 AI 机械味 · 零编造事实</text>
+  <text x="72" y="384" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="14" fill="#6E6454">源作者 @WillStrategist  ·  中文重制 @boooogifq  ·  附 5 合 1 审稿 CLI</text>
+
+  <!-- Right 5-pillar framework deck -->
+  <g filter="url(#cardShadow)">
+    <!-- Card 1 -->
+    <rect x="676" y="72" width="222" height="100" rx="10" fill="#F9E8E4" stroke="#E0C3BC" stroke-width="1"/>
+    <text x="692" y="98" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#8B3A2B">01 · 故事与钩子</text>
+    <text x="692" y="124" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="15" font-weight="600" fill="#1E1B16">皮克斯故事脊柱</text>
+    <text x="692" y="148" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#52493D">舒格曼滑滑梯 · 标题 4U</text>
+
+    <!-- Card 2 -->
+    <rect x="914" y="72" width="222" height="100" rx="10" fill="#E3F0EC" stroke="#BDD6CE" stroke-width="1"/>
+    <text x="930" y="98" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#1D5B4C">02 · 邮件与高效协作</text>
+    <text x="930" y="124" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="15" font-weight="600" fill="#1E1B16">美军 BLUF · 奥格威</text>
+    <text x="930" y="148" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#52493D">忙碌读者 6 原则 · 关键词主题</text>
+
+    <!-- Card 3 -->
+    <rect x="676" y="186" width="222" height="100" rx="10" fill="#F7EECE" stroke="#DFCFA0" stroke-width="1"/>
+    <text x="692" y="212" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#7A5A10">03 · 决策与严密论证</text>
+    <text x="692" y="238" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="15" font-weight="600" fill="#1E1B16">麦肯锡金字塔 · SCQA</text>
+    <text x="692" y="262" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#52493D">亚马逊 6 页备忘录 · Basecamp</text>
+
+    <!-- Card 4 -->
+    <rect x="914" y="186" width="222" height="100" rx="10" fill="#EAE6F6" stroke="#CCC3E6" stroke-width="1"/>
+    <text x="930" y="212" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#4B3B7A">04 · 去冗余与自然口吻</text>
+    <text x="930" y="238" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="15" font-weight="600" fill="#1E1B16">奥威尔 6 规则 · 津瑟</text>
+    <text x="930" y="262" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#52493D">Paul Graham · 海明威星报</text>
+
+    <!-- Card 5 (wide bottom) -->
+    <rect x="676" y="300" width="460" height="92" rx="10" fill="#1E1B16"/>
+    <text x="696" y="330" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#F9E46A">05 · 说服转化与清晰说明</text>
+    <text x="696" y="356" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#FAF6EE">AIDA · PAS · PASTOR · Stripe 脚注 · 谷歌技术写作</text>
+    <text x="696" y="378" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#C7BFA9">每套框架均附改前/改后案例 + 私人编辑大师提示词 + 自动化审稿脚本</text>
+  </g>
+</svg>

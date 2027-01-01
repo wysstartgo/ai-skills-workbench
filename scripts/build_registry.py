@@ -117,6 +117,7 @@ SKILL_CATEGORY_MAP = {
     "one-person-company-20-agents": "engineering-ui",
     "focus-science-8-rules": "cognition-parenting",
     "gpt-game-3d-studio": "engineering-ui",
+    "ai-personal-editor-20-frameworks": "writing-growth",
 }
 
 SKILL_TAGS_MAP = {
@@ -176,6 +177,7 @@ SKILL_TAGS_MAP = {
     "one-person-company-20-agents": ["一人公司", "20个AI员工", "Agent提示词库", "流程自动化"],
     "focus-science-8-rules": ["专注力科学", "注意力残留", "如果那么计划", "睡眠债"],
     "gpt-game-3d-studio": ["3D网页游戏", "GPT-6.3", "Tripo MCP", "9.5双评审"],
+    "ai-personal-editor-20-frameworks": ["私人编辑", "20大写作框架", "改写前后对比", "商业写作"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
