@@ -120,6 +120,7 @@ SKILL_CATEGORY_MAP = {
     "ai-personal-editor-20-frameworks": "writing-growth",
     "poteto-56-agentic-engineering-atlas": "engineering-ui",
     "ghibli-3d-web-game-pipeline": "engineering-ui",
+    "x-2026-top10-annual-essays": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -182,6 +183,7 @@ SKILL_TAGS_MAP = {
     "ai-personal-editor-20-frameworks": ["私人编辑", "20大写作框架", "改写前后对比", "商业写作"],
     "poteto-56-agentic-engineering-atlas": ["土豆姐56篇", "Agent工程", "确定性护栏", "原版提示词"],
     "ghibli-3d-web-game-pipeline": ["宫崎骏3D游戏", "Three.js", "15骨骼IK", "5段提示词"],
+    "x-2026-top10-annual-essays": ["2026年度长文", "深度加工10篇", "AI宏微观", "个人重启"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}

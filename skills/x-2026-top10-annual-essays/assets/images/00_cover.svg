@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="2026 年度 X 十大爆款长文知识体系">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17161B"/>
+      <stop offset="55%" stop-color="#1F1D24"/>
+      <stop offset="100%" stop-color="#272228"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5A952"/>
+      <stop offset="100%" stop-color="#D96B43"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#25232C"/>
+      <stop offset="100%" stop-color="#1C1A22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="460" rx="18" fill="url(#bgGrad)"/>
+  <!-- Subtle editorial grid lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1">
+    <line x1="48" y1="0" x2="48" y2="460"/>
+    <line x1="1152" y1="0" x2="1152" y2="460"/>
+    <line x1="0" y1="168" x2="1200" y2="168"/>
+    <line x1="0" y1="398" x2="1200" y2="398"/>
+  </g>
+  <!-- Top editorial rule -->
+  <rect x="48" y="28" width="1104" height="3" rx="1.5" fill="url(#accentGold)"/>
+
+  <!-- Eyebrow & Badges -->
+  <text x="52" y="60" fill="#E5A952" font-family="'PingFang SC','Inter',system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">X 2026 ANNUAL ESSAYS · DEEP-PROCESSED EDITION · SK-60</text>
+  <rect x="936" y="42" width="216" height="26" rx="13" fill="#2E2934" stroke="#E5A952" stroke-opacity="0.45"/>
+  <text x="1044" y="59" text-anchor="middle" fill="#F5E6CC" font-family="'PingFang SC','Inter',system-ui,sans-serif" font-size="12" font-weight="600">@RachelRifx 策展 × 10 篇原文全加工</text>
+
+  <!-- Hero Title -->
+  <text x="52" y="108" fill="#FAF6EE" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',system-ui,sans-serif" font-size="34" font-weight="800">2026 年度 X 十大爆款长文 · 认知重塑 × AI 拐点 × Agent 工程</text>
+  <text x="52" y="142" fill="#B8B2A7" font-family="'PingFang SC','Hiragino Sans GB',system-ui,sans-serif" font-size="16" font-weight="400">9.22 亿+ 累计阅读 · 10 篇关联长文全量抓取与结构化精加工 · 10 张原帖收藏卡 · 7 张原文章头图 · 5 合 1 实战 CLI</text>
+
+  <!-- Pillar 1 Card -->
+  <rect x="52" y="186" width="352" height="192" rx="12" fill="url(#card1)" stroke="#E5A952" stroke-opacity="0.32"/>
+  <rect x="52" y="186" width="352" height="4" rx="2" fill="#E5A952"/>
+  <text x="72" y="216" fill="#E5A952" font-family="'PingFang SC','Inter',system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">PILLAR 01 · 心智与大脑重塑</text>
+  <text x="72" y="244" fill="#FAF6EE" font-family="'PingFang SC','Hiragino Sans GB',system-ui,sans-serif" font-size="19" font-weight="700">身份重启 · 现实 7 层 · 神经可塑性</text>
+  <text x="72" y="274" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">#01 Dan Koe：1 天重启协议 · 9 阶自我 · 人生游戏化</text>
+  <text x="72" y="298" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">#02 The Fisherman：现实 7 层陷阱 · 7 天体验实操</text>
+  <text x="72" y="322" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">#03 Alexei：aMCC 刻意摩擦 · 乙酰胆碱与睡眠固化</text>
+  <rect x="72" y="340" width="170" height="24" rx="6" fill="#E5A952" fill-opacity="0.14"/>
+  <text x="82" y="356" fill="#F2CA85" font-family="'Menlo','Monaco',monospace" font-size="11.5">CLI: life-reset --mode 1-day</text>
+
+  <!-- Pillar 2 Card -->
+  <rect x="424" y="186" width="352" height="192" rx="12" fill="url(#card1)" stroke="#D96B43" stroke-opacity="0.38"/>
+  <rect x="424" y="186" width="352" height="4" rx="2" fill="#D96B43"/>
+  <text x="444" y="216" fill="#EE8B65" font-family="'PingFang SC','Inter',system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">PILLAR 02 · AI 宏微观拐点与治理</text>
+  <text x="444" y="244" fill="#FAF6EE" font-family="'PingFang SC','Hiragino Sans GB',system-ui,sans-serif" font-size="19" font-weight="700">危机推演 · 740 亿调查 · 2027 风向</text>
+  <text x="444" y="272" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13">#04 Shumer + #05 Citrini：2020 类比与幽灵 GDP 推演</text>
+  <text x="444" y="294" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13">#06 BeaverD：6 亿行发票库起底德勤 740 亿旋转门</text>
+  <text x="444" y="316" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13">#07 Suleyman + #08 Nadella：2027 十五预测与生者黄金时代</text>
+  <rect x="444" y="340" width="174" height="24" rx="6" fill="#D96B43" fill-opacity="0.16"/>
+  <text x="454" y="356" fill="#F5A687" font-family="'Menlo','Monaco',monospace" font-size="11.5">CLI: ai-stress-test --role ...</text>
+
+  <!-- Pillar 3 Card -->
+  <rect x="796" y="186" width="352" height="192" rx="12" fill="url(#card1)" stroke="#4EA3B4" stroke-opacity="0.38"/>
+  <rect x="796" y="186" width="352" height="4" rx="2" fill="#4EA3B4"/>
+  <text x="816" y="216" fill="#6EC2D4" font-family="'PingFang SC','Inter',system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">PILLAR 03 · Agentic 工程范式</text>
+  <text x="816" y="244" fill="#FAF6EE" font-family="'PingFang SC','Hiragino Sans GB',system-ui,sans-serif" font-size="19" font-weight="700">Claude Code 大工程 × 云端自治</text>
+  <text x="816" y="274" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">#09 Addy Osmani：12 招原版 Prompt · Stop Hook · Auto Mode</text>
+  <text x="816" y="298" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">#10 Boris Cherny：95% 云端 Projects · 388 PR 定时杂活</text>
+  <text x="816" y="322" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">工程宪章三件套：PRODUCT / DESIGN / SECURITY.md</text>
+  <rect x="816" y="340" width="192" height="24" rx="6" fill="#4EA3B4" fill-opacity="0.16"/>
+  <text x="826" y="356" fill="#8CD7E6" font-family="'Menlo','Monaco',monospace" font-size="11.5">CLI: big-work-plan --mode cloud</text>
+
+  <!-- Footer KPI Strip -->
+  <text x="52" y="432" fill="#E5A952" font-family="'PingFang SC','Inter',system-ui,sans-serif" font-size="13.5" font-weight="700">10 篇深加工 + 10 份原始档案</text>
+  <text x="275" y="432" fill="#7D7870" font-size="13.5">|</text>
+  <text x="295" y="432" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">36,294+ 词一手长文库</text>
+  <text x="468" y="432" fill="#7D7870" font-size="13.5">|</text>
+  <text x="488" y="432" fill="#D4CEC4" font-family="'PingFang SC',system-ui,sans-serif" font-size="13.5">18 张视觉样本（1 封面 + 10 收藏卡 + 7 原文头图）</text>
+  <text x="855" y="432" fill="#7D7870" font-size="13.5">|</text>
+  <text x="875" y="432" fill="#8CD7E6" font-family="'Menlo','Monaco',monospace" font-size="12.5">annual_essays_cli.py (stdlib)</text>
+</svg>

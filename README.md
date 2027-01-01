@@ -1,6 +1,6 @@
 # AI Skills Workbench · 统一技能仓库与可视化寻址工作台
 
-集中收录并统一编目本系列沉淀的 **59 个核心 Skill**（含 **25 个套件内嵌子技能**、**297 份参考文档**、**86 个可执行脚本**、**871 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
+集中收录并统一编目本系列沉淀的 **60 个核心 Skill**（含 **25 个套件内嵌子技能**、**311 份参考文档**、**87 个可执行脚本**、**889 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
 
 ## 一键启动可视化工作台
 
@@ -34,7 +34,7 @@ ai-skills-workbench/
 - **视觉风格与角色生成**（`8` 个）：3D 角色卡、90 年代文艺胶片提示词、国风建筑、微信贴图与 NotebookLM 视觉引擎
 - **爆款写作与内容增长**（`9` 个）：公众号日更体系、X 长文爆款、创作者叙事框架、跨平台选题蒸馏与带货钩子
 - **工程效率与界面设计**（`12` 个）：Vibecode 重构审计、工程纪律套装、交互式课件、AI UI 审美与抖音兴趣卡开发
-- **认知方法与家庭教育**（`9` 个）：神经科学与自驱力育儿第一性原理、ABC 行为模型与顾问型沟通框架
+- **认知方法与家庭教育**（`10` 个）：神经科学与自驱力育儿第一性原理、ABC 行为模型与顾问型沟通框架
 
 ## 全量 Skill 快速寻址目录（30 个）
 
@@ -97,8 +97,9 @@ ai-skills-workbench/
 | `SK-55` | [`skills/vibecode-v2-master-audit/SKILL.md`](skills/vibecode-v2-master-audit/SKILL.md) | 工程与 UI | Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow） | 2 / 1 / 0 | [`vibecode-v2-master-audit.zip` (19.5 KB)](dist/vibecode-v2-master-audit.zip) |
 | `SK-56` | [`skills/viral-topic-distill/SKILL.md`](skills/viral-topic-distill/SKILL.md) | 内容增长 | 爆款选题蒸馏（Viral Topic Distill） | 3 / 3 / 11 | [`viral-topic-distill.zip` (2.46 MB)](dist/viral-topic-distill.zip) |
 | `SK-57` | [`skills/wechat-sticker-autopilot/SKILL.md`](skills/wechat-sticker-autopilot/SKILL.md) | 视觉角色 | 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） | 3 / 0 / 9 | [`wechat-sticker-autopilot.zip` (574.7 KB)](dist/wechat-sticker-autopilot.zip) |
-| `SK-58` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
-| `SK-59` | [`skills/zero-cost-google-digital-human/SKILL.md`](skills/zero-cost-google-digital-human/SKILL.md) | 视频制片 | GPT-6.3 / Antigravity + Google Pro 零成本做数字人 | 2 / 1 / 7 | [`zero-cost-google-digital-human.zip` (448.2 KB)](dist/zero-cost-google-digital-human.zip) |
+| `SK-58` | [`skills/x-2026-top10-annual-essays/SKILL.md`](skills/x-2026-top10-annual-essays/SKILL.md) | 认知与育儿 | 2026 年度 X 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`） | 14 / 1 / 18 | [`x-2026-top10-annual-essays.zip` (5.21 MB)](dist/x-2026-top10-annual-essays.zip) |
+| `SK-59` | [`skills/x-viral-longform/SKILL.md`](skills/x-viral-longform/SKILL.md) | 内容增长 | X 简中区爆款长文写作技能（`x-viral-longform`） | 3 / 0 / 7 | [`x-viral-longform.zip` (816.2 KB)](dist/x-viral-longform.zip) |
+| `SK-60` | [`skills/zero-cost-google-digital-human/SKILL.md`](skills/zero-cost-google-digital-human/SKILL.md) | 视频制片 | GPT-6.3 / Antigravity + Google Pro 零成本做数字人 | 2 / 1 / 7 | [`zero-cost-google-digital-human.zip` (448.2 KB)](dist/zero-cost-google-digital-human.zip) |
 
 ## 安装单个 Skill 到本地 Agent
 
