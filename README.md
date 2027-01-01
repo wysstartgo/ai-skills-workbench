@@ -1,6 +1,6 @@
 # AI Skills Workbench · 统一技能仓库与可视化寻址工作台
 
-集中收录并统一编目本系列沉淀的 **61 个核心 Skill**（含 **25 个套件内嵌子技能**、**314 份参考文档**、**88 个可执行脚本**、**891 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
+集中收录并统一编目本系列沉淀的 **61 个核心 Skill**（含 **25 个套件内嵌子技能**、**315 份参考文档**、**88 个可执行脚本**、**902 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
 
 ## 一键启动可视化工作台
 
@@ -45,7 +45,7 @@ ai-skills-workbench/
 | `SK-03` | [`skills/ai-cinema-directing-loop/SKILL.md`](skills/ai-cinema-directing-loop/SKILL.md) | 视频制片 | 用 AI 拍出电影感全流程：风格 × 光色 × 表演 × 分镜四步闭环 | 24 / 0 / 10 | [`ai-cinema-directing-loop.zip` (997.2 KB)](dist/ai-cinema-directing-loop.zip) |
 | `SK-04` | [`skills/ai-personal-editor-20-frameworks/SKILL.md`](skills/ai-personal-editor-20-frameworks/SKILL.md) | 内容增长 | 把 AI 变成私人编辑：20 大经典写作框架完整实战套装 | 3 / 1 / 41 | [`ai-personal-editor-20-frameworks.zip` (24.87 MB)](dist/ai-personal-editor-20-frameworks.zip) |
 | `SK-05` | [`skills/ai-ui-craft-workflow/SKILL.md`](skills/ai-ui-craft-workflow/SKILL.md) | 工程与 UI | AI 高质感界面迭代工作流（五步打磨法） | 3 / 0 / 12 | [`ai-ui-craft-workflow.zip` (1016.5 KB)](dist/ai-ui-craft-workflow.zip) |
-| `SK-06` | [`skills/ai-video-aesthetic-styles/SKILL.md`](skills/ai-video-aesthetic-styles/SKILL.md) | 视频制片 | AI 视频审美武器库（第一弹 + 第二弹合并完全版）：32 种画风 × 116 组提示词 × Frame Atlas | 7 / 1 / 37 | [`ai-video-aesthetic-styles.zip` (14.51 MB)](dist/ai-video-aesthetic-styles.zip) |
+| `SK-06` | [`skills/ai-video-aesthetic-styles/SKILL.md`](skills/ai-video-aesthetic-styles/SKILL.md) | 视频制片 | AI 视频审美武器库（第一弹 + 第二弹 + 第三弹国漫十景完全版）：42 种画风 × 156 组提示词 × Frame Atlas | 8 / 1 / 48 | [`ai-video-aesthetic-styles.zip` (18.45 MB)](dist/ai-video-aesthetic-styles.zip) |
 | `SK-07` | [`skills/ai-video-director-pipeline/SKILL.md`](skills/ai-video-director-pipeline/SKILL.md) | 视频制片 | Claude Code / Codex + Seedance AI 视频全流程总导演工作流 | 4 / 0 / 7 | [`ai-video-director-pipeline.zip` (709.8 KB)](dist/ai-video-director-pipeline.zip) |
 | `SK-08` | [`skills/antigravity-flow-poetry-video/SKILL.md`](skills/antigravity-flow-poetry-video/SKILL.md) | 视频制片 | Antigravity + Google Flow 全自动古诗词短片工作流 | 2 / 1 / 9 | [`antigravity-flow-poetry-video.zip` (1.26 MB)](dist/antigravity-flow-poetry-video.zip) |
 | `SK-09` | [`skills/astra-hyperframes-motion-studio/SKILL.md`](skills/astra-hyperframes-motion-studio/SKILL.md) | 视频制片 | GPT-6.3 Astra × HyperFrames 动效工作室全流程指南 | 3 / 1 / 7 | [`astra-hyperframes-motion-studio.zip` (3.61 MB)](dist/astra-hyperframes-motion-studio.zip) |
