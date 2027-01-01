@@ -122,6 +122,7 @@ SKILL_CATEGORY_MAP = {
     "ghibli-3d-web-game-pipeline": "engineering-ui",
     "x-2026-top10-annual-essays": "cognition-parenting",
     "clear-expression-7day-sprint": "cognition-parenting",
+    "ai-style-cloning-4layer": "writing-growth",
 }
 
 SKILL_TAGS_MAP = {
@@ -186,6 +187,7 @@ SKILL_TAGS_MAP = {
     "ghibli-3d-web-game-pipeline": ["宫崎骏3D游戏", "Three.js", "15骨骼IK", "5段提示词"],
     "x-2026-top10-annual-essays": ["2026年度长文", "深度加工10篇", "AI宏微观", "个人重启"],
     "clear-expression-7day-sprint": ["清晰表达7天", "语音日记", "AI表达教练", "NBER实证"],
+    "ai-style-cloning-4layer": ["四层文风基因", "法医拆解", "11类AI味", "十分制打分"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
