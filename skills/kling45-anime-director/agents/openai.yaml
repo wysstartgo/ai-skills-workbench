@@ -1,0 +1,6 @@
+interface:
+  display_name: "可灵 4.5 Preview 动漫导演"
+  short_description: "针对可灵 4.5 Preview 的 3–45 秒二维与 2.5D 动漫导演提示词第三方独立创作 Skill"
+  default_prompt: "使用 $kling45-anime-director 拍一段 15 秒暴雨石桥上的二维手绘双人冷兵器交锋，纯文生。"
+policy:
+  allow_implicit_invocation: true

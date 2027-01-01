@@ -123,6 +123,7 @@ SKILL_CATEGORY_MAP = {
     "x-2026-top10-annual-essays": "cognition-parenting",
     "clear-expression-7day-sprint": "cognition-parenting",
     "ai-style-cloning-4layer": "writing-growth",
+    "kling45-anime-director": "video-cinema",
 }
 
 SKILL_TAGS_MAP = {
@@ -188,6 +189,7 @@ SKILL_TAGS_MAP = {
     "x-2026-top10-annual-essays": ["2026年度长文", "深度加工10篇", "AI宏微观", "个人重启"],
     "clear-expression-7day-sprint": ["清晰表达7天", "语音日记", "AI表达教练", "NBER实证"],
     "ai-style-cloning-4layer": ["四层文风基因", "法医拆解", "11类AI味", "十分制打分"],
+    "kling45-anime-director": ["可灵4.5导演", "44份参考", "7种写法", "12支脚本"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}

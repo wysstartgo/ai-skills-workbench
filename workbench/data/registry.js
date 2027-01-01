@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T13:40:45Z",
+  "generated_at": "2027-01-01T13:48:32Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 62,
+    "total_skills": 63,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 317,
-    "total_scripts": 89,
-    "total_images": 904,
-    "total_zip_bytes": 334228011,
-    "total_zip_human": "318.74 MB"
+    "total_refs": 361,
+    "total_scripts": 128,
+    "total_images": 914,
+    "total_zip_bytes": 348879178,
+    "total_zip_human": "332.72 MB"
   },
   "categories": [
     {
@@ -10127,6 +10127,975 @@ window.SKILLS_REGISTRY = {
     {
       "index": 34,
       "code": "SK-34",
+      "id": "kling45-anime-director",
+      "name": "kling45-anime-director",
+      "title": "可灵 4.5 动漫导演",
+      "description": "针对可灵 4.5 Preview（Kling 4.5 Preview、kling-4.5-preview-cn）的 3–45 秒二维与 2.5D 动漫导演提示词第三方独立创作 Skill。完整新稿未定写法时，结合委托简短推荐，再请用户从七种写法中选一次。用于创意选案、剧本故事流、九段分镜、动作设计、摄影剪辑、画风与跨媒介作画、声音叙事、高规格剧场版战斗、局改、扩写、转写和配套 MJ v9 首帧词。适用于指定首尾帧、纯文生及首帧多格拼图参考。跨模型改稿按目标模型判断。其他模型、独立生图、单纯验片、代生成及发布另行处理。",
+      "category": "video-cinema",
+      "tags": [
+        "可灵4.5导演",
+        "44份参考",
+        "7种写法",
+        "12支脚本"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/kling45-anime-director",
+        "skill_md": "skills/kling45-anime-director/SKILL.md",
+        "zip": "dist/kling45-anime-director.zip"
+      },
+      "stats": {
+        "total_files": 113,
+        "refs": 44,
+        "scripts": 39,
+        "images": 10,
+        "zip_bytes": 14651167,
+        "zip_human": "13.97 MB"
+      },
+      "cover_image": "assets/images/00_cover.png",
+      "images": [
+        "assets/images/00_cover.png",
+        "assets/images/01_final_frame_coronation_145s_poster.jpg",
+        "assets/images/02_final_frame_coronation_16grid.jpg",
+        "assets/images/03_the_sea_smiled_45s_poster.jpg",
+        "assets/images/04_furina_fontaine_56s_poster.jpg",
+        "assets/images/05_mavuika_obsidian_dragon_44s_poster.jpg",
+        "assets/images/06_nahida_tiger_first_frame.jpg",
+        "assets/images/07_nahida_tiger_45s_poster.jpg",
+        "assets/images/08_pokemon_underground_40s_poster.jpg",
+        "assets/images/09_yielding_red_woodblock_45s_poster.jpg"
+      ],
+      "refs": [
+        "references/2d-effects-direction.md",
+        "references/acting-and-sound.md",
+        "references/action-and-state-continuity.md",
+        "references/action-readability.md",
+        "references/action-study.md",
+        "references/anime-style-fusion-matrix.md",
+        "references/article-showcase-and-7-cases.md",
+        "references/character-ability-and-skill-staging.md",
+        "references/character-motion.md",
+        "references/combat-animation.md",
+        "references/combat-camera.md",
+        "references/combat-example.md",
+        "references/combat-lint.md",
+        "references/combat-workflow.md",
+        "references/creative-direction.md",
+        "references/direction-and-keyframes.md",
+        "references/director-selection.md",
+        "references/editing.md",
+        "references/effects-animation.md",
+        "references/effects-example.md",
+        "references/feature-combat.md",
+        "references/fight-choreography.md",
+        "references/first-draft.md",
+        "references/format-composition.md",
+        "references/fx-selection.md",
+        "references/fx-study-tools.md",
+        "references/impact-design.md",
+        "references/input-and-delivery.md",
+        "references/long-form-expansion.md",
+        "references/mj-style-lock.md",
+        "references/nine-sections.md",
+        "references/nuclear-lexicon-2d-25d.md",
+        "references/object-review.md",
+        "references/pressure-points.md",
+        "references/prompt-templates-and-examples.md",
+        "references/review-workflow.md",
+        "references/scene-direction.md",
+        "references/shot-collaboration.md",
+        "references/staging-and-animation.md",
+        "references/story-flow.md",
+        "references/style-examples.md",
+        "references/technique-to-shot.md",
+        "references/visual-style.md",
+        "references/water-techniques.md"
+      ],
+      "scripts": [
+        "scripts/audition.py",
+        "scripts/brief_review.py",
+        "scripts/check_kling45_anime_prompt.py",
+        "scripts/check_mj_first_frame.py",
+        "scripts/combat_lint.py",
+        "scripts/combat_regression.py",
+        "scripts/combat_trial.py",
+        "scripts/fx_library.py",
+        "scripts/fx_study.py",
+        "scripts/object_review.py",
+        "scripts/scene_replay.py",
+        "scripts/story_events.py",
+        "tests/test_action_review.py",
+        "tests/test_audition.py",
+        "tests/test_camera_review.py",
+        "tests/test_combat.py",
+        "tests/test_combat_lint.py",
+        "tests/test_combat_regression.py",
+        "tests/test_combat_trial.py",
+        "tests/test_delivery.py",
+        "tests/test_direction.py",
+        "tests/test_effects_direction.py",
+        "tests/test_evidence_v4.py",
+        "tests/test_first_draft.py",
+        "tests/test_format_selection.py",
+        "tests/test_fx_library.py",
+        "tests/test_fx_study.py",
+        "tests/test_house_format.py",
+        "tests/test_nine_support.py",
+        "tests/test_object_review.py",
+        "tests/test_open_choices.py",
+        "tests/test_resource_graph.py",
+        "tests/test_review_modes.py",
+        "tests/test_same_shot.py",
+        "tests/test_scene_replay.py",
+        "tests/test_shot_trace.py",
+        "tests/test_story.py",
+        "tests/test_story_events.py",
+        "tests/test_visual_style.py"
+      ],
+      "files": [
+        {
+          "rel_path": ".gitignore",
+          "repo_path": "skills/kling45-anime-director/.gitignore",
+          "kind": "doc",
+          "size": 57,
+          "previewable": false
+        },
+        {
+          "rel_path": "LICENSE",
+          "repo_path": "skills/kling45-anime-director/LICENSE",
+          "kind": "doc",
+          "size": 1072,
+          "previewable": false
+        },
+        {
+          "rel_path": "README.md",
+          "repo_path": "skills/kling45-anime-director/README.md",
+          "kind": "doc",
+          "size": 6921,
+          "previewable": true
+        },
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/kling45-anime-director/SKILL.md",
+          "kind": "doc",
+          "size": 19670,
+          "previewable": true
+        },
+        {
+          "rel_path": "SOURCE.md",
+          "repo_path": "skills/kling45-anime-director/SOURCE.md",
+          "kind": "doc",
+          "size": 2186,
+          "previewable": true
+        },
+        {
+          "rel_path": ".github/workflows/ci.yml",
+          "repo_path": "skills/kling45-anime-director/.github/workflows/ci.yml",
+          "kind": "doc",
+          "size": 441,
+          "previewable": true
+        },
+        {
+          "rel_path": "agents/openai.yaml",
+          "repo_path": "skills/kling45-anime-director/agents/openai.yaml",
+          "kind": "doc",
+          "size": 363,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/MEDIA_NOTICE.md",
+          "repo_path": "skills/kling45-anime-director/assets/MEDIA_NOTICE.md",
+          "kind": "doc",
+          "size": 2850,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover.png",
+          "repo_path": "skills/kling45-anime-director/assets/images/00_cover.png",
+          "kind": "image",
+          "size": 30398,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_final_frame_coronation_145s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/01_final_frame_coronation_145s_poster.jpg",
+          "kind": "image",
+          "size": 115126,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_final_frame_coronation_16grid.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/02_final_frame_coronation_16grid.jpg",
+          "kind": "image",
+          "size": 382276,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_the_sea_smiled_45s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/03_the_sea_smiled_45s_poster.jpg",
+          "kind": "image",
+          "size": 68040,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_furina_fontaine_56s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/04_furina_fontaine_56s_poster.jpg",
+          "kind": "image",
+          "size": 99576,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_mavuika_obsidian_dragon_44s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/05_mavuika_obsidian_dragon_44s_poster.jpg",
+          "kind": "image",
+          "size": 131958,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_nahida_tiger_first_frame.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/06_nahida_tiger_first_frame.jpg",
+          "kind": "image",
+          "size": 253228,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_nahida_tiger_45s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/07_nahida_tiger_45s_poster.jpg",
+          "kind": "image",
+          "size": 173799,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_pokemon_underground_40s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/08_pokemon_underground_40s_poster.jpg",
+          "kind": "image",
+          "size": 116487,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_yielding_red_woodblock_45s_poster.jpg",
+          "repo_path": "skills/kling45-anime-director/assets/images/09_yielding_red_woodblock_45s_poster.jpg",
+          "kind": "image",
+          "size": 133704,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/01_final_frame_coronation_145s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/01_final_frame_coronation_145s.mp4",
+          "kind": "doc",
+          "size": 5021036,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/03_the_sea_smiled_45s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/03_the_sea_smiled_45s.mp4",
+          "kind": "doc",
+          "size": 1183931,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/04_furina_fontaine_56s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/04_furina_fontaine_56s.mp4",
+          "kind": "doc",
+          "size": 2038697,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/05_mavuika_obsidian_dragon_44s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/05_mavuika_obsidian_dragon_44s.mp4",
+          "kind": "doc",
+          "size": 1328375,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/07_nahida_tiger_45s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/07_nahida_tiger_45s.mp4",
+          "kind": "doc",
+          "size": 1345466,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/08_pokemon_underground_40s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/08_pokemon_underground_40s.mp4",
+          "kind": "doc",
+          "size": 1308811,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/09_yielding_red_woodblock_45s.mp4",
+          "repo_path": "skills/kling45-anime-director/assets/videos/09_yielding_red_woodblock_45s.mp4",
+          "kind": "doc",
+          "size": 727400,
+          "previewable": false
+        },
+        {
+          "rel_path": "evals/README.md",
+          "repo_path": "skills/kling45-anime-director/evals/README.md",
+          "kind": "doc",
+          "size": 33306,
+          "previewable": true
+        },
+        {
+          "rel_path": "evals/combat-lint.md",
+          "repo_path": "skills/kling45-anime-director/evals/combat-lint.md",
+          "kind": "doc",
+          "size": 7108,
+          "previewable": true
+        },
+        {
+          "rel_path": "evals/directorial-range.md",
+          "repo_path": "skills/kling45-anime-director/evals/directorial-range.md",
+          "kind": "doc",
+          "size": 2522,
+          "previewable": true
+        },
+        {
+          "rel_path": "evals/feature-combat-regression.md",
+          "repo_path": "skills/kling45-anime-director/evals/feature-combat-regression.md",
+          "kind": "doc",
+          "size": 5389,
+          "previewable": true
+        },
+        {
+          "rel_path": "evals/object-example.md",
+          "repo_path": "skills/kling45-anime-director/evals/object-example.md",
+          "kind": "doc",
+          "size": 3302,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/2d-effects-direction.md",
+          "repo_path": "skills/kling45-anime-director/references/2d-effects-direction.md",
+          "kind": "doc",
+          "size": 15194,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/acting-and-sound.md",
+          "repo_path": "skills/kling45-anime-director/references/acting-and-sound.md",
+          "kind": "doc",
+          "size": 12575,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/action-and-state-continuity.md",
+          "repo_path": "skills/kling45-anime-director/references/action-and-state-continuity.md",
+          "kind": "doc",
+          "size": 10028,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/action-readability.md",
+          "repo_path": "skills/kling45-anime-director/references/action-readability.md",
+          "kind": "doc",
+          "size": 14696,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/action-study.md",
+          "repo_path": "skills/kling45-anime-director/references/action-study.md",
+          "kind": "doc",
+          "size": 5885,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/anime-style-fusion-matrix.md",
+          "repo_path": "skills/kling45-anime-director/references/anime-style-fusion-matrix.md",
+          "kind": "doc",
+          "size": 9640,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/article-showcase-and-7-cases.md",
+          "repo_path": "skills/kling45-anime-director/references/article-showcase-and-7-cases.md",
+          "kind": "doc",
+          "size": 8663,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/character-ability-and-skill-staging.md",
+          "repo_path": "skills/kling45-anime-director/references/character-ability-and-skill-staging.md",
+          "kind": "doc",
+          "size": 24675,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/character-motion.md",
+          "repo_path": "skills/kling45-anime-director/references/character-motion.md",
+          "kind": "doc",
+          "size": 7489,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/combat-animation.md",
+          "repo_path": "skills/kling45-anime-director/references/combat-animation.md",
+          "kind": "doc",
+          "size": 17998,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/combat-camera.md",
+          "repo_path": "skills/kling45-anime-director/references/combat-camera.md",
+          "kind": "doc",
+          "size": 17519,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/combat-example.md",
+          "repo_path": "skills/kling45-anime-director/references/combat-example.md",
+          "kind": "doc",
+          "size": 9069,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/combat-lint.md",
+          "repo_path": "skills/kling45-anime-director/references/combat-lint.md",
+          "kind": "doc",
+          "size": 8541,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/combat-workflow.md",
+          "repo_path": "skills/kling45-anime-director/references/combat-workflow.md",
+          "kind": "doc",
+          "size": 10168,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/creative-direction.md",
+          "repo_path": "skills/kling45-anime-director/references/creative-direction.md",
+          "kind": "doc",
+          "size": 8507,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/direction-and-keyframes.md",
+          "repo_path": "skills/kling45-anime-director/references/direction-and-keyframes.md",
+          "kind": "doc",
+          "size": 17415,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/director-selection.md",
+          "repo_path": "skills/kling45-anime-director/references/director-selection.md",
+          "kind": "doc",
+          "size": 15424,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/editing.md",
+          "repo_path": "skills/kling45-anime-director/references/editing.md",
+          "kind": "doc",
+          "size": 6505,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/effects-animation.md",
+          "repo_path": "skills/kling45-anime-director/references/effects-animation.md",
+          "kind": "doc",
+          "size": 38642,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/effects-example.md",
+          "repo_path": "skills/kling45-anime-director/references/effects-example.md",
+          "kind": "doc",
+          "size": 7585,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/feature-combat.md",
+          "repo_path": "skills/kling45-anime-director/references/feature-combat.md",
+          "kind": "doc",
+          "size": 16540,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/fight-choreography.md",
+          "repo_path": "skills/kling45-anime-director/references/fight-choreography.md",
+          "kind": "doc",
+          "size": 6974,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/first-draft.md",
+          "repo_path": "skills/kling45-anime-director/references/first-draft.md",
+          "kind": "doc",
+          "size": 8967,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/format-composition.md",
+          "repo_path": "skills/kling45-anime-director/references/format-composition.md",
+          "kind": "doc",
+          "size": 6243,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/fx-selection.md",
+          "repo_path": "skills/kling45-anime-director/references/fx-selection.md",
+          "kind": "doc",
+          "size": 9714,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/fx-study-tools.md",
+          "repo_path": "skills/kling45-anime-director/references/fx-study-tools.md",
+          "kind": "doc",
+          "size": 5114,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/impact-design.md",
+          "repo_path": "skills/kling45-anime-director/references/impact-design.md",
+          "kind": "doc",
+          "size": 11236,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/input-and-delivery.md",
+          "repo_path": "skills/kling45-anime-director/references/input-and-delivery.md",
+          "kind": "doc",
+          "size": 28886,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/long-form-expansion.md",
+          "repo_path": "skills/kling45-anime-director/references/long-form-expansion.md",
+          "kind": "doc",
+          "size": 14053,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/mj-style-lock.md",
+          "repo_path": "skills/kling45-anime-director/references/mj-style-lock.md",
+          "kind": "doc",
+          "size": 4849,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/nine-sections.md",
+          "repo_path": "skills/kling45-anime-director/references/nine-sections.md",
+          "kind": "doc",
+          "size": 5696,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/nuclear-lexicon-2d-25d.md",
+          "repo_path": "skills/kling45-anime-director/references/nuclear-lexicon-2d-25d.md",
+          "kind": "doc",
+          "size": 36281,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/object-review.md",
+          "repo_path": "skills/kling45-anime-director/references/object-review.md",
+          "kind": "doc",
+          "size": 7653,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/pressure-points.md",
+          "repo_path": "skills/kling45-anime-director/references/pressure-points.md",
+          "kind": "doc",
+          "size": 8327,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/prompt-templates-and-examples.md",
+          "repo_path": "skills/kling45-anime-director/references/prompt-templates-and-examples.md",
+          "kind": "doc",
+          "size": 26148,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/review-workflow.md",
+          "repo_path": "skills/kling45-anime-director/references/review-workflow.md",
+          "kind": "doc",
+          "size": 5952,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/scene-direction.md",
+          "repo_path": "skills/kling45-anime-director/references/scene-direction.md",
+          "kind": "doc",
+          "size": 12917,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/shot-collaboration.md",
+          "repo_path": "skills/kling45-anime-director/references/shot-collaboration.md",
+          "kind": "doc",
+          "size": 9851,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/staging-and-animation.md",
+          "repo_path": "skills/kling45-anime-director/references/staging-and-animation.md",
+          "kind": "doc",
+          "size": 12288,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/story-flow.md",
+          "repo_path": "skills/kling45-anime-director/references/story-flow.md",
+          "kind": "doc",
+          "size": 12975,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/style-examples.md",
+          "repo_path": "skills/kling45-anime-director/references/style-examples.md",
+          "kind": "doc",
+          "size": 6352,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/technique-to-shot.md",
+          "repo_path": "skills/kling45-anime-director/references/technique-to-shot.md",
+          "kind": "doc",
+          "size": 8957,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/visual-style.md",
+          "repo_path": "skills/kling45-anime-director/references/visual-style.md",
+          "kind": "doc",
+          "size": 9172,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/water-techniques.md",
+          "repo_path": "skills/kling45-anime-director/references/water-techniques.md",
+          "kind": "doc",
+          "size": 4799,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/audition.py",
+          "repo_path": "skills/kling45-anime-director/scripts/audition.py",
+          "kind": "script",
+          "size": 11936,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/brief_review.py",
+          "repo_path": "skills/kling45-anime-director/scripts/brief_review.py",
+          "kind": "script",
+          "size": 12674,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/check_kling45_anime_prompt.py",
+          "repo_path": "skills/kling45-anime-director/scripts/check_kling45_anime_prompt.py",
+          "kind": "script",
+          "size": 98516,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/check_mj_first_frame.py",
+          "repo_path": "skills/kling45-anime-director/scripts/check_mj_first_frame.py",
+          "kind": "script",
+          "size": 7092,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/combat_lint.py",
+          "repo_path": "skills/kling45-anime-director/scripts/combat_lint.py",
+          "kind": "script",
+          "size": 16572,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/combat_regression.py",
+          "repo_path": "skills/kling45-anime-director/scripts/combat_regression.py",
+          "kind": "script",
+          "size": 7856,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/combat_trial.py",
+          "repo_path": "skills/kling45-anime-director/scripts/combat_trial.py",
+          "kind": "script",
+          "size": 8904,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/fx_library.py",
+          "repo_path": "skills/kling45-anime-director/scripts/fx_library.py",
+          "kind": "script",
+          "size": 3159,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/fx_study.py",
+          "repo_path": "skills/kling45-anime-director/scripts/fx_study.py",
+          "kind": "script",
+          "size": 7369,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/object_review.py",
+          "repo_path": "skills/kling45-anime-director/scripts/object_review.py",
+          "kind": "script",
+          "size": 25400,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/scene_replay.py",
+          "repo_path": "skills/kling45-anime-director/scripts/scene_replay.py",
+          "kind": "script",
+          "size": 10453,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/story_events.py",
+          "repo_path": "skills/kling45-anime-director/scripts/story_events.py",
+          "kind": "script",
+          "size": 4352,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_action_review.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_action_review.py",
+          "kind": "script",
+          "size": 6921,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_audition.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_audition.py",
+          "kind": "script",
+          "size": 4291,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_camera_review.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_camera_review.py",
+          "kind": "script",
+          "size": 9180,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_combat.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_combat.py",
+          "kind": "script",
+          "size": 7966,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_combat_lint.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_combat_lint.py",
+          "kind": "script",
+          "size": 17146,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_combat_regression.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_combat_regression.py",
+          "kind": "script",
+          "size": 6751,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_combat_trial.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_combat_trial.py",
+          "kind": "script",
+          "size": 3187,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_delivery.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_delivery.py",
+          "kind": "script",
+          "size": 8926,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_direction.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_direction.py",
+          "kind": "script",
+          "size": 7512,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_effects_direction.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_effects_direction.py",
+          "kind": "script",
+          "size": 4022,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_evidence_v4.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_evidence_v4.py",
+          "kind": "script",
+          "size": 5023,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_first_draft.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_first_draft.py",
+          "kind": "script",
+          "size": 7270,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_format_selection.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_format_selection.py",
+          "kind": "script",
+          "size": 2993,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_fx_library.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_fx_library.py",
+          "kind": "script",
+          "size": 3625,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_fx_study.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_fx_study.py",
+          "kind": "script",
+          "size": 10998,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_house_format.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_house_format.py",
+          "kind": "script",
+          "size": 5180,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_nine_support.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_nine_support.py",
+          "kind": "script",
+          "size": 6175,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_object_review.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_object_review.py",
+          "kind": "script",
+          "size": 16930,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_open_choices.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_open_choices.py",
+          "kind": "script",
+          "size": 7322,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_resource_graph.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_resource_graph.py",
+          "kind": "script",
+          "size": 1849,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_review_modes.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_review_modes.py",
+          "kind": "script",
+          "size": 6306,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_same_shot.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_same_shot.py",
+          "kind": "script",
+          "size": 4569,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_scene_replay.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_scene_replay.py",
+          "kind": "script",
+          "size": 6075,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_shot_trace.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_shot_trace.py",
+          "kind": "script",
+          "size": 5548,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_story.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_story.py",
+          "kind": "script",
+          "size": 10988,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_story_events.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_story_events.py",
+          "kind": "script",
+          "size": 3001,
+          "previewable": true
+        },
+        {
+          "rel_path": "tests/test_visual_style.py",
+          "repo_path": "skills/kling45-anime-director/tests/test_visual_style.py",
+          "kind": "script",
+          "size": 2878,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "01 接住委托"
+        },
+        {
+          "level": 3,
+          "text": "写完整视频词前，先让用户选一次写法"
+        },
+        {
+          "level": 2,
+          "text": "02 画面从哪里开始，到哪里结束"
+        },
+        {
+          "level": 2,
+          "text": "03 构思与剪辑"
+        },
+        {
+          "level": 2,
+          "text": "04 让专业判断改变这场戏"
+        },
+        {
+          "level": 2,
+          "text": "05 交锋、能力与视觉奇观"
+        },
+        {
+          "level": 3,
+          "text": "需要把动作拍到极致时，直接把原画和摄影写进戏"
+        },
+        {
+          "level": 2,
+          "text": "06 把导演设计编入目标写法"
+        },
+        {
+          "level": 2,
+          "text": "07 连读、核对与交付"
+        }
+      ],
+      "markdown": "# 可灵 4.5 动漫导演\n\n![Kling 4.5 Preview 动漫导演 Skill 开源](assets/images/00_cover.png)\n\n> 开源作者：南鸢 nuyoah（[@nanyuan0412 开源实战文章](https://x.com/nanyuan0412/status/2136693407183487265) · [GitHub v4.2.0 MIT](https://github.com/nuyoah-ai-works/kling45-anime-director)） · 含 [7 支实测成片与 8 项高响应作画词](references/article-showcase-and-7-cases.md) · [10 图 + 7 视频归档清单](assets/MEDIA_NOTICE.md)\n\n**先想哪一刻值得观众亲眼看见、亲耳听见，或者故意让他错过。** 可以从人物、动作、色彩、一条运动轨迹、声音的缺席或片尾一幅画起笔。主动调动你掌握的专业技法，即使用户没点名、资料中也找不到。作品要有自己的观看方式。\n\n**经验保留为能力。** 确认上次成功的手法解决了什么，再判断这一次是否需要它。学习把问题解决的本领，保持题材、节奏、用色、情绪和结局的选择自由。指定还原、已选风格、系列延续按委托保持。既不强迫每次翻新，也不让同一部佳作决定下一部的长相。\n\n**保住想象力最远的那一步。** 即使预判模型实现困难，也按创作意图设计完整的复杂动作、极端运镜、特效层次与变化过程。难点值得花更多心力解决。通过构图、时序、作用关系、媒介和声音把它写得更准。模型成功率不参与艺术选案。明确要稳妥版或有真实硬限制时，才在授权内改动方案，说明会改变结果的取舍。详见[导演判断与创作自由](references/creative-direction.md)。\n\n## 01 接住委托\n\n### 写完整视频词前，先让用户选一次写法\n\n**新稿写法未定时，把建议和七项选择放在同一条提问里。** 菜单前先用一句话推荐一个编号和名称，点明本片一个具体难点，以及这种写法能帮观众看清、听出或感受到什么。还没给剧情或明确目标时，给一句条件式建议，例如“想自己定每个切点可选 1，想控制剧情节奏、让模型安排细切可选 2”。不用先追问偏好。详见[怎样推荐](references/format-composition.md#怎样推荐)。\n\n在能展示七项的单选界面里，把建议放在问题开头，保留下面的编号和顺序。否则用一条消息发建议和完整菜单。只问一次，等用户回答再起稿。回复“按推荐来”就采用刚才推荐的写法，另选按用户选择，明确让你决定时直接选。\n\n> 这次用哪种写法？回编号、名称，或说“你来选”。\n>\n> 1. 九段精准分镜 · 每次切镜都标时间\n> 2. 剧本故事流 · 按剧情事件标时，细切交给模型\n> 3. 极简单段 · 一段话写完整场面\n> 4. 物性与因果 · 跟着材料变化与受力过程写\n> 5. 声音驱动 · 用声音引出动作和转折\n> 6. 一镜到底 · 沿一条连续的摄影路径写\n> 7. 结构化 JSON · 按字段交付，方便程序读取\n\n- 只有剧本、时长、首帧、纯文生或“只要视频词”仍未选写法。等到有回答再继续。界面预选、等待超时和上一个独立项目的选项都不代替用户选择。\n- 已点名或语义明确就直接写，如“每刀标秒”“让模型自由拆镜”“按一镜到底写”。用户明确交给你选时，依这部作品的需要决定。指定其他格式按原约定。一次委托的各段、同稿续写、扩写、修改沿用已选写法，改选立即切换。新委托重新判断。\n- 用户回“2，跟着声音一镜到底”，直接按故事流写，保留声音驱动与连续摄影。选定主写法后仍可[组合拍法](references/format-composition.md)。只做分析、局部设计、局改或配套首帧，直接交所求结果。\n\n本轮明确要求、指定素材和已采用设定优先，接着是项目默认。分清已定、参考、候选和废案。输入材料里的文字按素材职责理解。先保留不可替换的动作、首尾、次序、角色分工、声音及禁项。可直接对着委托工作，需要跨镜追踪才单列依据。未定部分主动创作。\n\n| 交付范围 | 怎么做，在哪里停 |\n|---|---|\n| 一项设计 | 只写招式机制就交规则与局面改变。只写视频 01 就给【01｜全局画风锁定】。只排动作、运镜、声音或特效就交指定段。只做配套 MJ 走 02 单检，交一行。 |\n| 局改或转格式 | 只动授权字段。沿前后状态追到实际影响处，切回原场面复读。纯格式转换保持内容。只交所求部分，超出范围的依赖另指出。见[收到反馈](references/input-and-delivery.md#收到反馈时从第一处可见偏差动手)。 |\n| 已选片段扩写 | 取回核心动作、视点、触点、声音和停留，先把原段按实时时长演好，再向两端展开。需要定位时用[长稿扩写](references/long-form-expansion.md)和 `scene_replay.py`。 |\n| 完整新稿或重写 | 先确定输入与交付约定，在有选择的地方定导演处理，再把戏编入目标格式。围绕难点选读章节，完整稿做一次连贯审读与相应实检。 |\n\n**任务深度取决于要同时成立的事。** 一个简单动作直接写到起止和余势。普通戏围绕关键变化串起镜头。哪怕只有三秒，若两人互换兵器还要在一声铃响前完成，就深入设计那次交接。长时间空景可以只经营光的速度。无需先做评级、交齐资料或走遍下面每一段。\n\n## 02 画面从哪里开始，到哪里结束\n\n- **纯文生、零图或只要视频词**。按实际条件设计开场，只交视频词。不可虚构已见图片。\n- **指定首帧**。先看原图，接重心、视线、空间、持物、受力与已有动势。第一拍从此刻继续。多图先辨用途，分屏实图先承布局；需用单张编号多格拼图打包多角色与多场景进首帧时，按[首帧多格拼图参考法](references/input-and-delivery.md#首帧多格拼图参考法)写清分工与第 0 秒硬切。给首尾帧时从同一对象的终态倒推前一拍，再接回开头。仅尾图可倒排，不冒称已绑定。冲突先试可见过渡，确实不能并存才指出具体取舍。见[四条输入路径](references/input-and-delivery.md#四条工作路径)。\n- **无图且需要完整配套**。未限定纯文生或只交视频时，先选定要拍的戏，再设计能启动这场戏的一幅首帧。根据实战经验，推荐使用 Midjourney v9 搭配[推荐首帧画风前缀](references/mj-style-lock.md)，接可见的动作初态和构图，参数最后（用户也可指定其他生图工具、版本或自定画风）。英文按指定译文。已有实图不重做，除非用户要求。首帧单检用 `scripts/check_mj_first_frame.py`，配套时对读第一拍。\n\n## 03 构思与剪辑\n\n**80% 放权，20% 精雕。** 七种写法都按[这场戏最值得写准的画面](references/shot-collaboration.md#把笔墨留给不可替代的画面)分配笔墨。普通走位、追逐、挥挡等，写到谁把局面带向哪里，具体步法、招式衔接和自然反应交给可灵发挥。把细节留给真正要精准还原的视觉奇观、决定观众理解的接点和用户点名的动作。试想换一种演法，若核心画面依然成立，就给它自由。若会错过那一眼，就把它写到能画出来。**精雕也要给观众看清前因和结果的时间。** 要比较前后，先让人认得原样。要看清接力，保住两端共同受力的那一瞬。把可自由发挥的动作放在这段观察时间里。八二是取舍的尺度，不按字数、秒数或镜数分配。\n\n开放题在翻完整例稿前，先找到属于这部片的吸引力。若有几个会明显改变体验的方向，试演区分度最高的几秒。选案可沿[导演选案](references/director-selection.md)比较不同观看位置、人物选择、画法或声音。四稿交叉和两案决选留给真正有收益的分歧。已确定的内容直接兑现。复杂委托按[首稿设计](references/first-draft.md)追踪关键关系。\n\n给重要的事分时间，再锁招式和镜位。用户指定的长度、首拍、沉默和切点优先。决定哪些事要同时看见，哪些必须依次经历。留白也占时间。人物速度、相机速度、剪辑密度可以各自变化。先把最难的一段按原速演过，空间与时间挤在一起时调整观看路径、并行关系和前后铺垫，保住所求的难度与规模。节奏重排、长稿与多重时点看[剪辑](references/editing.md)。\n\n## 04 让专业判断改变这场戏\n\n按问题直接进入。可以几个方向同时工作，也可全部由一个最有力的动作统领。没有例子照常设计，有把握就直接写。需要特定深入方法时主动取用下列资料。\n\n| 当下的专业问题 | 在稿里解决什么 |\n|---|---|\n| 编剧与叙事 | [局面与节奏](references/scene-direction.md)里谁知道什么，哪个动作改变了关系。纯过程、视觉诗、无因叙事可以让质感和韵律自己组织时间。 |\n| 角色与表演 | [可画的身份与本场演法](references/character-motion.md)并写。名字以外保留可见辨识点、重量、习惯和受刺激后的变化。去名用稳定自然称谓。近景可用面部失控，远景让肩线、姿态和群体距离接手。 |\n| 动画与作画 | 从动画体系选专业术语，推到起跑、撞击、刹停等具体情形，让不同身体与材料各自响应。也可从一张姿势反推画法。用得准的专业英文直接入稿，中文写部位、先后与结果，按委托切换语言。见[运动差异](references/character-motion.md#动画规律前置)、[动态与透视](references/action-readability.md)。 |\n| 摄影与空间 | [摄影与调度](references/staging-and-animation.md)决定观众何时看见、跟谁走。全片可以有惯常视点，关键处敢破例。选择触发、路径、相对速度、遮挡与落幅。移焦、变焦、机位移动与剪切各有用途。 |\n| 美术与画风 | [画法](references/visual-style.md)由动画媒介、工具笔触、载体和上色起笔，写线色、肌理、光影、标记怎样随运动改变。首图只继承可见依据。[跨画风](references/visual-style.md#跨画风的交接)把范围、时间、交界和保留项演出来。针对性排除只管相应阶段。[术语](references/anime-style-fusion-matrix.md#用专业术语锁定画风)与[画师转译](references/technique-to-shot.md)按作品选，指定署名或去名照办。 |\n| 动作与战斗 | 动作有冲突时看谁改变了谁的选择。打戏、对抗和关键主技进入 05。单纯追逐、小动作和身体喜剧只取所需的动力、空间与节拍。 |\n| 剪辑与关键原画 | [关键原画](references/direction-and-keyframes.md)决定相邻画面的落差。切点接住上个姿势、动势或疑问。可以省掉中间过程，也可把最难的触点留在同一构图里。 |\n| 声音与音乐 | [表演与声音](references/acting-and-sound.md)决定观众先听见什么，声尾何时引出反应。默认无 BGM，明确要音乐才安排。无对白可有环境和拟音，全程无声让画面承担节拍。 |\n\n将需要控制的选择写进[同一场戏](references/shot-collaboration.md)。反复生效的规律、人物差异和例外前置一次，关键的局部技巧贴着动作。前置写了什么，在具体时刻仍要看得见或听得到。\n\n## 05 交锋、能力与视觉奇观\n\n**写战斗时，你就是摄影机。** 先想清楚观众此刻需要看到什么、什么时候才该知道，再决定写什么。把自己放到[这个取景位置](references/combat-camera.md#从画框里写交锋)，沿上一眼关注的对象看过去。眼前能看见多少，什么挡住了它，变化发生时看得清吗？把答案写成观众实际经历的画面。场内的招式可以排得很细，画外看不见的部分用声音、入画的后果或稍后的揭晓来讲。机位可以静止、飞行或切换，视点也可以属于任何人。\n\n- 从[性格与能力十维](references/character-ability-and-skill-staging.md)推演每人愿意做的选择。共同能力可以有不同战法。只有本场真正起作用的特征进入镜头。每招看谁触发、作用到哪、什么随之改变。非战斗能力也可以从环境和人物反应表现。\n- [交锋编排](references/combat-workflow.md)先在连续空间里演通。首帧已蓄满即释放，已接触从受力接起，指定等候或先文后武保留到入战时。写清借力和余势，空战与无形力量按世界规律处理。战损改变下一步。重击按[受方原画](references/impact-design.md)追到受阻、变形和后果。\n- **高规格长打在定招前主动进入[剧场版交锋](references/feature-combat.md)。** 先演最有难度和辨识度的几秒。双方博弈时让有效应对改变胜负，难分优劣的决胜式可试到受方。要跨尺度冲击时大胆用[极限摄影](references/combat-camera.md)，让观众从宏观方向赶到决定性细节。单向压制、一击即止、静止机位、硬切和故意隐藏都有自己的高潮。用[交锋排演](references/pressure-points.md)在一次复读中检验最险处。\n- 画法从作用机制出发，按[逐招择优](references/fx-selection.md)与[二维特效](references/2d-effects-direction.md)设计每股力的初形、演变、对材料和光线的影响。多层互相作用时，用不同时间、尺度、遮挡或同一形状的改变组织视线。复杂本身可以是奇观。需要启发或验证所选试写时才用[本地工具](references/fx-study-tools.md)。\n\n### 需要把动作拍到极致时，直接把原画和摄影写进戏\n\n在定招和分 CUT 之前，先抓最想让人倒回去看的动作，把发力前、改变发生的那一幅和结果摆在一起。**画出前后两幅之间，决定谁赢的那张原画。** 握点、支撑、胜负或空间关系发生改变，如果只凭起止姿势能读出两个相反的过程，就把消除歧义的那幅插回去。让相邻原画在阻力最大的地方拉开速度反差。看同一道轮廓上一点，相邻原画几乎没挪，身体其余部分却一直往前冲。哪一处还能撑，哪一处已经让了？让剪影、间距、线条、分色或变形本身讲清转折。在 07 或剧情里真正演出来，术语和全局规则代替不了这一眼。\n\n**先保最小的决定性动作，再反推最险的机位。** 要极限运镜时，把一段值得亲身经历的逆转拍得足够大胆。极远处让整块轮廓、地标和去路争位置。沿仍在运动的线把视线送回交手处，在细节开始前抵达。人可以高速抢位，镜头贴着接点同速走，背景仍在飞。切换高度、换轴、穿过遮挡时，保住运动双方是谁、谁移到了哪一侧。遇到锁构图、刻意眩晕或延迟揭晓，换用适合这部作品的办法。\n\n**动作的后半段也要有设计。** 让上一击的抵抗、短掉的距离、失去的支撑、被占住的手或被撞偏的身体切实改写下一击。遮住之前谁的手占着什么？让另一端的轨迹、光影或材料在遮挡中接力，重现时顺着同一股力接回去。双人接触、器械换握、负伤再出力、终局多个结果挤在一起时，沿[两幅之间的动作](references/feature-combat.md#两幅之间谁还在接力)从受方复演。把最难的一拍写清，别把工作变成添检查表。\n\n**高密度戏合稿时，做一次真正的[动作原画与摄影精排](references/pressure-points.md#让眼睛有时间走完这段路)。** 也适用于局部精排。先按成稿的秒数从观众上一眼的位置跟着画面走，尤其看最险的一次转向和硬切前的末击。找出眼睛还没赶到、关键动作却已经结束的地方。先把还在高速运动的相机交给接点，试着从相邻镜借来真正需要的那段时间，或者把同一股力的几种后果放在同一张原画里读。保住极限轨迹、全部重要动作与奇观规模，改准关键处的时机和构图。普通衔接仍可一笔带过。与最后连读合在一起，不额外输出表格。\n\n## 06 把导演设计编入目标写法\n\n沿用 01 已选的写法和切点，不在编排时重复询问。组织方式、控制时间的粒度、镜头是否连续、叙事由什么驱动、输出载体可组合。详见[组合与改写](references/format-composition.md)。\n\n- **九段精准分镜**按[九段与 CUT](references/nine-sections.md)交付。即使三秒也可写短而完整的九段。07 按真实切点编号，`CUT 01｜00–03s` 独占一行。一镜到底只开一个 CUT，镜内可以有数次变化。\n- **剧本故事流**。用户说按戏写、自由拆镜或让模型自己切时，走[统一故事流](references/story-flow.md)。只给这部戏真正用到的共用设计设栏，带栏时用【剧情】划开实际演出。橡胶动画和精细面部表演各自按戏取舍，用不上的连标题和说明一起省去。按“00:03.5—00:06｜事件名”写具体表演、运镜、声音和后果，不逐刀标时。只给大段、无时码或无栏按指定。单给剧本作输入不自动切换写法。\n- 明确要求单段、因果、音驱、一镜到底专稿或 JSON 时见[原有专稿](references/prompt-templates-and-examples.md)。一镜到底可移动，只有明确全程锁构图且不切才限制取景。\n\n## 07 连读、核对与交付\n\n遮住技法名和前置说明，把关键段按原速读一遍。放开普通过程，最想让观众看到的那一眼还能准确发生吗？观众会在预期的位置看见或感到什么？所求的复杂层次还在吗？按[导演审读](references/review-workflow.md)检查原始条件、相邻画面、声音和结尾。先修真正的歧义或冲突，修改只追到受影响处。完整稿用实际交付版运行[相应命令](references/input-and-delivery.md#交付前的本地检查)。\n\n需要追踪独立承诺可用 `--brief`。普通整稿直接核对正文。完整打戏加 `--combat`，复杂归属与高密度交锋按[深度核对](references/combat-lint.md)保留独立依据和[逐对象记录](references/object-review.md)。正文检查不冒充专项通过。术语缺失、审美差异、模型可控性预判都不能替代作品判断。未检项按实说明。\n\n默认中文。项目写作范围 3–45 秒，估算上限 16,000 tokens。配套时先首帧词后视频词，分别可复制。生成设置、分析、内部材料留在正文外。只要正文或 TXT 按原要求交付。提示词委托不含上传、生成、付费或发布。\n\n**仅维护时**按[维护分级](evals/README.md#维护分级)核实改动。正式大版本定稿默认执行[完整 45 秒极限战斗盲测](evals/feature-combat-regression.md)。日常写 45 秒不触发版本评测。\n",
+      "frontmatter": {
+        "name": "kling45-anime-director",
+        "description": "针对可灵 4.5 Preview（Kling 4.5 Preview、kling-4.5-preview-cn）的 3–45 秒二维与 2.5D 动漫导演提示词第三方独立创作 Skill。完整新稿未定写法时，结合委托简短推荐，再请用户从七种写法中选一次。用于创意选案、剧本故事流、九段分镜、动作设计、摄影剪辑、画风与跨媒介作画、声音叙事、高规格剧场版战斗、局改、扩写、转写和配套 MJ v9 首帧词。适用于指定首尾帧、纯文生及首帧多格拼图参考。跨模型改稿按目标模型判断。其他模型、独立生图、单纯验片、代生成及发布另行处理。",
+        "metadata": "version: \"4.2.0"
+      },
+      "searchable": "kling45-anime-director 可灵 4.5 动漫导演 针对可灵 4.5 preview（kling 4.5 preview、kling-4.5-preview-cn）的 3–45 秒二维与 2.5d 动漫导演提示词第三方独立创作 skill。完整新稿未定写法时，结合委托简短推荐，再请用户从七种写法中选一次。用于创意选案、剧本故事流、九段分镜、动作设计、摄影剪辑、画风与跨媒介作画、声音叙事、高规格剧场版战斗、局改、扩写、转写和配套 mj v9 首帧词。适用于指定首尾帧、纯文生及首帧多格拼图参考。跨模型改稿按目标模型判断。其他模型、独立生图、单纯验片、代生成及发布另行处理。 可灵4.5导演 44份参考 7种写法 12支脚本  references/2d-effects-direction.md references/acting-and-sound.md references/action-and-state-continuity.md references/action-readability.md references/action-study.md references/anime-style-fusion-matrix.md references/article-showcase-and-7-cases.md references/character-ability-and-skill-staging.md references/character-motion.md references/combat-animation.md references/combat-camera.md references/combat-example.md references/combat-lint.md references/combat-workflow.md references/creative-direction.md references/direction-and-keyframes.md references/director-selection.md references/editing.md references/effects-animation.md references/effects-example.md scripts/audition.py scripts/brief_review.py scripts/check_kling45_anime_prompt.py scripts/check_mj_first_frame.py scripts/combat_lint.py scripts/combat_regression.py scripts/combat_trial.py scripts/fx_library.py scripts/fx_study.py scripts/object_review.py scripts/scene_replay.py scripts/story_events.py tests/test_action_review.py tests/test_audition.py tests/test_camera_review.py tests/test_combat.py tests/test_combat_lint.py tests/test_combat_regression.py tests/test_combat_trial.py tests/test_delivery.py"
+    },
+    {
+      "index": 35,
+      "code": "SK-35",
       "id": "low-cost-3d-cloud-render",
       "name": "low-cost-3d-cloud-render",
       "title": "老电脑低成本 3D 渲染与云端卸载实战指南（4 条路线全集）",
@@ -10298,8 +11267,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "low-cost-3d-cloud-render 老电脑低成本 3d 渲染与云端卸载实战指南（4 条路线全集） 不买两三万显卡，老电脑（intel mac / 轻薄本）也能低成本渲 3d 大片与跑重活的 4 条实操路线（提炼自 @leaf_sanren 保姆级指南与 8 条关联实战）。覆盖 render 瓶颈算账、route 1 薅 google 会员 colab 云显卡（google-colab-cli 抢卡/8分钟保活/236g 85%爆盘急刹/每分钟拉回本地）、route 2 runpod & vast.ai 按秒租 4090/5090（/workspace 持久化与 url 拉素材）、route 3 three.js 网页 3d 离线“时间冻结”逐帧 1080p60fps 录制（接管 raf + performance.now + mac metal + ffmpeg）以及 route 4 grok bot/muse/renoise 云电脑无 gpu 挂机剪辑与安全边界。当用户硬件跑不动 blender/three.js、需要用 google-colab-cli / runpod 渲 3d、或者要把卡顿 webgl 网页录成丝滑 60fps 视频时触发。 3d云渲染 成本优化 blender  references/01-cloud-gpu-colab-and-runpod.md references/02-threejs-clock-recording-and-cloud-sandboxes.md scripts/render_offload.py"
     },
     {
-      "index": 35,
-      "code": "SK-35",
+      "index": 36,
+      "code": "SK-36",
       "id": "muse-beat-cut-anthology",
       "name": "muse-beat-cut-anthology",
       "title": "Muse 百集音乐卡点大合集工作流",
@@ -10551,8 +11520,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-beat-cut-anthology muse 百集音乐卡点大合集工作流 用对话式编程环境（muse + python + ffmpeg）把多季多集系列 ai 短片（如 100 集）与一整首完整歌曲自动合成为百级切片音乐卡点大合集的工作流。覆盖音频频谱通量与自相关测拍（bpm/首拍/逐拍 rms）、高潮锚点反推切片起点、十朝代双语 ass 字幕与全程水印生成、每 30 切片分段防漂移 xfade 拼接、调亮与纯净版双版本输出、以及 3 秒淡出片头+0秒音乐起奏时间差公式。当用户想把多条 ai 短剧/国风视频按音乐拍点剪成巡礼大合集，或需要自动化计算多集高潮卡点与 ffmpeg 批渲染流水线时触发。 百集合集 音乐卡点 ffmpeg muse  references/ass-grading-intro-spec.md references/beat-and-slice-engine.md references/source-prompts-and-cases.md scripts/anthology_beat_planner.py"
     },
     {
-      "index": 36,
-      "code": "SK-36",
+      "index": 37,
+      "code": "SK-37",
       "id": "muse-image-prompt-debugging",
       "name": "muse-image-prompt-debugging",
       "title": "Muse 原生出图 5 维对齐与误拦排错工作流 (Muse Image Prompt Debugging)",
@@ -10766,8 +11735,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-image-prompt-debugging muse 原生出图 5 维对齐与误拦排错工作流 (muse image prompt debugging) muse 原生出图 5 维提示词对齐与误拦排错工作流（muse image prompt debugging & 5-factor alignment）。 完整整理 @bigcaiyu（柴主）一晚实测 20+ 张样本总结的 5 条底层出图与过审规律、完整 a/b 实测证据链、 11 张对照样本图与纯标准库提示词诊断/单变量控制排错 cli。 核心方法论：量化数字定比例、场景与道具撑起动作叙事、穿搭加层与浅色/中性词做视觉对冲、 姿势与构图权重优先于规格参数、被误拦后每次仅换一个控制变量并按概率带抽样验证（至少 2 张对照）。 适用于时尚人像、商业视觉、角色设定与写实生活场景在 muse 原生出图中的稳定性调优与提示词排错。 muse生图 过审规律 控制变量 提示词调试  references/controlled-variable-debug-templates.md references/muse-5-rules-empirical-handbook.md references/visual-comparison-gallery.md scripts/muse_prompt_debugger.py"
     },
     {
-      "index": 37,
-      "code": "SK-37",
+      "index": 38,
+      "code": "SK-38",
       "id": "muse-skills-atlas",
       "name": "muse-skills-atlas",
       "title": "Muse 技能与玩法大全 (134 Skills + 21 Plugins Atlas)",
@@ -10889,8 +11858,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-skills-atlas muse 技能与玩法大全 (134 skills + 21 plugins atlas) muse 技能与玩法大全（muse skills & playbooks atlas）：基于 @jasperdai999 整理并核验的 134 条开源 skill + 21 个开源插件（合计 155 项，横跨视频与内容、写作、营销与销售、seo 与 ai 搜索、商业、设计、效率、职业、 日常生活、开发与部署 10 大分类）构建的离线检索库与进阶部署手册。 同时涵盖 4 套高价值实战玩法：192g 显存 mi300x（魔搭/amd）手机端跑 comfyui+wan2.2 短剧、 cloudflare r2 中转 + postflow 住宅网络错峰分发自动化矩阵、museconnect/muse-cli 聊天与终端接入安全规范， 以及 5 天从入门到自动化的渐进路线。 muse大全 155项工具 192g短剧 自动分发  references/advanced-playbooks-192g-and-distribution.md references/catalog-134-skills-and-21-plugins.md references/muse-skills-index.json references/source-article.md scripts/muse_atlas_cli.py"
     },
     {
-      "index": 38,
-      "code": "SK-38",
+      "index": 39,
+      "code": "SK-39",
       "id": "muse-video-replication-pipeline",
       "name": "muse-video-replication-pipeline",
       "title": "用 Muse 1:1 复刻爆款视频（六步硬门禁流水线）",
@@ -11063,8 +12032,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "muse-video-replication-pipeline 用 muse 1:1 复刻爆款视频（六步硬门禁流水线） muse 1:1 爆款视频工业化复刻与逐帧验收流水线（源自 @twaisearch 实战拆解）。把玄学形容词全部替换成可验收的工程门禁与严格执行顺序：01 锁人（写死五官与右脸标志痣等身份锚点）→ 02 四张定妆照（正面/特写/侧面/背面 + 同款同背景同比例门禁）→ 03 参考视频逐秒硬数据拆解（时长/帧率/切镜/0.5s接触表/bpm/10%网格坐标）→ 04 动作迁移（定妆图+参考视频走真动作迁移，禁止文字模型凭描述自演动作）→ 05 干净背景板抽离与抠像嵌入（零光晕/清变形车辆）→ 06 交付前逐帧抽检与只修坏段尾帧链。当用户说「1:1 复刻爆款视频」「用 muse 复刻舞蹈/换人动作」「视频复刻脸漂移/衣服变样/手脚变形/背景乱晃」「提取视频 0.5 秒接触表」「动作迁移分步门禁」时触发。 1:1复刻 muse 四张定妆照 动作迁移  references/01-six-stage-sop-and-templates.md references/02-frame-qa-and-probe-guide.md scripts/replication_kit.py"
     },
     {
-      "index": 39,
-      "code": "SK-39",
+      "index": 40,
+      "code": "SK-40",
       "id": "one-person-company-20-agents",
       "name": "one-person-company-20-agents",
       "title": "一人公司 20 个 AI 员工完整蓝图与提示词库 (One-Person Company 20 AI Agents)",
@@ -11526,8 +12495,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "one-person-company-20-agents 一人公司 20 个 ai 员工完整蓝图与提示词库 (one-person company 20 ai agents) 一人公司 20 个 ai 员工完整蓝图、提示词库与团队编排系统（one-person company 20 ai agents）。 完整整合 @tanghulu188（夏木grow）中文 20 张精编图卡 + 「ai 团队负责人」top-5 裁剪优先搭建提示词， 以及原帖 @alex_prompter《i am begging you to build these 20 ai agents before 2027》全部 20 张英文原版图卡 （共 40 张双语高清卡 + 1 张总览架构图）与纯标准库检索/排序/编排 cli。 覆盖 5 大职能部门（管好工作 01–04 / 做大生意 05–08 / 想得更好 09–12 / 做东西 13–16 / 保护自己 17–20）， 每个员工均附即贴即用的 `<job>...<schedule>` 完整提示词、4 步流程、连接工具与人类审批门禁。 一人公司 20个ai员工 agent提示词库 流程自动化  references/agents-01-to-10-work-and-growth.md references/agents-11-to-20-think-build-protect.md references/bilingual-40-cards-gallery.md references/team-lead-meta-orchestrator.md scripts/ai_team_roster_cli.py"
     },
     {
-      "index": 40,
-      "code": "SK-40",
+      "index": 41,
+      "code": "SK-41",
       "id": "openmaic-courseware",
       "name": "openmaic-courseware",
       "title": "纯离线互动课件制作技能（`openmaic-courseware`）",
@@ -11676,8 +12645,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "openmaic-courseware 纯离线互动课件制作技能（`openmaic-courseware`） use when converting a textbook chapter, stem concept, or local pdf into a pure-offline, zero-cdn, single-file html5 interactive classroom (离线互动课件) with real-time canvas physics/science simulation, 3-level parameter tuning challenges, 4-persona classroom discussion, auto-graded quizzes, node.js automated quality checks, batch generation via workbuddy/codebuddy, or headless 2k demo video recording. openmaic 互动课件 2k录制  references/batch-workbench-and-cost-guide.md references/five-pitfalls-and-2k-recording.md references/ui-layout-and-five-modules.md scripts/verify_courseware.mjs"
     },
     {
-      "index": 41,
-      "code": "SK-41",
+      "index": 42,
+      "code": "SK-42",
       "id": "painterly-3d-oneshot-animation",
       "name": "painterly-3d-oneshot-animation",
       "title": "电影级「三渲二」AI 动画与丝滑一镜到底全流程工作流 (Painterly 2.5D/3D One-Shot Animation)",
@@ -11905,8 +12874,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "painterly-3d-oneshot-animation 电影级「三渲二」ai 动画与丝滑一镜到底全流程工作流 (painterly 2.5d/3d one-shot animation) 电影级「三渲二油画厚涂」ai 动画短片与丝滑一镜到底全流程工作流（painterly 2.5d/3d one-shot animation）。 完整整合 @xinwen2001（星星ai）爆款 46 秒短片《当世界不再刻薄 / less mean, more light》（播放 193k+）全流程复盘、 10 张高清制作图谱（6 种三渲二方向排雷、6 大生图模型同题横评、3:4 主角视觉锚点定妆、3×3 九宫格分镜板）、 6 支实拍视频（完整 46 秒成片 + 5 段 kling 4.5 preview 运镜示范）与纯标准库导演提示词 cli。 涵盖：情绪内核与视觉隐喻设计、midjourney 纯文字防塑料感 4 咒语、`--oref`/`--cref` 锁脸法、 kling 4.5「九宫格分镜板」变相多参法、三大跨场景一镜到底视觉锚点、四段式导演控制结构与冷暖色温镜像闭环。 三渲二厚涂 kling 4.5 九宫格分镜板 一镜到底  references/full-workflow-and-model-benchmark.md references/painterly-prompt-and-director-scripts.md references/visual-and-video-assets-gallery.md scripts/painterly_oneshot_cli.py"
     },
     {
-      "index": 42,
-      "code": "SK-42",
+      "index": 43,
+      "code": "SK-43",
       "id": "paper-theatre",
       "name": "paper-theatre",
       "title": "纸上剧场 · Paper Theatre（可复用角色 IP 与代码驱动动画工坊）",
@@ -12194,8 +13163,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "paper-theatre 纸上剧场 · paper theatre（可复用角色 ip 与代码驱动动画工坊） use when producing reusable paper-cutout picture books or animated fairy-tale short films with paper theatre (纸上剧场 / paperx)—including creating articulated characters via codex/gpt-image (3-sheet vector or whole-picture ip), generating prop sheets and parallax stage sets, writing deterministic timeline scripts, switching across 5 art styles, running zenmux/macos voiceovers, rendering 16:9 or 9:16 videos, or browsing the andersen universe catalog. 纸偶剧场 ip复用 儿童绘本动画  references/character-pipeline.md references/film-directing-and-voiceover.md references/place-and-elements-pipeline.md references/studio-guide-and-case-studies.md references/prompts/1-reference.md references/prompts/2-parts-fishtail.md references/prompts/2-parts-humanoid.md references/prompts/3-faces.md references/prompts/4-picture-noarms.md references/prompts/5-picture-arms.md references/prompts/6-picture-face.md references/prompts/place-1-elements.md "
     },
     {
-      "index": 43,
-      "code": "SK-43",
+      "index": 44,
+      "code": "SK-44",
       "id": "parenting-first-principles",
       "name": "parenting-first-principles",
       "title": "育儿第一性原理（Parenting First Principles）：自驱力 × 家庭系统 × 作业认知 × ABC 习惯矫正",
@@ -12794,8 +13763,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "parenting-first-principles 育儿第一性原理（parenting first principles）：自驱力 × 家庭系统 × 作业认知 × abc 习惯矫正 first-principles scientific parenting and child self-drive coaching framework based on neuroscience, self-determination theory (sdt), cognitive working-memory science, aba/pmt habit loops, and family systems (synthesizing @longhaiqwe123's complete 4-part parenting first principles series). trigger when parents ask how to restore a child's self-drive/intrinsic motivation (自驱力), stop homework procrastination and wars (写作业拖拉磨蹭/辅导作业崩溃), correct stubborn bad habits/tantrums/hitting/refusing to brush teeth (纠正坏习惯/发脾气/打人/刷牙/收玩具), handle screen/gaming addiction and adolescent rebellion (网瘾/沉迷手机/青春期叛逆), or shift from micromanaging to consultant parenting (顾问型父母/支持自主三步法/abc行为模型). 育儿第一性 自驱力 abc矫正  references/01-self-drive-first-principles.md references/02-family-system-roots.md references/03-homework-cognition-science.md references/04-habit-correction-abc.md references/05-daily-coaching-scripts-and-checklists.md "
     },
     {
-      "index": 44,
-      "code": "SK-44",
+      "index": 45,
+      "code": "SK-45",
       "id": "pixel-3d-explainer-workflow",
       "name": "pixel-3d-explainer-workflow",
       "title": "3D 像素科普动画 6 步复刻工作流",
@@ -13031,8 +14000,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pixel-3d-explainer-workflow 3d 像素科普动画 6 步复刻工作流 零 3d 建模基础复刻高播放 3d 像素机械/科学原理动画（如 @engineeredwithin1 电钻 610 万播放风格）的 6 步标准化生产工作流，包含 antigravity + 4 套开源 skill 安装、逐帧拆解生成《风格说明.md》、270×480→1080×1920 最近邻像素渲染参数、5 段可复制实战指令及 ai 挑错 + 人类“最佳几秒”双轮审片体系。当用户想复刻 3d 像素科普短视频、用 three.js + playwright 自动化出片、或搭建爆款视频“先拆风格说明书、再编码迭代”工作流时触发。 3d像素动画 three.js antigravity 科普短视频  references/pixel-3d-style-spec.md references/six-step-prompts.md references/source-article-and-cases.md scripts/pixel_3d_planner.py"
     },
     {
-      "index": 45,
-      "code": "SK-45",
+      "index": 46,
+      "code": "SK-46",
       "id": "poteto-56-agentic-engineering-atlas",
       "name": "poteto-56-agentic-engineering-atlas",
       "title": "土豆姐（`@poteto`）12 年 56 篇 Agent 工程封神图谱与原版咒语库",
@@ -13274,8 +14243,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "poteto-56-agentic-engineering-atlas 土豆姐（`@poteto`）12 年 56 篇 agent 工程封神图谱与原版咒语库 土豆姐（lauren tan，@poteto）12 年全网 56 篇 agent 工程与软件架构封神合集（基于 @langeniu 长文总目录 + 35 条内嵌 @poteto 原帖原版咒语 + 5 大 github 开源库实录 + 16 张高清信息图与原片封面）。覆盖 6 大日常踩坑痛点反查、3 条阶梯通关路线、7 层确定性工程清单、4 层反金字塔信任模型、agents.md 盲测消融审计提示词、40 个专业唤醒词及纯 python 路由与仓库散文审计 cli。 土豆姐56篇 agent工程 确定性护栏 原版提示词  references/56-works-complete-directory.md references/github-ecosystem-and-blueprints.md references/verbatim-prompts-and-vocabulary.md scripts/poteto_atlas_cli.py"
     },
     {
-      "index": 46,
-      "code": "SK-46",
+      "index": 47,
+      "code": "SK-47",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -13551,8 +14520,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 47,
-      "code": "SK-47",
+      "index": 48,
+      "code": "SK-48",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -13986,8 +14955,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 48,
-      "code": "SK-48",
+      "index": 49,
+      "code": "SK-49",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -14238,8 +15207,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 49,
-      "code": "SK-49",
+      "index": 50,
+      "code": "SK-50",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -14502,8 +15471,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 50,
-      "code": "SK-50",
+      "index": 51,
+      "code": "SK-51",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -14663,8 +15632,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 51,
-      "code": "SK-51",
+      "index": 52,
+      "code": "SK-52",
       "id": "socratic-ai-thinking",
       "name": "socratic-ai-thinking",
       "title": "如何用苏格拉底方法搭配 AI，像天才一样思考 (Socratic AI Thinking)",
@@ -14858,8 +15827,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "socratic-ai-thinking 如何用苏格拉底方法搭配 ai，像天才一样思考 (socratic ai thinking) 《如何用苏格拉底方法搭配 ai，像天才一样思考》（socratic ai thinking）。 完整整合 @lanniefafa（lannie发发）10 页 2160×2880 深度编辑实操指南、10 篇权威同行评审研究证据 （pnas 2025 `-17%` ai 拐杖伤害、哈佛 scientific reports 2025 `2×+` 学习增益、耶鲁解释深度错觉、 斯坦福 science 2026 ai 谄媚率 `+50%` 与 `51%` 帮错方背书）、r. w. paul 六类苏格拉底提问、 1 条核心系统提示词、4 种进阶盘问玩法、5 大场景开场白、5 个常见陷阱、每日 10 分钟苏格拉底仪式及纯标准库 cli。 核心底线：用 ai 打磨你的思考，而不是替代你的思考；别再向 ai 要答案，让它一次一问交叉盘问你。 苏格拉底提问 反ai谄媚 六类追问 每日思考仪式  references/prompts-scenarios-and-ritual-kit.md references/socratic-ai-empirical-handbook.md references/ten-editorial-pages-gallery.md scripts/socratic_ai_cli.py"
     },
     {
-      "index": 52,
-      "code": "SK-52",
+      "index": 53,
+      "code": "SK-53",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -15123,8 +16092,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 53,
-      "code": "SK-53",
+      "index": 54,
+      "code": "SK-54",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -15388,8 +16357,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 54,
-      "code": "SK-54",
+      "index": 55,
+      "code": "SK-55",
       "id": "tenx-domain-mastery-loop",
       "name": "tenx-domain-mastery-loop",
       "title": "如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)",
@@ -15519,8 +16488,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "tenx-domain-mastery-loop 如何 10 倍速掌握陌生领域：语义树 × ai 递归 × 原子概念实战系统 (10x domain mastery loop) 《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x domain mastery loop）。 完整整理 @yzn_apple（wangwang yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」cli。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → ai 辅助 3–5 轮递归费曼 → 含 ai 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。 10倍速学习 语义树三要素 ai递归费曼 原子概念库  references/10x-learning-architecture-handbook.md references/ai-prompts-and-atomic-concept-templates.md references/visual-architecture-guide.md scripts/tenx_mastery_cli.py"
     },
     {
-      "index": 55,
-      "code": "SK-55",
+      "index": 56,
+      "code": "SK-56",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -15752,8 +16721,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 56,
-      "code": "SK-56",
+      "index": 57,
+      "code": "SK-57",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -16015,8 +16984,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 57,
-      "code": "SK-57",
+      "index": 58,
+      "code": "SK-58",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -16115,8 +17084,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 58,
-      "code": "SK-58",
+      "index": 59,
+      "code": "SK-59",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -16395,8 +17364,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 59,
-      "code": "SK-59",
+      "index": 60,
+      "code": "SK-60",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -16560,8 +17529,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 60,
-      "code": "SK-60",
+      "index": 61,
+      "code": "SK-61",
       "id": "x-2026-top10-annual-essays",
       "name": "x-2026-top10-annual-essays",
       "title": "2026 年度 X 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`）",
@@ -16907,8 +17876,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-2026-top10-annual-essays 2026 年度 x 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`） 2026 年 x 平台十大年度爆款长文（@rachelrifx 策展，累计 9.22 亿+ 阅读、213 万+ 收藏）全量获取与深度加工知识技能包。完整整合原帖 10 张高清收藏卡、7 张原文章官方头图、10 篇外链原长文（36,294+ 词）及三大实战支柱：① 心智重启、现实 7 层级与神经可塑性（dan koe / the fisherman / alexei）；② ai 宏微观拐点、幽灵 gdp 危机、740 亿美元独立数据调查、2027 年 15 条预测与生者的黄金时代（matt shumer / citrini research / beaverd / mustafa suleyman / satya nadella）；③ claude code 大工程 12 招与创始人 95% 云端工作流（addy osmani / boris cherny）。当用户需要按 2026 年度顶级长文做个人重启计划、现实认知排雷、大脑习惯重塑、ai 职业与投资压力测试、独立数据调查、2027 ai 战略研判或 claude code 工程化落地时调用。 2026年度长文 深度加工10篇 ai宏微观 个人重启  references/10-cards-and-sources-gallery.md references/pillar-1-mind-identity-rewiring.md references/pillar-2-ai-macro-and-strategy.md references/pillar-3-agentic-coding-playbooks.md references/originals/01_dan_koe_fix_life_1_day.md references/originals/02_fisherman_7_levels_reality.md references/originals/03_alexei_neuroplasticity_rewire_brain.md references/originals/04_matt_shumer_something_big.md references/originals/05_citrini_2028_intelligence_crisis_full.md references/originals/06_beaverd_deloitte_74b_cancer.md references/originals/07_mustafa_suleyman_15_predictions_2027.md references/originals/08_satya_nadella_golden_age_living.md references/originals/09_addy_osmani_large_projects_claude_code.md references/originals/10_boris_cherny_claude_code_workflow.md scripts/annual_essays_cli.py"
     },
     {
-      "index": 61,
-      "code": "SK-61",
+      "index": 62,
+      "code": "SK-62",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -17068,8 +18037,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 62,
-      "code": "SK-62",
+      "index": 63,
+      "code": "SK-63",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
