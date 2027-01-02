@@ -124,6 +124,7 @@ SKILL_CATEGORY_MAP = {
     "clear-expression-7day-sprint": "cognition-parenting",
     "ai-style-cloning-4layer": "writing-growth",
     "kling45-anime-director": "video-cinema",
+    "addiction-uninstall-neuro-protocol": "cognition-parenting",
 }
 
 SKILL_TAGS_MAP = {
@@ -190,6 +191,7 @@ SKILL_TAGS_MAP = {
     "clear-expression-7day-sprint": ["清晰表达7天", "语音日记", "AI表达教练", "NBER实证"],
     "ai-style-cloning-4layer": ["四层文风基因", "法医拆解", "11类AI味", "十分制打分"],
     "kling45-anime-director": ["可灵4.5导演", "44份参考", "7种写法", "12支脚本"],
+    "addiction-uninstall-neuro-protocol": ["戒瘾式卸载", "多巴胺基线", "20秒摩擦墙", "30天重启"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
