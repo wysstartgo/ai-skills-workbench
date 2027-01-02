@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-02T02:06:44Z",
+  "generated_at": "2027-01-02T02:17:05Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 64,
+    "total_skills": 65,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 364,
-    "total_scripts": 129,
-    "total_images": 924,
-    "total_zip_bytes": 352679012,
-    "total_zip_human": "336.34 MB"
+    "total_refs": 367,
+    "total_scripts": 130,
+    "total_images": 929,
+    "total_zip_bytes": 363945019,
+    "total_zip_human": "347.09 MB"
   },
   "categories": [
     {
@@ -14189,6 +14189,163 @@ window.SKILLS_REGISTRY = {
     {
       "index": 47,
       "code": "SK-47",
+      "id": "pocket-highway-3d-video",
+      "name": "pocket-highway-3d-video",
+      "title": "口袋公路：纯代码 Three.js 微缩 3D 自驾视频流水线（pocket-highway-3d-video）",
+      "description": "零 AI 视频模型，用纯代码 Three.js + Playwright 逐帧渲染 + FFmpeg 合成微缩 3D 治愈自驾竖屏视频工作流（《口袋公路》，来源：@jev_chat 杰哥的AI踩坑日记 及灵感源 @danielkempe）。完整整合程序化微缩露营小车（含车顶行李箱与双皮带细节）、数学样条曲线道路与自动种树撒花、移轴微缩景深/光影/雾效/粒子系统、单路三景每 10 秒无缝切换（枫林小径 / 初雪木屋 / 风车花田，并拓展雨后江南 / 冰岛日落）、Playwright 虚拟时钟 720 帧确定性渲染 + FFmpeg 竖屏成片管线、<700 KB 单文件可交互 HTML 打包规范与“带打工人全世界兜风”日更起号矩阵。附纯标准库 CLI，可一键生成可直接在浏览器运行的 Three.js《口袋公路》单文件 HTML 与 Playwright+FFmpeg 出片脚本。",
+      "category": "video-cinema",
+      "tags": [
+        "口袋公路",
+        "Three.js出片",
+        "Playwright逐帧",
+        "治愈起号"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/pocket-highway-3d-video",
+        "skill_md": "skills/pocket-highway-3d-video/SKILL.md",
+        "zip": "dist/pocket-highway-3d-video.zip"
+      },
+      "stats": {
+        "total_files": 12,
+        "refs": 3,
+        "scripts": 1,
+        "images": 5,
+        "zip_bytes": 11266007,
+        "zip_human": "10.74 MB"
+      },
+      "cover_image": "assets/images/00_cover_three_scenes.jpg",
+      "images": [
+        "assets/images/00_cover_three_scenes.jpg",
+        "assets/images/inspiration_acorn_game.jpg",
+        "assets/images/scene_01_maple_forest.jpg",
+        "assets/images/scene_02_snow_village.jpg",
+        "assets/images/scene_03_windmill_meadow.jpg"
+      ],
+      "refs": [
+        "references/playwright-ffmpeg-pipeline-and-growth.md",
+        "references/threejs-miniature-architecture.md",
+        "references/visual-showcase-and-sources.md"
+      ],
+      "scripts": [
+        "scripts/pocket_highway_cli.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/pocket-highway-3d-video/SKILL.md",
+          "kind": "doc",
+          "size": 6053,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover_three_scenes.jpg",
+          "repo_path": "skills/pocket-highway-3d-video/assets/images/00_cover_three_scenes.jpg",
+          "kind": "image",
+          "size": 73136,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/inspiration_acorn_game.jpg",
+          "repo_path": "skills/pocket-highway-3d-video/assets/images/inspiration_acorn_game.jpg",
+          "kind": "image",
+          "size": 61855,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/scene_01_maple_forest.jpg",
+          "repo_path": "skills/pocket-highway-3d-video/assets/images/scene_01_maple_forest.jpg",
+          "kind": "image",
+          "size": 114907,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/scene_02_snow_village.jpg",
+          "repo_path": "skills/pocket-highway-3d-video/assets/images/scene_02_snow_village.jpg",
+          "kind": "image",
+          "size": 121380,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/scene_03_windmill_meadow.jpg",
+          "repo_path": "skills/pocket-highway-3d-video/assets/images/scene_03_windmill_meadow.jpg",
+          "kind": "image",
+          "size": 120237,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/videos/acorn_game_inspiration_58s.mp4",
+          "repo_path": "skills/pocket-highway-3d-video/assets/videos/acorn_game_inspiration_58s.mp4",
+          "kind": "doc",
+          "size": 7273869,
+          "previewable": false
+        },
+        {
+          "rel_path": "assets/videos/miniature_3d_roadtrip_30s.mp4",
+          "repo_path": "skills/pocket-highway-3d-video/assets/videos/miniature_3d_roadtrip_30s.mp4",
+          "kind": "doc",
+          "size": 4012341,
+          "previewable": false
+        },
+        {
+          "rel_path": "references/playwright-ffmpeg-pipeline-and-growth.md",
+          "repo_path": "skills/pocket-highway-3d-video/references/playwright-ffmpeg-pipeline-and-growth.md",
+          "kind": "doc",
+          "size": 3875,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/threejs-miniature-architecture.md",
+          "repo_path": "skills/pocket-highway-3d-video/references/threejs-miniature-architecture.md",
+          "kind": "doc",
+          "size": 5203,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/visual-showcase-and-sources.md",
+          "repo_path": "skills/pocket-highway-3d-video/references/visual-showcase-and-sources.md",
+          "kind": "doc",
+          "size": 1901,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/pocket_highway_cli.py",
+          "repo_path": "skills/pocket-highway-3d-video/scripts/pocket_highway_cli.py",
+          "kind": "script",
+          "size": 32915,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、核心范式：零 AI 视频模型，为什么用“3D 网页 + 逐帧渲染”吊打抽卡？"
+        },
+        {
+          "level": 2,
+          "text": "二、标准四步落地流程（Workflow）"
+        },
+        {
+          "level": 2,
+          "text": "三、零依赖 CLI 工具（`scripts/pocket_highway_cli.py`，支持 `--json`）"
+        },
+        {
+          "level": 2,
+          "text": "四、深入手册与全量图文视频归档"
+        }
+      ],
+      "markdown": "# 口袋公路：纯代码 Three.js 微缩 3D 自驾视频流水线（pocket-highway-3d-video）\n\n![口袋公路三站微缩 3D 风景总览：枫林小径 · 初雪木屋 · 风车花田](assets/images/00_cover_three_scenes.jpg)\n\n> **来源锚点**：[@jev_chat 杰哥的AI踩坑日记 实作主帖](https://x.com/jev_chat/status/2138942319290384859)（2027-01-01） · [治愈系起号灵感原帖](https://x.com/jev_chat/status/2138920269691629973) · [灵感源 @danielkempe 微缩开车捡橡果游戏](https://x.com/danielkempe/status/2138730277971382501)\n\n---\n\n## 一、核心范式：零 AI 视频模型，为什么用“3D 网页 + 逐帧渲染”吊打抽卡？\n\n传统 AI 视频模型做日更治愈风景号有三大死穴：角色/车辆每集变形、抽卡积分成本高、无法精确复刻同一机位与参数。**《口袋公路》**改用 **Code-to-Video（代码即片场）** 四步架构彻底破局：\n\n1. **程序化微缩 3D 资产（Three.js）**：连车顶行李箱上的两根皮带都由代码精确建模；一条 `CatmullRomCurve3` 数学样条曲线生成道路，沿曲线法向量自动种树、摆木屋/风车、撒花瓣与蘑菇，100% 永不穿模变形。\n2. **微缩模型摄影质感（Miniature / Tilt-Shift）**：高位长焦跟拍摄影机（FOV 32°–38°）+ 浅景深/移轴虚化 + `DirectionalLight` 长投影 + `FogExp2` 空气感雾效 + 飘落粒子（枫叶/雪花/花瓣）+ 轮胎尾尘。\n3. **单路多景参数化切换（1 Road × N Worlds）**：只修一条主路，把色彩、雾效、光照、植被与粒子抽象成 `ThemePreset` 参数包；默认 30 秒片长每 **10 秒**无缝切换一站（`00–10s 枫林小径` → `10–20s 初雪木屋` → `20–30s 风车花田`），更换参数即可批量生成新世界。\n4. **确定性离线出片（Playwright + FFmpeg）**：页面暴露虚拟时钟钩子 `window.__renderAtFrame(i, total)`，由 Playwright 无头浏览器逐帧步进精确截取 **720 帧（24fps × 30s）**，再由 FFmpeg 无损合成为 `720×1280` 或 `1080×1920` 竖屏 MP4；同时整套应用可打包为 **< 700 KB 单文件交互 HTML**，浏览器打开即可切换风景、调光照强度、调跟拍距离与保存画面。\n\n---\n\n## 二、标准四步落地流程（Workflow）\n\n1. **选场景参数与微缩视觉规范**：查阅 [Three.js 微缩世界架构与参数化场景手册](references/threejs-miniature-architecture.md)，确定目标世界（默认三站连播或自定义新主题如雨后江南/冰岛日落）。\n2. **一键生成单文件交互 3D 网页**：运行 CLI `build-html` 生成完整可运行的《口袋公路》单文件 HTML，在浏览器中实时微调**光照强度**、**跟拍距离**与**三站连播**效果。\n3. **导出确定性 720 帧竖屏视频**：运行 CLI `render-kit` 获取可直接执行的 Playwright 逐帧脚本 `render_frames.mjs` 与 FFmpeg 合成/配乐混流命令（详见 [Playwright + FFmpeg 离线出片与起号矩阵手册](references/playwright-ffmpeg-pipeline-and-growth.md)）。\n4. **矩阵化日更与评论区点单**：用 CLI `series-plan` 生成 7/30 天“同一辆车，每天带打工人去全世界兜风”选题排期，引导评论区投票决定明天开去哪。\n\n---\n\n## 三、零依赖 CLI 工具（`scripts/pocket_highway_cli.py`，支持 `--json`）\n\n```bash\n# 1. 查看 5 套参数化微缩场景配方（枫林小径 / 初雪木屋 / 风车花田 / 雨后江南 / 冰岛日落）\npython3 scripts/pocket_highway_cli.py presets\n\n# 2. 一键生成可直接在浏览器打开的《口袋公路》单文件交互式 Three.js HTML\npython3 scripts/pocket_highway_cli.py build-html --out /tmp/pocket_highway.html\n\n# 3. 生成 Playwright 720 帧确定性渲染脚本 + FFmpeg 竖屏合成命令\npython3 scripts/pocket_highway_cli.py render-kit \\\n  --html /tmp/pocket_highway.html --width 720 --height 1280 --fps 24 --duration 30\n\n# 4. 生成「每天 30 秒带打工人兜风」7 天起号排期与评论区互动脚本\npython3 scripts/pocket_highway_cli.py series-plan --days 7\n```\n\n---\n\n## 四、深入手册与全量图文视频归档\n\n- **Three.js 程序化建模、单路三景与微缩摄影规范**：[references/threejs-miniature-architecture.md](references/threejs-miniature-architecture.md)\n- **Playwright 虚拟时钟逐帧、FFmpeg 合成与治愈系起号矩阵**：[references/playwright-ffmpeg-pipeline-and-growth.md](references/playwright-ffmpeg-pipeline-and-growth.md)\n- **原帖图文视频与三幕关键帧画廊**：[references/visual-showcase-and-sources.md](references/visual-showcase-and-sources.md)\n- **本地视觉与视频资产**：\n  - 视觉样本（5 张 JPG）：`00_cover_three_scenes.jpg`（三幕横版总览）、`scene_01_maple_forest.jpg`、`scene_02_snow_village.jpg`、`scene_03_windmill_meadow.jpg`、`inspiration_acorn_game.jpg`\n  - 离线可播放视频（2 条 MP4）：[miniature_3d_roadtrip_30s.mp4](assets/videos/miniature_3d_roadtrip_30s.mp4)（杰哥 30s 三景成片 3.83 MB）与 [acorn_game_inspiration_58s.mp4](assets/videos/acorn_game_inspiration_58s.mp4)（Daniel Kempe 58s 灵感原片 6.94 MB）\n",
+      "frontmatter": {
+        "name": "pocket-highway-3d-video",
+        "description": "零 AI 视频模型，用纯代码 Three.js + Playwright 逐帧渲染 + FFmpeg 合成微缩 3D 治愈自驾竖屏视频工作流（《口袋公路》，来源：@jev_chat 杰哥的AI踩坑日记 及灵感源 @danielkempe）。完整整合程序化微缩露营小车（含车顶行李箱与双皮带细节）、数学样条曲线道路与自动种树撒花、移轴微缩景深/光影/雾效/粒子系统、单路三景每 10 秒无缝切换（枫林小径 / 初雪木屋 / 风车花田，并拓展雨后江南 / 冰岛日落）、Playwright 虚拟时钟 720 帧确定性渲染 + FFmpeg 竖屏成片管线、<700 KB 单文件可交互 HTML 打包规范与“带打工人全世界兜风”日更起号矩阵。附纯标准库 CLI，可一键生成可直接在浏览器运行的 Three.js《口袋公路》单文件 HTML 与 Playwright+FFmpeg 出片脚本。"
+      },
+      "searchable": "pocket-highway-3d-video 口袋公路：纯代码 three.js 微缩 3d 自驾视频流水线（pocket-highway-3d-video） 零 ai 视频模型，用纯代码 three.js + playwright 逐帧渲染 + ffmpeg 合成微缩 3d 治愈自驾竖屏视频工作流（《口袋公路》，来源：@jev_chat 杰哥的ai踩坑日记 及灵感源 @danielkempe）。完整整合程序化微缩露营小车（含车顶行李箱与双皮带细节）、数学样条曲线道路与自动种树撒花、移轴微缩景深/光影/雾效/粒子系统、单路三景每 10 秒无缝切换（枫林小径 / 初雪木屋 / 风车花田，并拓展雨后江南 / 冰岛日落）、playwright 虚拟时钟 720 帧确定性渲染 + ffmpeg 竖屏成片管线、<700 kb 单文件可交互 html 打包规范与“带打工人全世界兜风”日更起号矩阵。附纯标准库 cli，可一键生成可直接在浏览器运行的 three.js《口袋公路》单文件 html 与 playwright+ffmpeg 出片脚本。 口袋公路 three.js出片 playwright逐帧 治愈起号  references/playwright-ffmpeg-pipeline-and-growth.md references/threejs-miniature-architecture.md references/visual-showcase-and-sources.md scripts/pocket_highway_cli.py"
+    },
+    {
+      "index": 48,
+      "code": "SK-48",
       "id": "poteto-56-agentic-engineering-atlas",
       "name": "poteto-56-agentic-engineering-atlas",
       "title": "土豆姐（`@poteto`）12 年 56 篇 Agent 工程封神图谱与原版咒语库",
@@ -14430,8 +14587,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "poteto-56-agentic-engineering-atlas 土豆姐（`@poteto`）12 年 56 篇 agent 工程封神图谱与原版咒语库 土豆姐（lauren tan，@poteto）12 年全网 56 篇 agent 工程与软件架构封神合集（基于 @langeniu 长文总目录 + 35 条内嵌 @poteto 原帖原版咒语 + 5 大 github 开源库实录 + 16 张高清信息图与原片封面）。覆盖 6 大日常踩坑痛点反查、3 条阶梯通关路线、7 层确定性工程清单、4 层反金字塔信任模型、agents.md 盲测消融审计提示词、40 个专业唤醒词及纯 python 路由与仓库散文审计 cli。 土豆姐56篇 agent工程 确定性护栏 原版提示词  references/56-works-complete-directory.md references/github-ecosystem-and-blueprints.md references/verbatim-prompts-and-vocabulary.md scripts/poteto_atlas_cli.py"
     },
     {
-      "index": 48,
-      "code": "SK-48",
+      "index": 49,
+      "code": "SK-49",
       "id": "pstack-craft-suite",
       "name": "pstack-craft-suite",
       "title": "工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控）",
@@ -14707,8 +14864,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "pstack-craft-suite 工程纪律与产品打磨技能套装（`pstack-craft-suite` 总控） use when orchestrating complex multi-step software engineering tasks, managing long-running or unattended agent sessions, applying pstack's 24 engineering principles, auditing progress or decision logs, or routing work across product craft specification, frontend speed/motion/ui polish, architecture archaeology, formal verification, repository hygiene, and technical writing. 7 子技能 工程纪律 架构与ui architecture-and-code-history 架构决策与代码考古（`architecture-and-code-history`） code-hygiene-and-governance 代码清理与仓库防复发治理（`code-hygiene-and-governance`） copy-and-tech-writing 界面微文案与技术写作去 ai 味（`copy-and-tech-writing`） product-craft-spec 需求深化与产品判断（`product-craft-spec`） ui-ia-visual-trust 信息架构、容错信任与视觉稳定（`ui-ia-visual-trust`） ui-speed-motion-craft 前端响应速度与动效手感（`ui-speed-motion-craft`） verification-and-systems-rigor 系统并发、压测与形式化验证（`verification-and-systems-rigor`） references/24-engineering-principles.md references/refund-bug-walkthrough.md skills/architecture-and-code-history/skill.md skills/architecture-and-code-history/references/architecture-principles-and-playbooks.md skills/code-hygiene-and-governance/skill.md skills/code-hygiene-and-governance/references/governance-rules-and-ts-checklist.md skills/copy-and-tech-writing/skill.md skills/copy-and-tech-writing/references/ui-microcopy-5-concepts.md skills/copy-and-tech-writing/references/writing-rules-and-diataxis.md skills/product-craft-spec/skill.md skills/product-craft-spec/references/product-judgment-11-concepts.md skills/ui-ia-visual-trust/skill.md skills/ui-ia-visual-trust/references/ia-trust-visual-26-concepts.md skills/ui-speed-motion-craft/skill.md skills/ui-speed-motion-craft/references/speed-and-motion-17-concepts.md skills/verification-and-systems-rigor/skill.md skills/verification-and-systems-rigor/references/systems-and-formal-10-concepts.md "
     },
     {
-      "index": 49,
-      "code": "SK-49",
+      "index": 50,
+      "code": "SK-50",
       "id": "reelcue",
       "name": "reelcue",
       "title": "ReelCue — 帧级卡点影视配乐与六大作曲大师编曲引擎",
@@ -15142,8 +15299,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "reelcue reelcue — 帧级卡点影视配乐与六大作曲大师编曲引擎 use reelcue (also called realq) to compose original, frame-locked cinematic music for videos using code-orchestrated real sampled instruments, synced cc0 sound effects, and dialogue preservation, integrated with 6 master film-scoring style modules (hans zimmer 汉斯·季默, joe hisaishi 久石让, ryuichi sakamoto 坂本龙一, trent reznor & atticus ross 特伦特·雷诺, ludwig göransson 路德维希·戈兰松, max richter 马克斯·里希特). trigger for ai film scoring, video bgm composition, cut-locked soundtracks, composer-style scoring rules, reference-matched rescoring, or reelcue studio / free skill guidance. 影视配乐 六大作曲家 帧级音效  references/masters-theory-and-video-cases.md references/production.md references/reelcue-ecosystem-and-studio.md references/tools.md references/styles/readme.md references/styles/goransson.md references/styles/hisaishi.md references/styles/reznor-ross.md references/styles/richter.md references/styles/sakamoto.md references/styles/zimmer.md scripts/arrange.py scripts/cue.py scripts/kit_catalog.json.gz scripts/ledger.py scripts/loop_fetcher.py scripts/sampleradar_catalog.json scripts/sfx_fetcher.py scripts/studio_mixer.py scripts/video_analyzer.py scripts/vocal_separator.py"
     },
     {
-      "index": 50,
-      "code": "SK-50",
+      "index": 51,
+      "code": "SK-51",
       "id": "seedance-2-5-director",
       "name": "seedance-2-5-director",
       "title": "Seedance 2.5 制片指南（先出草稿，只渲染一次）",
@@ -15394,8 +15551,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-2-5-director seedance 2.5 制片指南（先出草稿，只渲染一次） seedance 2.5（higgsfield web / higgsfield mcp）全链路 ai 制片与省积分工作流。基于 higgsfield 官方 51 页制作指南与实战批量出片经验，涵盖「先 480p 草稿找对再 1080p/4k 只渲染一次」成本控制体系（480p 3 积分/秒 vs 1080p 16 积分/秒 vs 4k 28 积分/秒，省 61%–89%）、六大核心能力（50 个参考 [30图/10视频/10音频] 与 elements、原生四层声音与口型标记 `{}`/`<>`/`()`/`【】`、导演级结构化分块提示词、4–30 秒与双向 extend、局部 edit 保留原片、最高 4k 六画幅安全区）、六条标准制作管线（产品锁定、口播种草、数字人口播、剧本转片、实拍 vfx、一镜到底电影）、八大题材起步提示词库、28 个故障修法及生成前 14 项检查脚本。当用户写 seedance 2.5 视频提示词、用 higgsfield 省积分出片、控制多角色一致性、做局部 edit/extend 或排查废片问题时使用。 seedance 2.5 省积分工作流 higgsfield  references/01-specs-draft-economics-and-controls.md references/02-six-capabilities-and-six-pipelines.md references/03-prompt-library-28-fixes-and-14-checks.md scripts/seedance_studio.py"
     },
     {
-      "index": 51,
-      "code": "SK-51",
+      "index": 52,
+      "code": "SK-52",
       "id": "seedance-production-pack",
       "name": "seedance-production-pack",
       "title": "Seedance 2.5 投产包（想法／剧本 → 投产包）",
@@ -15658,8 +15815,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "seedance-production-pack seedance 2.5 投产包（想法／剧本 → 投产包） 把一个想法或一部剧本做成 seedance 2.5 投产包（要出哪些图、每张的生图提示词、要跑哪几条30秒视频、每条的提示词和上传顺序、剪辑要补什么）。做短片、短剧、微电影、广告、方言片，写或改 seedance 提示词时用。turns an idea or a script into a seedance 2.5 production pack. 投产包 拆片脚本 提示词校验  references/bikeng.md references/cankao.md references/examples-7-cases.md references/fangyan.md references/muban.md references/xiefa.md references/yangban_duihua.txt references/教程_seedance2.5投产全流程.md references/for-any-ai/每一步复制用的提示词.txt references/for-any-ai/测试剧本_修灯笼.md references/for-any-ai/规则合一_上传给ai.md scripts/chaipian.py scripts/check_prompt.py scripts/peitu.py"
     },
     {
-      "index": 52,
-      "code": "SK-52",
+      "index": 53,
+      "code": "SK-53",
       "id": "sliced-digital-human-live",
       "name": "sliced-digital-human-live",
       "title": "切片式 AI 数字人直播架构与落地指南",
@@ -15819,8 +15976,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "sliced-digital-human-live 切片式 ai 数字人直播架构与落地指南 use when evaluating digital human livestream architectures, comparing real-time ai video apis against low-cost pre-rendered clip setups, planning 9:16 seamless avatar clips, or deploying livestudio-live with douyin danmaku capture and obs/live companion broadcasting. 当用户想调研数字人直播技术方案、算成本对比、搭建低成本切片式 ai 无人直播、制作无缝循环切片素材或部署 livestudio-live 接抖音弹幕开播时触发。 数字人直播 切片循环 livestudio  references/architecture-and-comparison.md references/clip-production-and-rules.md references/livestudio-workbench-guide.md "
     },
     {
-      "index": 53,
-      "code": "SK-53",
+      "index": 54,
+      "code": "SK-54",
       "id": "socratic-ai-thinking",
       "name": "socratic-ai-thinking",
       "title": "如何用苏格拉底方法搭配 AI，像天才一样思考 (Socratic AI Thinking)",
@@ -16014,8 +16171,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "socratic-ai-thinking 如何用苏格拉底方法搭配 ai，像天才一样思考 (socratic ai thinking) 《如何用苏格拉底方法搭配 ai，像天才一样思考》（socratic ai thinking）。 完整整合 @lanniefafa（lannie发发）10 页 2160×2880 深度编辑实操指南、10 篇权威同行评审研究证据 （pnas 2025 `-17%` ai 拐杖伤害、哈佛 scientific reports 2025 `2×+` 学习增益、耶鲁解释深度错觉、 斯坦福 science 2026 ai 谄媚率 `+50%` 与 `51%` 帮错方背书）、r. w. paul 六类苏格拉底提问、 1 条核心系统提示词、4 种进阶盘问玩法、5 大场景开场白、5 个常见陷阱、每日 10 分钟苏格拉底仪式及纯标准库 cli。 核心底线：用 ai 打磨你的思考，而不是替代你的思考；别再向 ai 要答案，让它一次一问交叉盘问你。 苏格拉底提问 反ai谄媚 六类追问 每日思考仪式  references/prompts-scenarios-and-ritual-kit.md references/socratic-ai-empirical-handbook.md references/ten-editorial-pages-gallery.md scripts/socratic_ai_cli.py"
     },
     {
-      "index": 54,
-      "code": "SK-54",
+      "index": 55,
+      "code": "SK-55",
       "id": "story-studio-video-commerce",
       "name": "story-studio-video-commerce",
       "title": "Story Studio 视频号故事短视频全自动带货工作流",
@@ -16279,8 +16436,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "story-studio-video-commerce story studio 视频号故事短视频全自动带货工作流 use when building or operating automated historical and biographical short-video workflows for wechat channels (视频号) monetization with story studio, when writing anti-ai-slop narrative hooks, configuring doubao tts and coli alignment, choosing consistent storyboard art styles, exporting jianying pro drafts, or optimizing book and silver-economy conversion copy. 当用户想用开源 story studio 自动化制作历史/人物故事短视频、磨视频号高完播钩子与口播稿、配豆包语音与剪映专业版草稿，或规划视频号图书/滋补带货变现时触发。 视频号带货 story studio 口播钩子  references/audio-storyboard-and-styles.md references/wechat-channels-monetization.md references/writing-dna-and-hooks.md "
     },
     {
-      "index": 55,
-      "code": "SK-55",
+      "index": 56,
+      "code": "SK-56",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -16544,8 +16701,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 56,
-      "code": "SK-56",
+      "index": 57,
+      "code": "SK-57",
       "id": "tenx-domain-mastery-loop",
       "name": "tenx-domain-mastery-loop",
       "title": "如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)",
@@ -16675,8 +16832,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "tenx-domain-mastery-loop 如何 10 倍速掌握陌生领域：语义树 × ai 递归 × 原子概念实战系统 (10x domain mastery loop) 《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x domain mastery loop）。 完整整理 @yzn_apple（wangwang yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」cli。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → ai 辅助 3–5 轮递归费曼 → 含 ai 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。 10倍速学习 语义树三要素 ai递归费曼 原子概念库  references/10x-learning-architecture-handbook.md references/ai-prompts-and-atomic-concept-templates.md references/visual-architecture-guide.md scripts/tenx_mastery_cli.py"
     },
     {
-      "index": 57,
-      "code": "SK-57",
+      "index": 58,
+      "code": "SK-58",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -16908,8 +17065,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 58,
-      "code": "SK-58",
+      "index": 59,
+      "code": "SK-59",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -17171,8 +17328,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 59,
-      "code": "SK-59",
+      "index": 60,
+      "code": "SK-60",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -17271,8 +17428,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 60,
-      "code": "SK-60",
+      "index": 61,
+      "code": "SK-61",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -17551,8 +17708,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 61,
-      "code": "SK-61",
+      "index": 62,
+      "code": "SK-62",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -17716,8 +17873,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 62,
-      "code": "SK-62",
+      "index": 63,
+      "code": "SK-63",
       "id": "x-2026-top10-annual-essays",
       "name": "x-2026-top10-annual-essays",
       "title": "2026 年度 X 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`）",
@@ -18063,8 +18220,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-2026-top10-annual-essays 2026 年度 x 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`） 2026 年 x 平台十大年度爆款长文（@rachelrifx 策展，累计 9.22 亿+ 阅读、213 万+ 收藏）全量获取与深度加工知识技能包。完整整合原帖 10 张高清收藏卡、7 张原文章官方头图、10 篇外链原长文（36,294+ 词）及三大实战支柱：① 心智重启、现实 7 层级与神经可塑性（dan koe / the fisherman / alexei）；② ai 宏微观拐点、幽灵 gdp 危机、740 亿美元独立数据调查、2027 年 15 条预测与生者的黄金时代（matt shumer / citrini research / beaverd / mustafa suleyman / satya nadella）；③ claude code 大工程 12 招与创始人 95% 云端工作流（addy osmani / boris cherny）。当用户需要按 2026 年度顶级长文做个人重启计划、现实认知排雷、大脑习惯重塑、ai 职业与投资压力测试、独立数据调查、2027 ai 战略研判或 claude code 工程化落地时调用。 2026年度长文 深度加工10篇 ai宏微观 个人重启  references/10-cards-and-sources-gallery.md references/pillar-1-mind-identity-rewiring.md references/pillar-2-ai-macro-and-strategy.md references/pillar-3-agentic-coding-playbooks.md references/originals/01_dan_koe_fix_life_1_day.md references/originals/02_fisherman_7_levels_reality.md references/originals/03_alexei_neuroplasticity_rewire_brain.md references/originals/04_matt_shumer_something_big.md references/originals/05_citrini_2028_intelligence_crisis_full.md references/originals/06_beaverd_deloitte_74b_cancer.md references/originals/07_mustafa_suleyman_15_predictions_2027.md references/originals/08_satya_nadella_golden_age_living.md references/originals/09_addy_osmani_large_projects_claude_code.md references/originals/10_boris_cherny_claude_code_workflow.md scripts/annual_essays_cli.py"
     },
     {
-      "index": 63,
-      "code": "SK-63",
+      "index": 64,
+      "code": "SK-64",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -18224,8 +18381,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 64,
-      "code": "SK-64",
+      "index": 65,
+      "code": "SK-65",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",

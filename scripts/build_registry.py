@@ -125,6 +125,7 @@ SKILL_CATEGORY_MAP = {
     "ai-style-cloning-4layer": "writing-growth",
     "kling45-anime-director": "video-cinema",
     "addiction-uninstall-neuro-protocol": "cognition-parenting",
+    "pocket-highway-3d-video": "video-cinema",
 }
 
 SKILL_TAGS_MAP = {
@@ -192,6 +193,7 @@ SKILL_TAGS_MAP = {
     "ai-style-cloning-4layer": ["四层文风基因", "法医拆解", "11类AI味", "十分制打分"],
     "kling45-anime-director": ["可灵4.5导演", "44份参考", "7种写法", "12支脚本"],
     "addiction-uninstall-neuro-protocol": ["戒瘾式卸载", "多巴胺基线", "20秒摩擦墙", "30天重启"],
+    "pocket-highway-3d-video": ["口袋公路", "Three.js出片", "Playwright逐帧", "治愈起号"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
