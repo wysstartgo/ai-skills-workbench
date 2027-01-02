@@ -128,6 +128,7 @@ SKILL_CATEGORY_MAP = {
     "pocket-highway-3d-video": "video-cinema",
     "summer-healing-anime-aesthetics": "visual-character",
     "anti-webgame-art-styles-12": "visual-character",
+    "douyin-viral-video-breakdown": "video-cinema",
 }
 
 SKILL_TAGS_MAP = {
@@ -198,6 +199,7 @@ SKILL_TAGS_MAP = {
     "pocket-highway-3d-video": ["口袋公路", "Three.js出片", "Playwright逐帧", "治愈起号"],
     "summer-healing-anime-aesthetics": ["夏日治愈二次元", "色彩光影镜头", "11模块积木词", "子丹美学方法论"],
     "anti-webgame-art-styles-12": ["去页游味", "12种游戏画风", "88色卡双语词", "GOTY实机对标"],
+    "douyin-viral-video-breakdown": ["抖音爆款拆解", "4步串行门禁", "AI视频复刻", "5大案例库"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
