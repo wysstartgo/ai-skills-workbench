@@ -1,16 +1,16 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-02T02:17:05Z",
+  "generated_at": "2027-01-02T11:05:02Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
-    "total_skills": 65,
+    "total_skills": 66,
     "total_suites": 3,
     "total_sub_skills": 25,
-    "total_refs": 367,
-    "total_scripts": 130,
-    "total_images": 929,
-    "total_zip_bytes": 363945019,
-    "total_zip_human": "347.09 MB"
+    "total_refs": 371,
+    "total_scripts": 131,
+    "total_images": 939,
+    "total_zip_bytes": 372369315,
+    "total_zip_human": "355.12 MB"
   },
   "categories": [
     {
@@ -16438,6 +16438,205 @@ window.SKILLS_REGISTRY = {
     {
       "index": 56,
       "code": "SK-56",
+      "id": "summer-healing-anime-aesthetics",
+      "name": "summer-healing-anime-aesthetics",
+      "title": "夏日治愈系写实二次元美学引擎（Zidan 子丹方法论）",
+      "description": "授人以渔的夏日治愈系超级写实二次元 AI 绘画美学与 Prompt 工程系统，源自拥有二十余年油画与唐卡创作经验的艺术家 Zidan Cao（子丹 @Zidanstudio777）长文方法论。 从绘画（60/30/10 色彩逻辑与 8 色 HEX 参考色卡、5 种夏日自然光与白色环境反光、3 层次体积积云）、摄影（14mm–85mm 焦段语言与 24mm/18mm 低机位广角透视、前中远三层空间景深）与电影镜头语言（人物 1/5 占比、统一风向动态暗示、明媚环境×孤独人物情绪反差）三大维度，拆解 11 模块积木式 Prompt 搭建法、3 组原版完整英文 Prompt、5 步出图纠错放大工作流与 5 大新手避坑指南。附纯 Python 3 标准库 CLI 工具，支持积木式拼装英文 Prompt、按 Midjourney/Flux/通用模型适配参数、以及对已有 Prompt/成片问题执行美学审计与修复。 当用户想创作高质感夏日/青春/海边/车站/旅行治愈系二次元 AI 插画、系统学习绘画与摄影镜头语言写入 Prompt、调修过艳/发灰/扁平/构图失衡画面，或批量搭建风格一致的夏日二次元系列作品时触发。",
+      "category": "visual-character",
+      "tags": [
+        "夏日治愈二次元",
+        "色彩光影镜头",
+        "11模块积木词",
+        "子丹美学方法论"
+      ],
+      "is_suite": false,
+      "sub_skill_count": 0,
+      "sub_skills": [],
+      "paths": {
+        "dir": "skills/summer-healing-anime-aesthetics",
+        "skill_md": "skills/summer-healing-anime-aesthetics/SKILL.md",
+        "zip": "dist/summer-healing-anime-aesthetics.zip"
+      },
+      "stats": {
+        "total_files": 16,
+        "refs": 4,
+        "scripts": 1,
+        "images": 10,
+        "zip_bytes": 8424296,
+        "zip_human": "8.03 MB"
+      },
+      "cover_image": "assets/images/00_cover_summer_skateboard_widescreen.jpg",
+      "images": [
+        "assets/images/00_cover_summer_skateboard_widescreen.jpg",
+        "assets/images/01_nemophila_coast_lighthouse.jpg",
+        "assets/images/02_coral_dress_sky_railway.jpg",
+        "assets/images/03_seaside_station_train.jpg",
+        "assets/images/04_canyon_station_volumetric_light.jpg",
+        "assets/images/05_hillside_steps_diagonal.jpg",
+        "assets/images/06_coastal_longboard_18mm.jpg",
+        "assets/images/07_water_railway_foreground_bokeh.jpg",
+        "assets/images/08_wind_sheets_dandelion_motion.jpg",
+        "assets/images/09_article_title_banner.jpg"
+      ],
+      "refs": [
+        "references/color-lighting-clouds-manual.md",
+        "references/composition-camera-motion-emotion.md",
+        "references/master-prompts-and-workflow.md",
+        "references/visual-gallery-and-sources.md"
+      ],
+      "scripts": [
+        "scripts/summer_art_studio.py"
+      ],
+      "files": [
+        {
+          "rel_path": "SKILL.md",
+          "repo_path": "skills/summer-healing-anime-aesthetics/SKILL.md",
+          "kind": "doc",
+          "size": 10396,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/00_cover_summer_skateboard_widescreen.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/00_cover_summer_skateboard_widescreen.jpg",
+          "kind": "image",
+          "size": 1383731,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/01_nemophila_coast_lighthouse.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/01_nemophila_coast_lighthouse.jpg",
+          "kind": "image",
+          "size": 433962,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/02_coral_dress_sky_railway.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/02_coral_dress_sky_railway.jpg",
+          "kind": "image",
+          "size": 1333389,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/03_seaside_station_train.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/03_seaside_station_train.jpg",
+          "kind": "image",
+          "size": 1342226,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/04_canyon_station_volumetric_light.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/04_canyon_station_volumetric_light.jpg",
+          "kind": "image",
+          "size": 1318550,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/05_hillside_steps_diagonal.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/05_hillside_steps_diagonal.jpg",
+          "kind": "image",
+          "size": 453683,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/06_coastal_longboard_18mm.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/06_coastal_longboard_18mm.jpg",
+          "kind": "image",
+          "size": 382486,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/07_water_railway_foreground_bokeh.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/07_water_railway_foreground_bokeh.jpg",
+          "kind": "image",
+          "size": 361668,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/08_wind_sheets_dandelion_motion.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/08_wind_sheets_dandelion_motion.jpg",
+          "kind": "image",
+          "size": 958446,
+          "previewable": true
+        },
+        {
+          "rel_path": "assets/images/09_article_title_banner.jpg",
+          "repo_path": "skills/summer-healing-anime-aesthetics/assets/images/09_article_title_banner.jpg",
+          "kind": "image",
+          "size": 428204,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/color-lighting-clouds-manual.md",
+          "repo_path": "skills/summer-healing-anime-aesthetics/references/color-lighting-clouds-manual.md",
+          "kind": "doc",
+          "size": 6358,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/composition-camera-motion-emotion.md",
+          "repo_path": "skills/summer-healing-anime-aesthetics/references/composition-camera-motion-emotion.md",
+          "kind": "doc",
+          "size": 6879,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/master-prompts-and-workflow.md",
+          "repo_path": "skills/summer-healing-anime-aesthetics/references/master-prompts-and-workflow.md",
+          "kind": "doc",
+          "size": 10605,
+          "previewable": true
+        },
+        {
+          "rel_path": "references/visual-gallery-and-sources.md",
+          "repo_path": "skills/summer-healing-anime-aesthetics/references/visual-gallery-and-sources.md",
+          "kind": "doc",
+          "size": 4253,
+          "previewable": true
+        },
+        {
+          "rel_path": "scripts/summer_art_studio.py",
+          "repo_path": "skills/summer-healing-anime-aesthetics/scripts/summer_art_studio.py",
+          "kind": "script",
+          "size": 30728,
+          "previewable": true
+        }
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "一、核心视觉定位：风格分工融合法则"
+        },
+        {
+          "level": 2,
+          "text": "二、令人心动的八大美学支柱"
+        },
+        {
+          "level": 2,
+          "text": "三、11 模块积木式 Prompt 搭建法"
+        },
+        {
+          "level": 2,
+          "text": "四、五步出图实战工作流（拒绝无效抽卡）"
+        },
+        {
+          "level": 2,
+          "text": "五、纯标准库 CLI 快速使用"
+        },
+        {
+          "level": 2,
+          "text": "六、参考资料与全量视觉画廊索引"
+        }
+      ],
+      "markdown": "# 夏日治愈系写实二次元美学引擎（Zidan 子丹方法论）\n\n> 原始来源：[Zidan 子丹 `@Zidanstudio777` X 原帖](https://x.com/Zidanstudio777/status/2139187106576773456) · [X 长文原文《授人以鱼，不如授人以渔：如何用AI创作一张让人心动的夏日治愈系作品？》](https://x.com/i/article/2139180306527875072)\n> 核心主张：**工具在不断变化，但绘画、摄影与电影镜头语言的基本原理永远相通。掌握视觉元素如何制造情绪，比背诵一条「神级 Prompt」更重要。**\n\n![夏日治愈系写实二次元主视觉：海岸俯冲滑板](assets/images/00_cover_summer_skateboard_widescreen.jpg)\n\n---\n\n## 一、核心视觉定位：风格分工融合法则\n\n很多 AI 绘画显得混乱，是因为把多种矛盾风格硬塞进同一句话里。本体系采用**分工明确的三重风格融合**：\n\n| 画面层级 | 承担的艺术基因 | 核心视觉职责 |\n|---|---|---|\n| **人物主体** | **精致二次元动画（Japanese Anime）** | 干净线条、青春感五官、细腻发丝与服饰剪裁，避免照片人脸的僵硬感 |\n| **场景环境** | **真实环境摄影（Environmental Photography）** | 真实建筑风化、铁轨碎石、海浪透视、自然广角镜头与光学眩光 |\n| **云层与光影** | **传统油画绘画性（Fine-Art Oil Painting）** | 雕塑般的体积积云、冷暖光影交错、白色衣物的环境色反光与空气透视 |\n\n---\n\n## 二、令人心动的八大美学支柱\n\n观众看到画面感受到的「夏天、青春、自由、治愈、淡淡忧伤」，由以下 **8 个可操控视觉变量** 共同构成：\n\n1. **高明度与选择性高饱和度** — 遵守 `60% 冷色环境主色 + 30% 白灰过渡色 + 10% 暖色点缀`（见 [色彩、光影与云朵手册](references/color-lighting-clouds-manual.md)）\n2. **大面积蓝色视觉留白** — 天空占据画面 **40%–60%**，让蓝天、云团与空气本身成为情绪载体\n3. **强烈而清澈的自然光** — 拒绝空洞的 `beautiful lighting`，精确声明光源方向、斑驳树影、发丝轮廓光、体积光与蓝灰冷阴影\n4. **极具纵深感的广角透视** — 常用 `24mm 广角 + 低机位 + 轻微仰拍`（旅行海岸/车站）或 `18mm 超广角 + 极低后跟拍 + 轻微荷兰角`（滑板运动）\n5. **丰富的前、中、远景层次** — 虚化前景花草打破「平面装饰画感」，拉出沉浸式纵深\n6. **电影感非对称构图** — 人物并非越大越好（全身可仅占画面高度 **1/5**），结合三分法、引导线、框架式与克制对角线构图\n7. **静态画面中的动态暗示** — 不画风，而是画被风吹动的头发、裙摆、草叶、床单与花瓣，且严格遵守**单一物理风向一致性**\n8. **明媚环境 × 孤独人物的情绪反差** — 灿烂夏日里独自旅行、等待、回眸或前行的人，用「叙事留白」唤起观众自己的夏日记忆\n\n---\n\n## 三、11 模块积木式 Prompt 搭建法\n\n不必一开始就堆砌几百个词，按以下 **11 个独立可替换模块** 逐层搭建画面（完整对照与三组原版长 Prompt 见 [原版 Prompt 与实战工作流](references/master-prompts-and-workflow.md)）：\n\n```text\n[1 艺术风格] + [2 场景环境] + [3 人物设定] + [4 人物动作] + [5 构图方式]\n+ [6 镜头语言] + [7 光影关系] + [8 色彩体系] + [9 动态细节] + [10 情绪氛围] + [11 画面限制]\n```\n\n| 顺序 | 模块 | 关键控制要点 |\n|---|---|---|\n| 01 | **艺术风格** | 明确「人物二次元 + 环境写实摄影 + 云光油画感」的分工 |\n| 02 | **场景环境** | 季节、地貌、地标、水体/铁道/建筑细节（先写大环境，防 AI 自动切大头肖像） |\n| 03 | **人物设定** | 发型、服饰配色（可承担 10% 暖色点缀如珊瑚红裙/棕黄皮包）、年龄与自然身材 |\n| 04 | **人物动作** | 背影远行 / 车站抬头 / 突然回眸 / 低重心滑板；避免过度煽情表情 |\n| 05 | **构图方式** | 三分法位置、人物画面占比（如 `one-fifth of image height`）、天空占比（`40%–60%`）、引导线与前景虚化 |\n| 06 | **镜头语言** | 全画幅参考焦段（`14 / 18 / 24 / 35 / 50 / 85mm`）、机位高低、仰拍或低机位后跟拍 |\n| 07 | **光影关系** | 直射强日光、冷蓝灰阴影、树叶斑驳光斑、轮廓光、体积光、白色衣物环境反光 |\n| 08 | **色彩体系** | 深钴蓝 / 晴空蓝 / 绿松石蓝 / 暖象牙白 / 鼠尾草绿 / 深青灰 / 珊瑚橙 / 蜂蜜金 + 选择性饱和度 |\n| 09 | **动态细节** | **显式锁死单一风向**（如 `blowing consistently from left to right`）+ 发丝/裙摆/草叶/花瓣/海鸥/运动模糊 |\n| 10 | **情绪氛围** | `Quiet solitude` / `Bittersweet nostalgia` / `A subtle sense of longing` / `Melancholic yet comforting` |\n| 11 | **画面限制** | 单人、正确解剖比例、自然透视防广角长腿畸变、`--no text, watermark, logo, crowds` |\n\n---\n\n## 四、五步出图实战工作流（拒绝无效抽卡）\n\n执行创作时严格遵循以下顺序，每次只调少量变量：\n\n1. **Step 1｜先决构图**：首轮只看 6 件事——人物位置、天空面积、视觉中心、前背景距离、光源统一、整体情绪；构图不对直接重抽，不纠结手指刺绣。\n2. **Step 2｜定调色彩与光影**：选构图最佳稿微调：\n   - 过艳俗 → 加 `Restrained colour grading, selective saturation, natural tonal transitions`\n   - 发灰暗 → 加 `Brilliant summer daylight, luminous highlights, clean atmospheric clarity`\n   - 缺立体感 → 加 `Strong directional lighting, defined cast shadows, layered atmospheric perspective`\n3. **Step 3｜锁人物一致性**：拿到满意角色后用参考图延续创作，固定发型、肤色、服饰、年龄与比例，每次仅改场景或镜头变量。\n4. **Step 4｜局部纠错（10 项体检）**：构图满意绝不因单手错误整张重抽，用局部重绘（Inpainting）逐项修掉多余手指、反穿脚、悬空脚感、发衣穿插、滑板轮轴畸变、建筑透视、文字乱码、逆向投影、路人杂物。\n5. **Step 5｜最后高清放大**：**先修结构，后放大**——一只错误的手指放大到 8K 依然是错误的手指。\n\n---\n\n## 五、纯标准库 CLI 快速使用\n\n本技能附带零依赖 Python 3 CLI 工具 [summer_art_studio.py](scripts/summer_art_studio.py)（全部子命令均支持 `--json` 输出）：\n\n```bash\n# 1. 查看 8 色夏日参考色卡（HEX / RGB / 60-30-10 比例 / 英文色彩词包）\npython3 scripts/summer_art_studio.py palette\n\n# 2. 查看 6 档全画幅焦段矩阵、9 组积云中英词库与 5 组孤独治愈情绪词\npython3 scripts/summer_art_studio.py lenses\n\n# 3. 提取子丹原版 3 组完整英文 Prompt（自动适配 midjourney / flux / generic）\npython3 scripts/summer_art_studio.py presets --id 01 --target midjourney\npython3 scripts/summer_art_studio.py presets --id 03 --target flux\n\n# 4. 按 11 模块积木法生成自定义夏日治愈系完整英文 Prompt（自动锁死物理一致风向）\npython3 scripts/summer_art_studio.py compose \\\n  --scene \"a quiet coastal overpass overlooking shimmering turquoise sea and red vending machine\" \\\n  --character \"a young East Asian woman with shoulder-length black hair in a white linen shirt, light denim skirt and warm coral canvas tote bag\" \\\n  --action \"leaning lightly on the weathered railing, turning slightly back towards the camera\" \\\n  --lens 24 --composition leading --lighting rim --wind left-to-right --mood nostalgia --target flux\n\n# 5. 对已有 Prompt 做美学漏洞审计，或按症状输出子丹原版修复词与 10 项局部重绘清单\npython3 scripts/summer_art_studio.py diagnose --prompt \"beautiful girl, detailed face, blue sky, white clouds, cinematic lighting, 8K, masterpiece\"\npython3 scripts/summer_art_studio.py diagnose --issue oversaturated\n```\n\n---\n\n## 六、参考资料与全量视觉画廊索引\n\n- **[色彩、光影与天空云朵技术手册](references/color-lighting-clouds-manual.md)**：8 色 HEX 参考色卡、60/30/10 配色法、5 类夏日自然光与白色反光原理、9 组积云专业词库与三段体积明暗法则。\n- **[构图、摄影镜头、空间层次与动态情绪手册](references/composition-camera-motion-emotion.md)**：1/5 人物比例法则、5 大构图技巧、6 档全画幅焦段矩阵、广角比例畸变防线、前中远三层空间分离、8 类风动暗示与物理风向锁、夏日忧伤叙事留白词库。\n- **[原版完整英文 Prompt、五步工作流与避坑指南](references/master-prompts-and-workflow.md)**：11 模块示例表、3 组原版完整英文 Prompt（蓝色花海灯塔 / 盛夏海边车站 / 冲向大海的滑板女孩）、5 步实战出图法、3 套诊断修复词、10 项局部纠错清单与 5 大新手误区。\n- **[10 张高清作品视觉画廊与原文溯源](references/visual-gallery-and-sources.md)**：完整收录原帖与 X 长文全部 10 张原分辨率作品，并逐张标注构图、焦段、冷暖点缀与对应章节。\n",
+      "frontmatter": {
+        "name": "summer-healing-anime-aesthetics",
+        "description": "授人以渔的夏日治愈系超级写实二次元 AI 绘画美学与 Prompt 工程系统，源自拥有二十余年油画与唐卡创作经验的艺术家 Zidan Cao（子丹 @Zidanstudio777）长文方法论。 从绘画（60/30/10 色彩逻辑与 8 色 HEX 参考色卡、5 种夏日自然光与白色环境反光、3 层次体积积云）、摄影（14mm–85mm 焦段语言与 24mm/18mm 低机位广角透视、前中远三层空间景深）与电影镜头语言（人物 1/5 占比、统一风向动态暗示、明媚环境×孤独人物情绪反差）三大维度，拆解 11 模块积木式 Prompt 搭建法、3 组原版完整英文 Prompt、5 步出图纠错放大工作流与 5 大新手避坑指南。附纯 Python 3 标准库 CLI 工具，支持积木式拼装英文 Prompt、按 Midjourney/Flux/通用模型适配参数、以及对已有 Prompt/成片问题执行美学审计与修复。 当用户想创作高质感夏日/青春/海边/车站/旅行治愈系二次元 AI 插画、系统学习绘画与摄影镜头语言写入 Prompt、调修过艳/发灰/扁平/构图失衡画面，或批量搭建风格一致的夏日二次元系列作品时触发。"
+      },
+      "searchable": "summer-healing-anime-aesthetics 夏日治愈系写实二次元美学引擎（zidan 子丹方法论） 授人以渔的夏日治愈系超级写实二次元 ai 绘画美学与 prompt 工程系统，源自拥有二十余年油画与唐卡创作经验的艺术家 zidan cao（子丹 @zidanstudio777）长文方法论。 从绘画（60/30/10 色彩逻辑与 8 色 hex 参考色卡、5 种夏日自然光与白色环境反光、3 层次体积积云）、摄影（14mm–85mm 焦段语言与 24mm/18mm 低机位广角透视、前中远三层空间景深）与电影镜头语言（人物 1/5 占比、统一风向动态暗示、明媚环境×孤独人物情绪反差）三大维度，拆解 11 模块积木式 prompt 搭建法、3 组原版完整英文 prompt、5 步出图纠错放大工作流与 5 大新手避坑指南。附纯 python 3 标准库 cli 工具，支持积木式拼装英文 prompt、按 midjourney/flux/通用模型适配参数、以及对已有 prompt/成片问题执行美学审计与修复。 当用户想创作高质感夏日/青春/海边/车站/旅行治愈系二次元 ai 插画、系统学习绘画与摄影镜头语言写入 prompt、调修过艳/发灰/扁平/构图失衡画面，或批量搭建风格一致的夏日二次元系列作品时触发。 夏日治愈二次元 色彩光影镜头 11模块积木词 子丹美学方法论  references/color-lighting-clouds-manual.md references/composition-camera-motion-emotion.md references/master-prompts-and-workflow.md references/visual-gallery-and-sources.md scripts/summer_art_studio.py"
+    },
+    {
+      "index": 57,
+      "code": "SK-57",
       "id": "taiwanese-youth-cinema-prompts",
       "name": "taiwanese-youth-cinema-prompts",
       "title": "台式青春文艺电影 20 套提示词库（Selin 的魔法时刻 4.0）",
@@ -16701,8 +16900,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "taiwanese-youth-cinema-prompts 台式青春文艺电影 20 套提示词库（selin 的魔法时刻 4.0） 20 套 1990 年代台式青春文艺电影风人像 ai 绘画提示词库与定制生成器（提炼自 @alexvhyn《selin 的魔法时刻 4.0》）。收录清晨豆浆店、铁皮天台、机车头盔、漫画租书店、平交道栅栏、淡水河堤、老戏院、夜市捞金鱼、夜间公交与机车后座等全部 20 组中英双语提示词及 21 张 3:4 高清视觉样本；含参考图换脸锁五官前缀、35mm/50mm/65mm/85mm 胶片（kodak 5247 / vision3 500t / fuji 500t）冷暖混光配方、以及交互式 prompt 定制 cli。当用户想生成 90 年代台湾文艺片/杨德昌侯孝贤岩井俊二质感人像、给参考照换装换场景保持人脸一致、或快速按时段/镜头选提示词时触发。 90年代台湾 胶片人像 20套场景  references/01-scenes-01-to-10-daytime.md references/02-scenes-11-to-20-dusk-night.md scripts/prompt_builder.py"
     },
     {
-      "index": 57,
-      "code": "SK-57",
+      "index": 58,
+      "code": "SK-58",
       "id": "tenx-domain-mastery-loop",
       "name": "tenx-domain-mastery-loop",
       "title": "如何 10 倍速掌握陌生领域：语义树 × AI 递归 × 原子概念实战系统 (10x Domain Mastery Loop)",
@@ -16832,8 +17031,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "tenx-domain-mastery-loop 如何 10 倍速掌握陌生领域：语义树 × ai 递归 × 原子概念实战系统 (10x domain mastery loop) 《如何 10 倍速学习，几乎任何东西》陌生领域快速攻克系统（10x domain mastery loop）。 完整整理 @yzn_apple（wangwang yang）长文核心方法论、结构可视化图谱与纯标准库「原子概念库」cli。 核心体系：用马斯克「语义树（先树干主枝后树叶）」替代线性抠细节，用「问题导向实战闭环」替代应试理解思维， 以「概念（必要性+准确性）× 关系（分类/比较/因果相关）× 流程（陈述性→程序性转化）」搭建知识网络， 并通过「自上而下搭框架 → ai 辅助 3–5 轮递归费曼 → 含 ai 回复后主动检索（老教授绿茶法则）→ 实践反馈与每日/每周维护原子概念目录」 加速知识网络从无到有、由粗变精。 10倍速学习 语义树三要素 ai递归费曼 原子概念库  references/10x-learning-architecture-handbook.md references/ai-prompts-and-atomic-concept-templates.md references/visual-architecture-guide.md scripts/tenx_mastery_cli.py"
     },
     {
-      "index": 58,
-      "code": "SK-58",
+      "index": 59,
+      "code": "SK-59",
       "id": "ui-layout-vocabulary-prompts",
       "name": "ui-layout-vocabulary-prompts",
       "title": "AI 网页精准布局术语与提示词指南（12 组图解词库）",
@@ -17065,8 +17264,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "ui-layout-vocabulary-prompts ai 网页精准布局术语与提示词指南（12 组图解词库） 用精准前端设计术语消灭 ai 界面排版随机乱猜的实战词汇图谱（整合 @awe0_io 两期共 12 组标准 ui 组件与页面布局命名、线框原理、日常类比、常用场景与可直接组合的 prompt 词组）。涵盖第 2 期 6 个高频组件（card grid 卡片网格、sticky header 吸顶导航、carousel 轮播、tabs 标签页、timeline 时间线、pricing table 价格表）和第 3 期 6 个宏观与结构布局（z-pattern z型布局、f-pattern f型布局、holy grail layout 圣杯布局、single column 单栏布局、accordion 手风琴折叠、dashboard 仪表盘）。当用户嫌弃“ai排出来的页面总乱/重点不突出/组件长歪”，或在写前端 ui prompt 前需要精准指定界面骨架与组件名称时触发。 ui布局词库 网页设计 前端提示词 线框图谱  references/catalog.json references/components-and-modules.md references/page-layouts-and-containers.md scripts/ui_layout_vocab.py"
     },
     {
-      "index": 59,
-      "code": "SK-59",
+      "index": 60,
+      "code": "SK-60",
       "id": "urban-female-character-card",
       "name": "urban-female-character-card",
       "title": "都市半写实 3D 漫剧女性角色卡设计师（Urban Female Character Card · v2.0）",
@@ -17328,8 +17527,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "urban-female-character-card 都市半写实 3d 漫剧女性角色卡设计师（urban female character card · v2.0） urban semi-realistic 3d chinese-animation (都市半写实3d漫剧) adult female character card and virtual photography prompt designer (v2.0, mit licensed, by honey @l_ljq94913). generates consistent, reusable character cards (full-body hero, 4-view turnaround, 4 expressions, 6 costume detail close-ups, color palette) or single story/portrait shots from one sentence, featuring 48 ready-to-use urban presets, 9 temperaments, 20+ professions, ages 18–68, a–d outfit/body tiers, 36 tops, 28 bottoms, 14 dresses, 16 hosiery combos, 36 shoes, 32 poses, 24 virtual photography styles, and strict face-identity locking. trigger for urban drama female character sheets, 3d anime-realism heroines, red-dress/ceo/stewardess/secretary/doctor/qipao character design, outfit-swap consistency, or copy-ready prompt assembly. 3d漫剧 女性角色卡 48预设  references/01-archetypes-and-48-presets.md references/02-wardrobe-hosiery-and-footwear.md references/03-poses-photography-and-scenes.md references/04-tiers-age-identity-and-templates.md references/05-showcase-gallery-and-usage.md references/prompt_full.md "
     },
     {
-      "index": 60,
-      "code": "SK-60",
+      "index": 61,
+      "code": "SK-61",
       "id": "vibecode-v2-master-audit",
       "name": "vibecode-v2-master-audit",
       "title": "Vibe-Coded 项目 10 倍简化与重构总控（Master Prompt Workflow）",
@@ -17428,8 +17627,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "vibecode-v2-master-audit vibe-coded 项目 10 倍简化与重构总控（master prompt workflow） 专治 vibe coding 臃肿烂尾项目、实现 10 倍简化与工程自证的 master prompt 审计重构工作流（提炼自 @gabriel1 万收藏神文《the master prompt (fix any vibecoded project)》与 energy 工作流理念）。覆盖 9 阶段重构法：从原始对话/记录重寻真实意图、跳出 10 步从第一性原理枚举 10 路方案、挑战十大底层假设、冷酷删减（代码行数与分支砍 2–4×/删冗余缓存重试与胶水层/单一事实源）、2 秒看懂的极简 ui 准则、以实证测谎替代口头自信（盲测对比/冷启动端到端实测/区分 proven 与 guessed）、以及标准的 7 项首轮审计交付契约与量化扫描 cli。当用户觉得 ai 做的项目“越改越乱、代码/文档堆满补丁、复杂度失控、要推翻做干净的 v2 版本”时触发。 vibecode审计 10倍简化 防烂尾  references/01-verbatim-master-prompt.md references/02-slop-deletion-and-proof-checklist.md scripts/audit_helper.py"
     },
     {
-      "index": 61,
-      "code": "SK-61",
+      "index": 62,
+      "code": "SK-62",
       "id": "viral-topic-distill",
       "name": "viral-topic-distill",
       "title": "爆款选题蒸馏（Viral Topic Distill）",
@@ -17708,8 +17907,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "viral-topic-distill 爆款选题蒸馏（viral topic distill） 爆款选题蒸馏与多平台数据工作台。基于 monid 统一接口（含 freeapi.so 全部 17 个免费 youtube、tiktok、reddit 接口，以及按次付费的 x、小红书、抖音接口），横向拆解赛道爆款与开头钩子、纵向蒸馏对标频道的时长与播放中位数公式、归类热评与 reddit 观众真实痛点，最终输出 10 个句句有数据依据的可直接开拍选题，并支持一键生成本地 7 模块分析报告或启动零依赖网页版爆款选题工作台。当用户说「找选题」「拆爆款」「对标账号」「蒸馏频道」「评论区在问什么」「爆款选题蒸馏」「扒 youtube/tiktok/reddit/小红书/抖音 爆款」「启动选题工作台」时使用。 选题蒸馏 monid接口 6大平台  references/01-monid-setup-and-freeapi-catalog.md references/02-six-platform-viral-playbook.md references/03-workbench-and-deployment-guide.md assets/workbench-app/server.py scripts/build_workbench.py scripts/monid_runner.py"
     },
     {
-      "index": 62,
-      "code": "SK-62",
+      "index": 63,
+      "code": "SK-63",
       "id": "wechat-sticker-autopilot",
       "name": "wechat-sticker-autopilot",
       "title": "微信贴图号全自动运营手册（`wechat-sticker-autopilot`）",
@@ -17873,8 +18072,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "wechat-sticker-autopilot 微信贴图号全自动运营手册（`wechat-sticker-autopilot`） use when automating a wechat official account sticker/image-post channel (微信公众号贴图号) with an ai agent such as muse—covering hourly ai news selection (07:00–21:00 cst), ≤250-character chinese micro-copywriting, 4-image vertical generation (3:4 1536×2048), socks5 local proxy enforcement (127.0.0.1:1080), wechat backend sticker draft saving (form-encoded type=77 / share_page_type0=8 / scene=1 asset upload), post-save verification, and human-in-the-loop mobile publishing. 微信贴图号 自动运营 草稿接口  references/mobile-publish-and-troubleshooting.md references/setup-cadence-and-prompts.md references/wechat-draft-api-and-verification.md "
     },
     {
-      "index": 63,
-      "code": "SK-63",
+      "index": 64,
+      "code": "SK-64",
       "id": "x-2026-top10-annual-essays",
       "name": "x-2026-top10-annual-essays",
       "title": "2026 年度 X 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`）",
@@ -18220,8 +18419,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-2026-top10-annual-essays 2026 年度 x 十大爆款长文深度实战系统（`x-2026-top10-annual-essays`） 2026 年 x 平台十大年度爆款长文（@rachelrifx 策展，累计 9.22 亿+ 阅读、213 万+ 收藏）全量获取与深度加工知识技能包。完整整合原帖 10 张高清收藏卡、7 张原文章官方头图、10 篇外链原长文（36,294+ 词）及三大实战支柱：① 心智重启、现实 7 层级与神经可塑性（dan koe / the fisherman / alexei）；② ai 宏微观拐点、幽灵 gdp 危机、740 亿美元独立数据调查、2027 年 15 条预测与生者的黄金时代（matt shumer / citrini research / beaverd / mustafa suleyman / satya nadella）；③ claude code 大工程 12 招与创始人 95% 云端工作流（addy osmani / boris cherny）。当用户需要按 2026 年度顶级长文做个人重启计划、现实认知排雷、大脑习惯重塑、ai 职业与投资压力测试、独立数据调查、2027 ai 战略研判或 claude code 工程化落地时调用。 2026年度长文 深度加工10篇 ai宏微观 个人重启  references/10-cards-and-sources-gallery.md references/pillar-1-mind-identity-rewiring.md references/pillar-2-ai-macro-and-strategy.md references/pillar-3-agentic-coding-playbooks.md references/originals/01_dan_koe_fix_life_1_day.md references/originals/02_fisherman_7_levels_reality.md references/originals/03_alexei_neuroplasticity_rewire_brain.md references/originals/04_matt_shumer_something_big.md references/originals/05_citrini_2028_intelligence_crisis_full.md references/originals/06_beaverd_deloitte_74b_cancer.md references/originals/07_mustafa_suleyman_15_predictions_2027.md references/originals/08_satya_nadella_golden_age_living.md references/originals/09_addy_osmani_large_projects_claude_code.md references/originals/10_boris_cherny_claude_code_workflow.md scripts/annual_essays_cli.py"
     },
     {
-      "index": 64,
-      "code": "SK-64",
+      "index": 65,
+      "code": "SK-65",
       "id": "x-viral-longform",
       "name": "x-viral-longform",
       "title": "X 简中区爆款长文写作技能（`x-viral-longform`）",
@@ -18381,8 +18580,8 @@ window.SKILLS_REGISTRY = {
       "searchable": "x-viral-longform x 简中区爆款长文写作技能（`x-viral-longform`） use when planning, drafting, translating, auditing, or distilling high-bookmark simplified chinese x articles (x 长文) with gemini 4 and notebooklm—including collision-checking topics, rewriting generic tool ideas into scenario-based angles, running translate+annotate+build overseas adaptations, enforcing anti-hallucination fact bases and de-ai prose rules, and checking x original content rewards monetization compliance. x长文 简中爆款 防幻觉  references/four-station-workflow-and-prompts.md references/monetization-and-compliance.md references/topic-radar-and-blue-oceans.md "
     },
     {
-      "index": 65,
-      "code": "SK-65",
+      "index": 66,
+      "code": "SK-66",
       "id": "zero-cost-google-digital-human",
       "name": "zero-cost-google-digital-human",
       "title": "GPT-6.3 / Antigravity + Google Pro 零成本做数字人",
