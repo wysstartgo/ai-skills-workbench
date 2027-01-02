@@ -127,6 +127,7 @@ SKILL_CATEGORY_MAP = {
     "addiction-uninstall-neuro-protocol": "cognition-parenting",
     "pocket-highway-3d-video": "video-cinema",
     "summer-healing-anime-aesthetics": "visual-character",
+    "anti-webgame-art-styles-12": "visual-character",
 }
 
 SKILL_TAGS_MAP = {
@@ -196,6 +197,7 @@ SKILL_TAGS_MAP = {
     "addiction-uninstall-neuro-protocol": ["戒瘾式卸载", "多巴胺基线", "20秒摩擦墙", "30天重启"],
     "pocket-highway-3d-video": ["口袋公路", "Three.js出片", "Playwright逐帧", "治愈起号"],
     "summer-healing-anime-aesthetics": ["夏日治愈二次元", "色彩光影镜头", "11模块积木词", "子丹美学方法论"],
+    "anti-webgame-art-styles-12": ["去页游味", "12种游戏画风", "88色卡双语词", "GOTY实机对标"],
 }
 
 IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
