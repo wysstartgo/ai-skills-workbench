@@ -10,8 +10,8 @@ import json
 import os
 import re
 import socketserver
+import tempfile
 import zipfile
-from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -202,7 +202,7 @@ SKILL_TAGS_MAP = {
     "douyin-viral-video-breakdown": ["抖音爆款拆解", "4步串行门禁", "AI视频复刻", "5大案例库"],
 }
 
-IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache"}
+IGNORED_NAMES = {".DS_Store", "__pycache__", ".git", ".pytest_cache", ".mypy_cache", ".ruff_cache", "__MACOSX"}
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}
 TEXT_EXTS = {
     ".md", ".txt", ".py", ".js", ".mjs", ".ts", ".json", ".yaml", ".yml", ".sh", ".css", ".html"
@@ -261,6 +261,51 @@ def format_bytes(size: int) -> str:
     return f"{size / (1024 * 1024):.2f} MB"
 
 
+def skill_files(skill_dir: Path) -> list[Path]:
+    """注册表和压缩包使用同一份文件清单。"""
+    result = []
+    for root, dirs, files in os.walk(skill_dir):
+        dirs[:] = sorted(d for d in dirs if d not in IGNORED_NAMES)
+        for name in sorted(files):
+            if name in IGNORED_NAMES or name.startswith("._") or name.endswith((".pyc", ".pyo")):
+                continue
+            path = Path(root) / name
+            if path.is_symlink():
+                raise ValueError(f"不能打包符号链接：{path}")
+            result.append(path)
+    return result
+
+
+def verify_zip(path: Path, skill_dir: Path, files: list[Path]) -> None:
+    expected = {p.relative_to(skill_dir.parent).as_posix(): p for p in files}
+    with zipfile.ZipFile(path) as archive:
+        names = [entry.filename for entry in archive.infolist() if not entry.is_dir()]
+        missing = expected.keys() - set(names)
+        extra = set(names) - expected.keys()
+        if missing or extra or len(names) != len(set(names)):
+            raise ValueError(
+                f"{skill_dir.name} 包内清单不符：缺失 {sorted(missing)}，多余 {sorted(extra)}，"
+                f"重复 {len(names) - len(set(names))} 项。请用 --pack {skill_dir.name} 重打包"
+            )
+        for name, source in expected.items():
+            if archive.read(name) != source.read_bytes():
+                raise ValueError(f"{name} 与源码不一致，请用 --pack {skill_dir.name} 重打包")
+
+
+def pack_skill(skill_dir: Path) -> None:
+    files = skill_files(skill_dir)
+    DIST_DIR.mkdir(exist_ok=True)
+    target = DIST_DIR / f"{skill_dir.name}.zip"
+    # 验收通过再原子替换，打包中断时保留既有下载。
+    with tempfile.TemporaryDirectory(dir=DIST_DIR) as tmp:
+        staged = Path(tmp) / target.name
+        with zipfile.ZipFile(staged, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+            for path in files:
+                archive.write(path, path.relative_to(skill_dir.parent).as_posix())
+        verify_zip(staged, skill_dir, files)
+        staged.replace(target)
+
+
 def collect_skill_record(idx: int, skill_dir: Path) -> dict[str, Any]:
     skill_id = skill_dir.name
     root_md_path = skill_dir / "SKILL.md"
@@ -276,13 +321,7 @@ def collect_skill_record(idx: int, skill_dir: Path) -> dict[str, Any]:
                 description = re.sub(r"\s+", " ", p)[:260]
                 break
 
-    all_files: list[Path] = []
-    for root, dirs, files in os.walk(skill_dir):
-        dirs[:] = sorted(d for d in dirs if d not in IGNORED_NAMES)
-        for fname in sorted(files):
-            if fname in IGNORED_NAMES or fname.endswith(".pyc"):
-                continue
-            all_files.append(Path(root) / fname)
+    all_files = skill_files(skill_dir)
 
     rel_files = [p.relative_to(skill_dir).as_posix() for p in all_files]
     images = [f for f in rel_files if Path(f).suffix.lower() in IMAGE_EXTS]
@@ -327,7 +366,9 @@ def collect_skill_record(idx: int, skill_dir: Path) -> dict[str, Any]:
         cover_image = preferred[0] if preferred else images[0]
 
     zip_path = DIST_DIR / f"{skill_id}.zip"
-    zip_bytes = zip_path.stat().st_size if zip_path.exists() else 0
+    if zip_path.is_file():
+        verify_zip(zip_path, skill_dir, all_files)
+    zip_bytes = zip_path.stat().st_size if zip_path.is_file() else 0
 
     category_id = SKILL_CATEGORY_MAP.get(skill_id, "engineering-ui")
     tags = list(SKILL_TAGS_MAP.get(skill_id, []))
@@ -375,7 +416,7 @@ def collect_skill_record(idx: int, skill_dir: Path) -> dict[str, Any]:
         "paths": {
             "dir": f"skills/{skill_id}",
             "skill_md": f"skills/{skill_id}/SKILL.md",
-            "zip": f"dist/{skill_id}.zip" if zip_path.exists() else None,
+            "zip": f"dist/{skill_id}.zip" if zip_bytes else None,
         },
         "stats": {
             "total_files": len(all_files),
@@ -399,6 +440,7 @@ def collect_skill_record(idx: int, skill_dir: Path) -> dict[str, Any]:
 
 def build_readme(payload: dict[str, Any]) -> str:
     skills = payload["skills"]
+    total_zips = payload["summary"]["total_zips"]
     cat_map = {c["id"]: c for c in payload["categories"]}
     total_sub = sum(s["sub_skill_count"] for s in skills)
     total_imgs = sum(s["stats"]["images"] for s in skills)
@@ -408,7 +450,7 @@ def build_readme(payload: dict[str, Any]) -> str:
     lines = [
         "# AI Skills Workbench · 统一技能仓库与可视化寻址工作台",
         "",
-        f"集中收录并统一编目本系列沉淀的 **{len(skills)} 个核心 Skill**（含 **{total_sub} 个套件内嵌子技能**、**{total_refs} 份参考文档**、**{total_scripts} 个可执行脚本**、**{total_imgs} 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。",
+        f"集中收录并统一编目本系列沉淀的 **{len(skills)} 个核心 Skill**（含 **{total_sub} 个套件内嵌子技能**、**{total_refs} 份参考文档**、**{total_scripts} 个可执行脚本**、**{total_imgs} 张参考视觉样本** 及 **{total_zips} 份可一键下载的 `.zip` 安装包**）。",
         "",
         "## 一键启动可视化工作台",
         "",
@@ -431,10 +473,17 @@ def build_readme(payload: dict[str, Any]) -> str:
         "│   ├── styles.css",
         "│   ├── app.js",
         "│   └── data/registry.{json,js}",
-        "├── skills/<skill-id>/          # 30 个 Skill 最新完整源码与图文资产",
-        "├── dist/<skill-id>.zip         # 30 个开箱即用独立压缩包",
-        "└── scripts/build_registry.py   # 元数据扫描器 + README 同步 + 本地预览服务",
+        f"├── skills/<skill-id>/          # {len(skills)} 个 Skill 最新完整源码与图文资产",
+        f"├── dist/<skill-id>.zip         # {total_zips} 个开箱即用独立压缩包",
+        "├── scripts/compare_images.py   # 收录前只读比图（需要 Pillow 9.1+）",
+        "└── scripts/build_registry.py   # 打包、校验、注册表和 README 同步、本地预览",
         "```",
+        "",
+        "## 收录与更新",
+        "",
+        "1. 图文收录前运行 `python3 scripts/compare_images.py 待收录目录 skills/<skill-id>/assets/images`。可用单张图片代替目录。仅比图需要 Pillow，构建与浏览工作台不依赖它。",
+        "2. 先比文件 SHA-256，再按 EXIF 方向校正后的尺寸和完整 RGBA 像素摘要区分相同与近似。缩略图差异只筛选复核候选，不能当成像素一致。逐张核对文字、来源和新增内容；多帧或解码失败须手工核对，工具不自动合并或删图。",
+        "3. 确认源码后运行 `python3 scripts/build_registry.py --pack <skill-id>`。只重打指定包，排除缓存，核对包内路径和文件内容后替换。普通构建也校验已有 ZIP；没有包的 Skill 保留在目录中，不计入下载数。",
         "",
         "## 分类总览",
         "",
@@ -447,7 +496,7 @@ def build_readme(payload: dict[str, Any]) -> str:
     lines.extend(
         [
             "",
-            "## 全量 Skill 快速寻址目录（30 个）",
+            f"## 全量 Skill 快速寻址目录（{len(skills)} 个）",
             "",
             "| 编号 | Skill ID & 路径 | 分类 | 标题与核心定位 | 资产 (Ref/Script/Img) | Zip 包 |",
             "| --- | --- | --- | --- | --- | --- |",
@@ -493,7 +542,7 @@ def build_all() -> dict[str, Any]:
         raise FileNotFoundError(f"Missing skills directory: {SKILLS_DIR}")
 
     skill_dirs = sorted(
-        [d for d in SKILLS_DIR.iterdir() if d.is_dir() and (d / "SKILL.md").exists()],
+        [d for d in SKILLS_DIR.iterdir() if not d.is_symlink() and (d / "SKILL.md").is_file()],
         key=lambda p: p.name,
     )
     skills = [collect_skill_record(idx, d) for idx, d in enumerate(skill_dirs, start=1)]
@@ -504,6 +553,7 @@ def build_all() -> dict[str, Any]:
         "repository": "wysstartgo/ai-skills-workbench",
         "summary": {
             "total_skills": len(skills),
+            "total_zips": sum(bool(s["paths"]["zip"]) for s in skills),
             "total_suites": sum(1 for s in skills if s["is_suite"]),
             "total_sub_skills": sum(s["sub_skill_count"] for s in skills),
             "total_refs": sum(s["stats"]["refs"] for s in skills),
@@ -534,10 +584,17 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build Skills Workbench registry & README.")
+    parser.add_argument("--pack", metavar="SKILL_ID", help="用源码重新打包指定 Skill，再构建注册表")
     parser.add_argument("--serve", action="store_true", help="Serve repository over HTTP")
     parser.add_argument("--port", type=int, default=4173, help="HTTP port (default: 4173)")
     args = parser.parse_args()
 
+    if args.pack is not None:
+        source = SKILLS_DIR / args.pack
+        if (not args.pack or args.pack in {".", ".."} or source.name != args.pack
+                or source.is_symlink() or not (source / "SKILL.md").is_file()):
+            parser.error("请填写 skills/ 下的有效 Skill 目录名")
+        pack_skill(source)
     payload = build_all()
     s = payload["summary"]
     print(

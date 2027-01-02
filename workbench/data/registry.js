@@ -1,16 +1,17 @@
 window.SKILLS_REGISTRY = {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-02T11:28:09Z",
+  "generated_at": "2027-01-02T12:08:19Z",
   "repository": "wysstartgo/ai-skills-workbench",
   "summary": {
     "total_skills": 68,
+    "total_zips": 68,
     "total_suites": 3,
     "total_sub_skills": 25,
     "total_refs": 381,
     "total_scripts": 133,
     "total_images": 959,
-    "total_zip_bytes": 385972637,
-    "total_zip_human": "368.09 MB"
+    "total_zip_bytes": 385954601,
+    "total_zip_human": "368.07 MB"
   },
   "categories": [
     {
@@ -1014,8 +1015,8 @@ window.SKILLS_REGISTRY = {
         "refs": 3,
         "scripts": 1,
         "images": 41,
-        "zip_bytes": 26102184,
-        "zip_human": "24.89 MB"
+        "zip_bytes": 26084148,
+        "zip_human": "24.88 MB"
       },
       "cover_image": "assets/images/00_cover.svg",
       "images": [

@@ -1,6 +1,6 @@
 # AI Skills Workbench · 统一技能仓库与可视化寻址工作台
 
-集中收录并统一编目本系列沉淀的 **68 个核心 Skill**（含 **25 个套件内嵌子技能**、**381 份参考文档**、**133 个可执行脚本**、**959 张参考视觉样本** 及 **30 份可一键下载的 `.zip` 安装包**）。
+集中收录并统一编目本系列沉淀的 **68 个核心 Skill**（含 **25 个套件内嵌子技能**、**381 份参考文档**、**133 个可执行脚本**、**959 张参考视觉样本** 及 **68 份可一键下载的 `.zip` 安装包**）。
 
 ## 一键启动可视化工作台
 
@@ -23,10 +23,17 @@ ai-skills-workbench/
 │   ├── styles.css
 │   ├── app.js
 │   └── data/registry.{json,js}
-├── skills/<skill-id>/          # 30 个 Skill 最新完整源码与图文资产
-├── dist/<skill-id>.zip         # 30 个开箱即用独立压缩包
-└── scripts/build_registry.py   # 元数据扫描器 + README 同步 + 本地预览服务
+├── skills/<skill-id>/          # 68 个 Skill 最新完整源码与图文资产
+├── dist/<skill-id>.zip         # 68 个开箱即用独立压缩包
+├── scripts/compare_images.py   # 收录前只读比图（需要 Pillow 9.1+）
+└── scripts/build_registry.py   # 打包、校验、注册表和 README 同步、本地预览
 ```
+
+## 收录与更新
+
+1. 图文收录前运行 `python3 scripts/compare_images.py 待收录目录 skills/<skill-id>/assets/images`。可用单张图片代替目录。仅比图需要 Pillow，构建与浏览工作台不依赖它。
+2. 先比文件 SHA-256，再按 EXIF 方向校正后的尺寸和完整 RGBA 像素摘要区分相同与近似。缩略图差异只筛选复核候选，不能当成像素一致。逐张核对文字、来源和新增内容；多帧或解码失败须手工核对，工具不自动合并或删图。
+3. 确认源码后运行 `python3 scripts/build_registry.py --pack <skill-id>`。只重打指定包，排除缓存，核对包内路径和文件内容后替换。普通构建也校验已有 ZIP；没有包的 Skill 保留在目录中，不计入下载数。
 
 ## 分类总览
 
@@ -36,7 +43,7 @@ ai-skills-workbench/
 - **工程效率与界面设计**（`12` 个）：Vibecode 重构审计、工程纪律套装、交互式课件、AI UI 审美与抖音兴趣卡开发
 - **认知方法与家庭教育**（`12` 个）：神经科学与自驱力育儿第一性原理、ABC 行为模型与顾问型沟通框架
 
-## 全量 Skill 快速寻址目录（30 个）
+## 全量 Skill 快速寻址目录（68 个）
 
 | 编号 | Skill ID & 路径 | 分类 | 标题与核心定位 | 资产 (Ref/Script/Img) | Zip 包 |
 | --- | --- | --- | --- | --- | --- |
@@ -44,7 +51,7 @@ ai-skills-workbench/
 | `SK-02` | [`skills/addictive-learning-neuro-architecture/SKILL.md`](skills/addictive-learning-neuro-architecture/SKILL.md) | 认知与育儿 | 上瘾式学习的神经认知架构：10 套好奇心自转框架 (Addictive Learning Neuro-Architecture) | 3 / 1 / 10 | [`addictive-learning-neuro-architecture.zip` (3.37 MB)](dist/addictive-learning-neuro-architecture.zip) |
 | `SK-03` | [`skills/ai-camera-movements-100/SKILL.md`](skills/ai-camera-movements-100/SKILL.md) | 视频制片 | 最全 AI 运镜教程 · 100 招实测提示词库与避坑体系 | 5 / 1 / 6 | [`ai-camera-movements-100.zip` (1.21 MB)](dist/ai-camera-movements-100.zip) |
 | `SK-04` | [`skills/ai-cinema-directing-loop/SKILL.md`](skills/ai-cinema-directing-loop/SKILL.md) | 视频制片 | 用 AI 拍出电影感全流程：风格 × 光色 × 表演 × 分镜四步闭环 | 24 / 0 / 10 | [`ai-cinema-directing-loop.zip` (997.2 KB)](dist/ai-cinema-directing-loop.zip) |
-| `SK-05` | [`skills/ai-personal-editor-20-frameworks/SKILL.md`](skills/ai-personal-editor-20-frameworks/SKILL.md) | 内容增长 | 把 AI 变成私人编辑：20 大经典写作框架完整实战套装 | 3 / 1 / 41 | [`ai-personal-editor-20-frameworks.zip` (24.89 MB)](dist/ai-personal-editor-20-frameworks.zip) |
+| `SK-05` | [`skills/ai-personal-editor-20-frameworks/SKILL.md`](skills/ai-personal-editor-20-frameworks/SKILL.md) | 内容增长 | 把 AI 变成私人编辑：20 大经典写作框架完整实战套装 | 3 / 1 / 41 | [`ai-personal-editor-20-frameworks.zip` (24.88 MB)](dist/ai-personal-editor-20-frameworks.zip) |
 | `SK-06` | [`skills/ai-style-cloning-4layer/SKILL.md`](skills/ai-style-cloning-4layer/SKILL.md) | 内容增长 | AI 文风基因复刻与去 AI 味双引擎（ai-style-cloning-4layer） | 2 / 1 / 2 | [`ai-style-cloning-4layer.zip` (514.5 KB)](dist/ai-style-cloning-4layer.zip) |
 | `SK-07` | [`skills/ai-ui-craft-workflow/SKILL.md`](skills/ai-ui-craft-workflow/SKILL.md) | 工程与 UI | AI 高质感界面迭代工作流（五步打磨法） | 3 / 0 / 12 | [`ai-ui-craft-workflow.zip` (1016.5 KB)](dist/ai-ui-craft-workflow.zip) |
 | `SK-08` | [`skills/ai-video-aesthetic-styles/SKILL.md`](skills/ai-video-aesthetic-styles/SKILL.md) | 视频制片 | AI 视频审美武器库（第一弹 + 第二弹 + 第三弹国漫十景完全版）：42 种画风 × 156 组提示词 × Frame Atlas | 8 / 1 / 48 | [`ai-video-aesthetic-styles.zip` (18.45 MB)](dist/ai-video-aesthetic-styles.zip) |

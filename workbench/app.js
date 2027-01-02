@@ -380,12 +380,12 @@
     const filtered = getFilteredSkills();
     const totalCount = state.registry ? state.registry.skills.length : filtered.length;
     if (els.jumpHeading) {
-      els.jumpHeading.textContent = `编号速查（SK-01 ~ ${totalCount}）`;
+      els.jumpHeading.textContent = `编号速查（${state.registry.skills[0].code} ~ ${state.registry.skills[totalCount - 1].code}）`;
     }
     if (state.category === "all") {
       els.activeHeading.textContent = `全部 Skills（${filtered.length}）`;
-      els.activeSubtitle.textContent =
-        `统一收录全部 ${totalCount} 个最新沉淀包与可一键安装的独立 .zip 压缩包`;
+      const zipCount = state.registry.skills.filter((skill) => skill.paths.zip).length;
+      els.activeSubtitle.textContent = `共 ${totalCount} 个 Skill，${zipCount} 个可下载安装包`;
     } else {
       const cat = getCategoryInfo(state.category);
       els.activeHeading.textContent = `${cat.label}（${filtered.length}）`;
@@ -438,7 +438,7 @@
             <td>
               <div class="row-actions">
                 <button class="mini-btn" type="button" data-action="copy" data-id="${s.id}">复制路径</button>
-                <a class="mini-btn mini-btn-accent" href="../${escapeHtml(s.paths.zip)}" download onclick="event.stopPropagation()">Zip</a>
+                ${s.paths.zip ? `<a class="mini-btn mini-btn-accent" href="../${escapeHtml(s.paths.zip)}" download onclick="event.stopPropagation()">Zip</a>` : ""}
               </div>
             </td>
           </tr>
@@ -521,7 +521,9 @@
 
     els.insTitle.textContent = s.title;
     els.insIdPath.textContent = `${s.id} · ${s.paths.skill_md}`;
-    els.insDownloadZip.href = s.paths.zip ? `../${s.paths.zip}` : "#";
+    els.insDownloadZip.classList.toggle("hidden", !s.paths.zip);
+    if (s.paths.zip) els.insDownloadZip.href = `../${s.paths.zip}`;
+    else els.insDownloadZip.removeAttribute("href");
     els.insDownloadZip.textContent = `下载 .zip (${s.stats.zip_human})`;
 
     els.insDesc.textContent = s.description;
@@ -555,6 +557,7 @@
     els.addrDir.textContent = s.paths.dir;
     els.addrSkillmd.textContent = s.paths.skill_md;
     els.addrZip.textContent = s.paths.zip || "—";
+    els.addrZip.closest("button").disabled = !s.paths.zip;
 
     els.insMarkdown.innerHTML = renderMarkdown(s.markdown, s.id);
     els.tabFilesCount.textContent = String(s.files.length);
@@ -970,6 +973,7 @@
     }
     state.registry = reg;
     const sum = reg.summary;
+    els.sortSelect.options[0].textContent = `默认编号 (${reg.skills[0].code} → ${reg.skills[reg.skills.length - 1].code})`;
     els.summaryBadge.textContent = `${sum.total_skills} Skills · ${sum.total_sub_skills} 子技能 · ${sum.total_images} 样本图 · ${sum.total_zip_human}`;
 
     const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ""));
